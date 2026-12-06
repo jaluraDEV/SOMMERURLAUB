@@ -17,8 +17,8 @@ E1101.1	Boku	Hä? Warum kommt denn ein Mönch?
 E1101.2	Onkel	Morgen, weißt du... // bei Onkel zu Hause gab es früher einen Jungen, // und morgen ist sein Todestag.
 E1101.3	Tante	Bei euch zu Hause, Boku-kun, // kommt doch manchmal auch ein Mönch an Opas Todestag, oder?
 E1101.4	Boku	...Ja.
-E1101.5	Onkel	Also dann, itadakimaasu!
-E1101.6	Shirabe, Moe, Boku, Tante	Itadakimaasu!
+E1101.5	Onkel	Also dann, Itadakimasu!
+E1101.6	Shirabe, Moe, Boku, Tante	Itadakimasu!
 
 # --- E1102: G02 -- after breakfast
 E1102.0	Onkel	Gochisosama deshita.

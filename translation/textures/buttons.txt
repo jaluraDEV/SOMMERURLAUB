@@ -63,7 +63,7 @@ btn@SAMP.medicine	Medizin
 btn@SAMP.syringe	Spritze
 
 # --- the radio-exercise attendance card (PK_ITM, item 0x6c), set in Sprout
-btn@PK_ITM.title	Radio- // Gymnastik // Stempelkarte
+btn@PK_ITM.title	Radio-Gymnastik- // Stempelkarte
 btn@PK_ITM.footer	Einen gesunden Sommer!
 
 # --- the fishing record's balloon (FS_WAL)

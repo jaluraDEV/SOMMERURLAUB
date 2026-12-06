@@ -11,8 +11,8 @@ E1901.0	Shirabe	Onee-chan ist nicht da.
 E1901.1	Tante	Nein, ist sie nicht.
 E1901.2	Onkel	Na ja, vom Nichtessen stirbt man zwei, drei Tage lang noch nicht, aber... // wenn es zu lange dauert, müssen wir ordentlich... // unsere Rolle als Papa und Mama spielen.
 E1901.3	Tante	Stimmt.
-E1901.4	Onkel	Also dann, itadakimaasu!
-E1901.5	Shirabe, Moe, Boku, Tante	Itadakimaasu!
+E1901.4	Onkel	Also dann, Itadakimasu!
+E1901.5	Shirabe, Moe, Boku, Tante	Itadakimasu!
 
 # --- E1902: G02 -- after breakfast
 E1902.0	Onkel	Gochisosama deshita.
@@ -45,7 +45,7 @@ E1910.3	Onkel	Hahaha, das stimmt allerdings.
 # --- E1903: G02 -- dinner
 E1903.0	Boku	Moe-neechan, warum machst du so ein trauriges Gesicht?
 E1903.1	Tante	Na, na, kommt! Essen wir schnell.
-E1903.2	Onkel	Also dann, itadakimasu!
+E1903.2	Onkel	Also dann, Itadakimasu!
 E1903.3	Shirabe, Moe, Boku, Tante	Itadakimasu!
 
 # --- E1930: G16 -- Moe's bed

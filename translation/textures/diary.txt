@@ -23,7 +23,7 @@ nikki@NIKKI_022	Im Wald war etwas Komisches, und es hat mich angeheult. Jedenfal
 nikki@NIKKI_023	Die Schaukel saust hin und her. Wie lustig! Ich schwinge ganz hoch und bin Tarzan! Ein wilder Schrei!
 nikki@NIKKI_024	Mein erster Job ist Prunkwinden-Kapitän. Hoffentlich blühen ganz, ganz viele schöne Blumen.
 nikki@NIKKI_025	Ich habe heimlich ein Geheimversteck entdeckt! Da lag sogar eine halb aufgegessene Wassermelone. Weeeer war der Täter?
-nikki@NIKKI_026	Puh, harte Arbeit ist anstrengend. Ich habe Onkel auf dem Feld geholfen. Was für ein braver Junge ich bin!
+nikki@NIKKI_026	Puh, harte Arbeit macht ganz schön müde. Ich habe Onkel auf dem Feld geholfen. Was für ein braver Junge ich bin!
 nikki@NIKKI_027	Knirsch, knirsch, Schabeeis. Wenn man viel Erdbeer- und Melonensirup draufgießt, wird die Zunge bunt wie bei einem Alien.
 nikki@NIKKI_028	Der Melonendieb kann wirklich schnell weglaufen. Nächstes Mal lasse ich ihn bestimmt nicht entkommen. Glaube ich.
 nikki@NIKKI_029	Am Ende habe ich mich mit einem Dieb angefreundet... So ist das Leben eben.

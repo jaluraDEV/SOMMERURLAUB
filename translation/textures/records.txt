@@ -8,8 +8,8 @@ rec@FS_WAL.average	Schnitt
 rec@FS_WAL.largest	Rekord
 rec@FS_WAL.bait	Köder (Wurm)
 rec@FS_WAL.bait_float	Köder (Wurm) + Pose
-rec@FS_WAL.tenkara_small	Tenkara (Klein)
-rec@FS_WAL.tenkara_large	Tenkara (Groß)
+rec@FS_WAL.tenkara_small	Fliege (Klein)
+rec@FS_WAL.tenkara_large	Fliege (Groß)
 
 # --- M_S01100: the bug-trading notebook's record card
 rec@M_S01100.caught	Fang 8/

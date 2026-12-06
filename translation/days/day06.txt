@@ -138,7 +138,7 @@ E0604.1	Shirabe, Moe, Boku, Tante	Gochisosama deshita.
 E0604.2	Boku	Onkel, was fressen Nashornkäfer?
 E0604.3	Onkel	Hmm, mal sehen. Erst einmal mögen sie wohl alles, was süß ist.
 E0604.4	Boku	Alles, was süß ist? Mögen sie auch Süßigkeiten?
-E0604.5	Tante	Ahaha, so gern sie Süßes auch mögen, // für Windbeutel und Waffeln wären sie sich doch zu schade, oder? // Zuckerwasser zum Beispiel, oder den süßen Saft, der nach dem Wassermelonen-Essen übrig bleibt... // die strichen wir auf Sawtooth-Eichen und Lederhülsenbäume und sahen morgens oder abends nach.
+E0604.5	Tante	Ahaha, so gern sie Süßes auch mögen, // für Windbeutel und Waffeln wären sie sich doch zu schade, oder? // Zuckerwasser zum Beispiel, oder den süßen Saft, der nach dem Wassermelonen-Essen übrig bleibt... // so etwas strichen wir auf Sawtooth-Eichen und Lederhülsenbäume und sahen morgens oder abends nach.
 E0604.6	Boku	Hmm, Zuckerwasser... // Sag mal, was für ein Baum ist eine Sawtooth-Eiche?
 E0604.7	Onkel	Es ist ein großer, dicker Baum mit einem Muster aus riesigen Rissen in der Rinde, // ich glaube, du erkennst ihn sofort, wenn du ihn siehst.
 E0604.8	Boku	Ohh, verstehe.
@@ -147,7 +147,7 @@ E0604.8	Boku	Ohh, verstehe.
 E0641.0	Shirabe	Ich habe den ganzen Tag über die kleinen Ameisen beobachtet und dabei etwas gemerkt...
 E0641.1	Boku	Was? Was hast du gemerkt?
 E0641.2	Shirabe	Es wird langweilig.
-E0641.3	Shirabe	Ob es wohl irgendwo so lustige Ameisen gibt, // wie die aus Tom und Jerry?
+E0641.3	Shirabe	Ob es wohl irgendwo so lustige Ameisen gibt // wie die aus Tom und Jerry?
 
 # --- E0670: G01 -- living room; G03 -- kitchen; I07 -- the sugar
 E0670.0	(unlabelled)	Zucker gefunden.

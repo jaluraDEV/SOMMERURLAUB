@@ -80,7 +80,7 @@ E0114.1	Onkel	In diesem Haus gibt es ein Insektenfang-Set.
 E0114.2	Boku	Hä?! Im Ernst?!
 E0114.3	Onkel	Mhm. Onkel schenkt es dir.
 E0114.4	Boku	Juhu! Klasse!
-E0114.5	Onkel	Es ist aber ein Erbstück von Onkels Kind. // Ist das in Ordnung?
+E0114.5	Onkel	Es ist aber ein gebrauchtes Set von Onkels Kind. // Ist das in Ordnung?
 E0114.6	Boku	Ja, klar! Zeig her, zeig her!
 E0114.7	Onkel	Dann bringe ich es dir nach dem Abendessen. // ...Warte voller Vorfreude darauf!
 E0114.8	Boku	Ja. Danke, Onkel.
@@ -146,7 +146,7 @@ E0113.6	Onkel	Kaoru, bringst du mir ein Bier...?
 E0113.7	Tante	Jeder macht seine Sachen selbst.
 
 # --- E0122: G01 -- living room
-E0122.0	Tante	Wenn du Durst hast, stehen Gerstentee und Milch im Kühlschrank, bedien dich ruhig. // Beides ist hausgemacht, deshalb ist es im gleichen Gefäß. // Und in der Milch sind manchmal weiße Klümpchen, // aber die entstehen beim Abkochen im Topf, also mach dir darüber keine Sorgen.
+E0122.0	Tante	Wenn du Durst hast, stehen Gerstentee und Milch im Kühlschrank, bedien dich ruhig. // Beides ist hausgemacht, deshalb ist es in den gleichen Flaschen. // Und in der Milch sind manchmal weiße Klümpchen, // aber die entstehen beim Abkochen im Topf, also mach dir darüber keine Sorgen.
 
 # --- E0141: G06 -- TV room
 E0141.0	Boku	...Was schaust du gern im Fernsehen?

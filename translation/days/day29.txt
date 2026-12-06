@@ -8,8 +8,8 @@ E2901.4	Tante	Einfach ist in allem am besten.
 E2901.5	Boku	Das klingt ja, als wäre ich...
 E2901.6	Shirabe	Na, Jungs sind eben einfach gestrickt!
 E2901.7	(voice only)
-E2901.8	Onkel	Also dann, itadakimaasu!
-E2901.9	Shirabe, Moe, Boku, Tante	Itadakimaasu!
+E2901.8	Onkel	Also dann, Itadakimasu!
+E2901.9	Shirabe, Moe, Boku, Tante	Itadakimasu!
 
 # --- E2902: G02 -- after breakfast (the morning-glory photographs)
 E2902.0	Onkel	Gochisosama deshita.
@@ -33,7 +33,7 @@ E2902.16	Tante	Hm-hm... Shirabe, du bist ein komisches Mädchen.
 
 # --- E2920: H05 -- the morning-glory trellis
 E2920.0	Tante	Sag mal, magst du auch Sonnenblumen, Boku-kun?
-E2920.1	Boku	Ja, tue ich.
+E2920.1	Boku	Ja, mag ich.
 E2920.2	Tante	Mögen alle Jungen Sonnenblumen?
 E2920.3	Boku	Warum?
 E2920.4	Tante	Unser Onii-chan, der gestorben ist, mochte Sonnenblumen auch über alles...
@@ -125,5 +125,5 @@ E2941.0	Shirabe	Nur weil du ein großer Bruder geworden bist, brauchst du dir ni
 E2941.1	Boku	Bäääh!
 E2941.2	Shirabe	Shirabe will auch einen kleinen Bruder. Ob mir wohl jemand einen schenkt?
 E2941.3	Boku	Warum bekommst du nicht selbst einen?
-E2941.4	Shirabe	Niemals! Ich will mein Single-Leben noch eine ganze Weile genießen!
+E2941.4	Shirabe	Niemals! Ich will mein Junggesellinnenleben noch eine ganze Weile genießen!
 E2941.5	Shirabe	Wenn ich einen kleinen Bruder bekomme, mache ich ihn zu meinem Handlanger!

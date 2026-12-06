@@ -9,7 +9,7 @@ E1302.5	Boku	Ja, verstanden. Das Insektenbuch im Wohnzimmer.
 
 # --- E1320: H08 -- the yard
 E1320.0	Tante	Boku-kun, machen dir alle Insekten nichts aus?
-E1320.1	Boku	Ja! // Außer Spinnen und Kakerlaken ist mir fast alles egal.
+E1320.1	Boku	Ja! // Außer Spinnen und Kakerlaken macht mir fast alles nichts aus.
 E1320.2	Tante	Ach so. Dann bist du genau wie Tante.
 E1320.3	Boku	Ja! Und bei allen anderen Insekten... // mir wird gar nicht schlecht, wenn ich ihnen Beine ausreiße oder sie auseinandernehme.
 E1320.4	Tante	...So ein "macht nichts aus" also.

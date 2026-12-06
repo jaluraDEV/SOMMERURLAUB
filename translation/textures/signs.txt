@@ -18,5 +18,5 @@ tex@M_S01000.0	Sumo // Tausch- // heft
 # --- M_I23000: the hunting association's warning board
 tex@M_I23000.danger	GEFAHR!
 tex@M_I23000.houses	Häuser nah,
-tex@M_I23000.shoot	Schussgefahr!
-tex@M_I23000.association	Präfektur // Jagdbund
+tex@M_I23000.shoot	Schießverbot!
+tex@M_I23000.association	Präfektur- // Jagdbund

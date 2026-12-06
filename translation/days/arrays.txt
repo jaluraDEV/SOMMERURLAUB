@@ -134,11 +134,11 @@ exe@8003D5F0.17	(unlabelled)	Die MEMORY CARD wurde entfernt.
 exe@8003D5F0.18	(unlabelled)	Laden abgeschlossen.
 exe@8003D5F0.19	(unlabelled)	Speichern abgeschlossen.
 exe@8003D5F0.20	(unlabelled)	Formatieren abgeschlossen.
-exe@8003D5F0.21	(unlabelled)	Ereignisse bis heute auf der
+exe@8003D5F0.21	(unlabelled)	Bisherige Erlebnisse auf der
 exe@8003D5F0.22	(unlabelled)	MEMORY CARD speichern?
 exe@8003D5F0.23	(unlabelled)	(1 Block benötigt)
 exe@8003D5F0.24	(unlabelled)	Die MEMORY CARD ist nicht formatiert.
-exe@8003D5F0.25	(unlabelled)	Spiel trotzdem fortsetzen?
+exe@8003D5F0.25	(unlabelled)	Spiel fortsetzen?
 exe@8003D5F0.26	(unlabelled)	Formatieren?
 exe@8003D5F0.27	(unlabelled)	Wird formatiert...
 exe@8003D5F0.28	(unlabelled)	Formatieren und Speichern abgeschlossen.

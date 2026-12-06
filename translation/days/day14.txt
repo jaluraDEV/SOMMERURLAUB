@@ -40,7 +40,7 @@ E1402.7	Shirabe	Also dann, folge Shirabe ordentlich. // Erst mal geht Shirabe sc
 
 # --- E1420: H06 -- garden off the veranda; H08 -- the yard (the aunt's war story)
 E1420.0	Tante	Morgen ist schon der Grabbesuch... // Bokus Sommerferien sind schon zur Hälfte um, nicht wahr?
-E1420.1	Boku	He, welcher Krieg ist denn am morgigen Datum zu Ende gegangen?
+E1420.1	Boku	He, welcher Krieg ist denn am morgigen Tag zu Ende gegangen?
 E1420.2	Tante	Ja, morgen ist der Gedenktag zum Kriegsende... // an dem Tag ging der Pazifikkrieg zu Ende, als Tante ungefähr so alt war wie du jetzt, Boku-kun. // Tante ist in einer Hafenstadt auf Hokkaido namens Otaru aufgewachsen, // und eines Morgens, als ich auf den Hügel nahe unserem Haus stieg, // lagen da auf einmal ganz viele große amerikanische Kriegsschiffe im Hafen. // Tante hat so einen Schreck bekommen, dass ich schnell ins Haus zurückgelaufen bin und mich versteckt habe.
 E1420.3	Boku	Hattest du Angst, Amerikaner zu treffen?
 E1420.4	Tante	Ja, denn man hatte uns beigebracht, wenn uns die amerikanischen Soldaten fangen, // streuen sie Salz über uns und knabbern uns vom Kopf her auf. // Aber weißt du, einer der amerikanischen Soldaten, die an Land kamen, // hob in der Gasse vor unserem Haus ein kleines streunendes Kätzchen auf, // und als ich heimlich durch einen Fensterspalt zusah, wie er "Miau... miau..." zu ihm sagte, // da dachte Tante: "Nanu, das ist ja ein Mensch genau wie wir."

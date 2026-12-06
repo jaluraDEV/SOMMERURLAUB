@@ -58,6 +58,6 @@ E1641.0	Shirabe	Reden wir gar nicht mehr über die Schulspeisung?
 E1641.1	Shirabe	Werden die Marmeladenpäckchen bei euch im Schulranzen nicht zerquetscht?
 
 # --- E1642: H08 -- the yard with the swing tree
-E1642.0	Shirabe	Los, schaukel mal. Ich schaue dir kurz zu.
+E1642.0	Shirabe	Los, schaukle mal. Ich schaue dir kurz zu.
 E1642.1	Shirabe	Du schaukelst ja gar nicht schlecht.
 E1642.2	Shirabe	Aber Shirabe ist auf jeden Fall besser.

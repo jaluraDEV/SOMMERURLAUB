@@ -59,7 +59,7 @@ E2203.17	Shirabe	Du kriegst Kappa!
 E2203.18	Boku	...Ich glaube, ich werde auf die schiefe Bahn geraten.
 E2203.19	Moe	Du, wann geben wir ihnen das Geschenk?
 E2203.20	Onkel	Nun denn, zuerst ein paar Worte von Papa...
-E2203.21	Shirabe, Moe, Boku, Tante	Itadakimaaasu!
+E2203.21	Shirabe, Moe, Boku, Tante	Itadakimasu!
 # NOTE E2203.0-.2: Verwechslung von Deluxe und delikat von Tag 18 (E1820.8), vertauscht (Stilbibel § 8 Typ 2).
 
 # --- E2205: G06 -- TV room (the presents)

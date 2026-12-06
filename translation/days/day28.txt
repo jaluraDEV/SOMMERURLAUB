@@ -60,7 +60,7 @@ E2853.1	Brille	Dann ist morgen ein guter Tag. In meinem Wahrsagebuch steht, dass
 # --- E2805: G14 -- Boku's room; I30 -- close-up (the fever night)
 E2805.0	Tante	Du hast wohl doch Fieber, was? Sag mal, Boku-kun, fühlst du dich gerade schlecht?
 E2805.1	Boku	Ja... ein bisschen... so hohe-hohe.
-E2805.2	Tante	Zwei Hohes, hm. Entschuldige kurz...
+E2805.2	Tante	Zweimal Hohe, hm. Entschuldige kurz...
 E2805.3	Tante	Dein Fieber ist ganz schön gestiegen. Tut mir leid, dass ich es nicht früher gemerkt habe... // Jedenfalls hast du heute schon Medizin genommen, also gehen wir gleich schlafen.
 E2805.4	Boku	Sag mal, Tante.
 E2805.5	Tante	Hm? Was ist denn?

@@ -22,10 +22,10 @@ E0701.1	Moe	Eine schöne Aussicht... dann meinst du wohl den Hügel dort drüben
 E0701.2	Onkel	Ja, genau der.
 E0701.3	Onkel	Als diese Kinder noch viel, viel kleiner waren, // sind wir alle auf den Hügel gestiegen und haben Drachen steigen lassen. // ...Stimmt ja, im Bücherregal im Wohnzimmer steht ein Drachenbuch, das wir damals gekauft haben... // Soll Onkel dir einen Drachen bauen?
 E0701.4	Boku	Juhu! Danke, Onkel!
-E0701.5	Onkel	Dann schau ins Buch und such dir den Drachen aus, den du haben möchtest! // Und komm am Tag, wenn Onkel in der Werkstatt ist, vorbei und sag mir, welchen du gewählt hast.
+E0701.5	Onkel	Dann schau ins Buch und such dir den Drachen aus, den du haben möchtest! // Und komm tagsüber, wenn Onkel in der Werkstatt ist, vorbei und sag mir, welchen du gewählt hast.
 E0701.6	Boku	Ja, mache ich.
-E0701.7	Onkel	Also dann, Itadakimaasu!
-E0701.8	Shirabe, Moe, Boku, Tante	Itadakimaasu!
+E0701.7	Onkel	Also dann, Itadakimasu!
+E0701.8	Shirabe, Moe, Boku, Tante	Itadakimasu!
 
 # --- E0720: H06 -- garden off the veranda, the washing line
 E0720.0	Boku	Tante, du hängst fast jeden Tag draußen die Wäsche auf, // wieso ist deine Haut dann so hell?
@@ -89,7 +89,7 @@ E0710.38	(unlabelled)	Boku-Drachen erhalten.
 E0733.0	Boku	Huch, Onee-chan... was machst du hier?
 E0733.1	Moe	Oh, das hier? Na ja... // Ich wollte mich bei dem Menschen bedanken, der mir Klarinette beibringt... // darum habe ich Blumen zum Pressen gepflückt.
 E0733.2	Boku	Hmm, Onee-chan, du wirkst wie eine erwachsene Frau.
-E0733.3	Moe	Hä? Hm-hm-hm... danke, Boku-kun. // Aber weißt du, dieses Pressblumen-Machen ist etwas ganz Besonderes.
+E0733.3	Moe	Hä? Hm-hm-hm... danke, Boku-kun. // Aber weißt du, dieses Blumenpressen ist etwas ganz Besonderes.
 E0733.4	Boku	Echt?! Warum?
 E0733.5	Moe	Hahaha, das nennt man ein Ge-heim-nis. // ...Aber hier ist ja schon eeeewig schönes Wetter, oder?
 
@@ -117,21 +117,21 @@ E0750.1	Guts	Setz dich erst mal an den Tisch dort! // Die Regeln verstehst du be
 
 
 # --- E0751: A18 -- the secret base (Guts's bug-sumo tips, days 1-14)
-E0751.0	Guts	Beim Käfer-Sumo... // verlierst du erstens, wenn dein Käfer aus dem Ring fällt oder keine Energie mehr hat und umkippt. // Und ein Käfer, der verloren hat, ist für den Rest des Tages gesperrt, kapiert? // Na ja, einen Verlierer-Käfer geben sowieso alle sofort in den Käfer-Tausch. // Wenn also ein Käfer auftaucht, den du willst, gewinne einfach und lass ihn zum Tausch stellen.
-E0751.1	Guts	Neben dem Ring liegt Kreide, oder? // Schreib damit auf, wie stark der Käfer sein soll, den wir schicken sollen. // Du bist noch ein Anfänger, Boku-chan, also schicken wir genau den Käfer, den du dir wünschst. // Übrigens nennen wir bei jeder Käferart den größten und stärksten den King.
+E0751.0	Guts	Beim Käfer-Sumo... // verlierst du erst mal, wenn dein Käfer aus dem Ring fällt oder keine Energie mehr hat und umkippt. // Und ein Käfer, der verloren hat, ist für den Rest des Tages gesperrt, kapiert? // Na ja, einen Verlierer-Käfer geben sowieso alle sofort in den Käfer-Tausch. // Wenn also ein Käfer auftaucht, den du willst, gewinne einfach, damit er zum Tausch angeboten wird.
+E0751.1	Guts	Neben dem Ring liegt Kreide, oder? // Schreib damit auf, wie stark der Käfer sein soll, den wir rausschicken. // Du bist noch ein Anfänger, Boku-chan, also schicken wir genau den Käfer, den du dir wünschst. // Übrigens nennen wir bei jeder Käferart den größten und stärksten den King.
 E0751.2	Guts	Aber einen King kannst du nur für ein Match am Tag herausfordern. // Denn egal, wie groß und stark ein Käfer ist, // wenn man es immer wieder versucht, verliert er irgendwann ganz bestimmt, oder?
 
 # --- E0752: A18 -- the secret base (Guts's tips, days 16-22)
 E0752.0	Guts	Klopfe deinem Käfer vor dem Kampf auf dem Ring mal auf den Rücken. // Dann wird der Käfer wütend und wird stärker. // Aber wenn du zu oft klopfst, verliert er zu viel Energie und es geht nach hinten los.
-E0752.1	Guts	Beim Käfer-Sumo... // verlierst du erstens, wenn dein Käfer aus dem Ring fällt oder keine Energie mehr hat und umkippt. // Und ein Käfer, der verloren hat, ist für den Rest des Tages gesperrt, kapiert? // Na ja, einen Verlierer-Käfer geben sowieso alle sofort in den Käfer-Tausch. // Wenn also ein Käfer auftaucht, den du willst, gewinne einfach und lass ihn zum Tausch stellen.
-E0752.2	Guts	Neben dem Ring liegt Kreide, oder? // Schreib damit auf, wie stark der Käfer sein soll, den wir schicken sollen. // Du bist noch ein Anfänger, Boku-chan, also schicken wir genau den Käfer, den du dir wünschst. // Übrigens nennen wir bei jeder Käferart den größten und stärksten den King.
+E0752.1	Guts	Beim Käfer-Sumo... // verlierst du erst mal, wenn dein Käfer aus dem Ring fällt oder keine Energie mehr hat und umkippt. // Und ein Käfer, der verloren hat, ist für den Rest des Tages gesperrt, kapiert? // Na ja, einen Verlierer-Käfer geben sowieso alle sofort in den Käfer-Tausch. // Wenn also ein Käfer auftaucht, den du willst, gewinne einfach, damit er zum Tausch angeboten wird.
+E0752.2	Guts	Neben dem Ring liegt Kreide, oder? // Schreib damit auf, wie stark der Käfer sein soll, den wir rausschicken. // Du bist noch ein Anfänger, Boku-chan, also schicken wir genau den Käfer, den du dir wünschst. // Übrigens nennen wir bei jeder Käferart den größten und stärksten den King.
 E0752.3	Guts	Aber einen King kannst du nur für ein Match am Tag herausfordern. // Denn egal, wie groß und stark ein Käfer ist, // wenn man es immer wieder versucht, verliert er irgendwann ganz bestimmt, oder?
 
 # --- E0753: A18 -- the secret base (Guts's tips, from day 23)
 E0753.0	Guts	Wenn unsere starken Käfer der Reihe nach gegen deine verlieren, Boku-chan, // machen wir Ernst und suchen noch stärkere!
 E0753.1	Guts	Klopfe deinem Käfer vor dem Kampf auf dem Ring mal auf den Rücken. // Dann wird der Käfer wütend und wird stärker. // Aber wenn du zu oft klopfst, verliert er zu viel Energie und es geht nach hinten los.
-E0753.2	Guts	Beim Käfer-Sumo... // verlierst du erstens, wenn dein Käfer aus dem Ring fällt oder keine Energie mehr hat und umkippt. // Und ein Käfer, der verloren hat, ist für den Rest des Tages gesperrt, kapiert? // Na ja, einen Verlierer-Käfer geben sowieso alle sofort in den Käfer-Tausch. // Wenn also ein Käfer auftaucht, den du willst, gewinne einfach und lass ihn zum Tausch stellen.
-E0753.3	Guts	Neben dem Ring liegt Kreide, oder? // Schreib damit auf, wie stark der Käfer sein soll, den wir schicken sollen. // Du bist noch ein Anfänger, Boku-chan, also schicken wir genau den Käfer, den du dir wünschst. // Übrigens nennen wir bei jeder Käferart den größten und stärksten den King.
+E0753.2	Guts	Beim Käfer-Sumo... // verlierst du erst mal, wenn dein Käfer aus dem Ring fällt oder keine Energie mehr hat und umkippt. // Und ein Käfer, der verloren hat, ist für den Rest des Tages gesperrt, kapiert? // Na ja, einen Verlierer-Käfer geben sowieso alle sofort in den Käfer-Tausch. // Wenn also ein Käfer auftaucht, den du willst, gewinne einfach, damit er zum Tausch angeboten wird.
+E0753.3	Guts	Neben dem Ring liegt Kreide, oder? // Schreib damit auf, wie stark der Käfer sein soll, den wir rausschicken. // Du bist noch ein Anfänger, Boku-chan, also schicken wir genau den Käfer, den du dir wünschst. // Übrigens nennen wir bei jeder Käferart den größten und stärksten den King.
 E0753.4	Guts	Aber einen King kannst du nur für ein Match am Tag herausfordern. // Denn egal, wie groß und stark ein Käfer ist, // wenn man es immer wieder versucht, verliert er irgendwann ganz bestimmt, oder?
 
 
@@ -155,27 +155,27 @@ E0763.4	Fat	Aber am stärksten ist wohl doch Nashornkäfer-chan.
 
 
 # --- E0771: A18 -- the secret base (Specs's tips, days 1-14)
-E0771.0	Brille	Jede Käferart hat ihre eigenen Merkmale, wie besonders robust zu sein und langsam Energie zu verlieren. // Bei Menschen wäre das wie der Unterschied zwischen mir und Fat.
+E0771.0	Brille	Jede Käferart hat eigene Merkmale, etwa besonders robust zu sein und kaum Energie zu verlieren. // Bei Menschen wäre das wie der Unterschied zwischen mir und Fat.
 E0771.1	Brille	Wenn man sie gegen viele verschiedene Gegner kämpfen lässt, // erkennt man, wie ihre Techniken zusammenpassen, und das ist spannend.
 E0771.2	Brille	Selbst bei derselben Art kämpfen Männchen und Weibchen verschieden. // Hehe, weißt du, das ist irgendwie wie der Unterschied zwischen Jungen und Mädchen, und das ist spannend.
 
 # --- E0772: A18 -- the secret base (Specs's tips, days 16-22)
 E0772.0	Brille	Hast du deinem Käfer vor dem Kampf auf den Rücken geklopft? // Wenn man oft klopft, ändert sich seine Wut, und wütend setzt er seine Techniken wohl leichter ein.
-E0772.1	Brille	Jede Käferart hat ihre eigenen Merkmale, wie besonders robust zu sein und langsam Energie zu verlieren. // Bei Menschen wäre das wie der Unterschied zwischen mir und Fat.
+E0772.1	Brille	Jede Käferart hat eigene Merkmale, etwa besonders robust zu sein und kaum Energie zu verlieren. // Bei Menschen wäre das wie der Unterschied zwischen mir und Fat.
 E0772.2	Brille	Wenn man sie gegen viele verschiedene Gegner kämpfen lässt, // erkennt man, wie ihre Techniken zusammenpassen, und das ist spannend.
 E0772.3	Brille	Selbst bei derselben Art kämpfen Männchen und Weibchen verschieden. // Hehe, weißt du, das ist irgendwie wie der Unterschied zwischen Jungen und Mädchen, und das ist spannend.
 
 # --- E0773: A18 -- the secret base (Specs's tips, from day 23)
 E0773.0	Brille	Kennst du den Riesen-Hirschkäfer? // Man bekommt ihn nur selten, aber er besitzt die Stärke, die dazu passt.
 E0773.1	Brille	Hast du deinem Käfer vor dem Kampf auf den Rücken geklopft? // Wenn man oft klopft, ändert sich seine Wut, und wütend setzt er seine Techniken wohl leichter ein.
-E0773.2	Brille	Jede Käferart hat ihre eigenen Merkmale, wie besonders robust zu sein und langsam Energie zu verlieren. // Bei Menschen wäre das wie der Unterschied zwischen mir und Fat.
+E0773.2	Brille	Jede Käferart hat eigene Merkmale, etwa besonders robust zu sein und kaum Energie zu verlieren. // Bei Menschen wäre das wie der Unterschied zwischen mir und Fat.
 E0773.3	Brille	Wenn man sie gegen viele verschiedene Gegner kämpfen lässt, // erkennt man, wie ihre Techniken zusammenpassen, und das ist spannend.
 E0773.4	Brille	Selbst bei derselben Art kämpfen Männchen und Weibchen verschieden. // Hehe, weißt du, das ist irgendwie wie der Unterschied zwischen Jungen und Mädchen, und das ist spannend.
 
 # --- E0712: G01 -- living room
 E0712.0	Onkel	Boku-kun, hast du dich langsam an dieses Haus gewöhnt?
 E0712.1	[SEL]	Ja | Nein
-E0712.2	Onkel	Ach so... // Dieses Haus war einst ein Bauernhaus bei Kanazawa, gebaut mitten in der Meiji-Zeit, heißt es. // Der Vorbesitzer vor Onkel hat es gekauft und hierher umgesiedelt.
+E0712.2	Onkel	Ach so... // Dieses Haus war einst ein Bauernhaus bei Kanazawa, gebaut mitten in der Meiji-Zeit, heißt es. // Der Mann, der vor Onkel hier gewohnt hat, hat es gekauft und hierher umgesiedelt.
 E0712.3	Boku	Was ist "um-ge-sie-delt"?
 E0712.4	Onkel	Das bedeutet, samt dem ganzen Gebäude umzuziehen. // Fast wie ein Einsiedlerkrebs, nicht wahr?
 E0712.5	Onkel	Mhm, heute weht eine angenehme Brise herein.

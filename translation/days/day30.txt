@@ -59,7 +59,7 @@ E3034.1	Moe	Verstehe...
 E3034.2	Moe	Wirklich... allen solche Sorgen zu machen. So ein Dummkopf.
 
 # --- E3050: A18 -- the empty secret base; A07 -- the tool store
-E3050.0	Erzaehler	Am Tag vor meiner Heimkehr war niemand im Geheimversteck unter der Autobahn... // Natürlich war das für mich ein einsamer Anblick, // aber Kinder kennen die Grausamkeit von Kindern, // und so redete ich mir zu: So etwas kommt eben vor...
+E3050.0	Erzaehler	Am Tag vor meiner Heimkehr war niemand im Geheimversteck unter der Autobahn... // Natürlich war das für mich ein trauriger Anblick, // aber Kinder kennen die Grausamkeit von Kindern, // und so redete ich mir zu: So etwas kommt eben vor...
 E3050.1	Erzaehler	Doch der kühle Wind über dem Teich ließ mich spüren, dass von meinem kurzen Sommer in diesen Hügeln // nicht mehr viel Zeit übrig war... // So etwas kommt vor... dachte ich, und dennoch // schmerzte mir irgendwie die Brust...
 
 # --- E3001: G02 -- breakfast
@@ -74,8 +74,8 @@ E3001.7	Tante	Hm-hm-hm, was für ein komisches Mädchen.
 E3001.8	Shirabe	...Ich sagte doch, nichts.
 E3001.9	Boku	Koooomisch.
 E3001.10	Shirabe	......
-E3001.11	Onkel	Also dann, itadakimaasu!
-E3001.12	Shirabe, Moe, Boku, Tante	Itadakimaasu!
+E3001.11	Onkel	Also dann, Itadakimasu!
+E3001.12	Shirabe, Moe, Boku, Tante	Itadakimasu!
 
 # --- E3002: G02 -- after breakfast (Shirabe gone)
 E3002.0	Onkel	Gochisosama deshita.

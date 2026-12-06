@@ -71,11 +71,11 @@ E1006.3	(voice only)
 
 # --- E0003: H26 -- die Werkstatt
 E0003.0	Boku	......
-E0003.1	Onkel	Ah, da ist es gefährlich, also fass das nicht an. // Das Regal ist schlecht gebaut, es wackelt ein bisschen. // Ich habe es schon zigmal repariert, aber warum nur fällt es immer wieder um?
+E0003.1	Onkel	Ah, da ist es gefährlich, also fass das nicht an. // Das Regal ist schlecht gebaut und wackelt ein bisschen. // Ich habe es schon zigmal repariert, aber warum fällt es bloß immer wieder um?
 E0003.2	Onkel	Das ist wohl irgendwann mitten in der Nacht umgefallen... // Dabei sollte es eigentlich stabiler sein...
 
 # --- E8054: H13 -- hinter der Werkstatt
-E8054.0	(unlabelled)	Erdfarbene Teller und Schalen nehmen ein Sonnenbad und sehen aus, als würde es ihnen gefallen.
+E8054.0	(unlabelled)	Erdfarbene Teller und Schalen nehmen ein Sonnenbad und sehen aus, als würden sie es genießen.
 
 # --- E4054: H24 -- Wasser beim Haus
 E4054.0	Boku	Kalt...
@@ -276,7 +276,7 @@ E8003.0	(unlabelled)	Da steht ein Korb mit Kartoffeln und kleinen Zwiebeln.
 E8004.0	(unlabelled)	Ein Schrank mit Riffelglas... die Reis- und Suppenschalen von allen stehen ordentlich aufgereiht.
 
 # --- E8005: G04 -- Waschraum
-E8005.0	(unlabelled)	Ein blitzblanker Spiegel... Gründliche Kontrolle auf Karies!
+E8005.0	(unlabelled)	Ein blitzblanker Spiegel... Erst mal gründlich auf Karies prüfen!
 
 # --- E8006: G07 -- Fuss der Treppe
 E8006.0	(unlabelled)	Eine hübsche Topfpflanze steht zur Zierde da.
@@ -291,7 +291,7 @@ E8009.0	(unlabelled)	Eine weiße Baseballkappe. Wem die wohl gehört?
 E8010.0	(unlabelled)	Von Tantes Schminktisch steigt ein seltsamer Geruch nach Gesichtspuder auf.
 
 # --- E8011: G11 -- der Hausaltar
-E8011.0	(unlabelled)	Auf dem Hausaltar sind ein wenig Reis und Süßigkeiten geopfert.
+E8011.0	(unlabelled)	Auf dem Hausaltar liegen ein wenig Reis und Süßigkeiten als Opfergabe.
 
 # --- E8012: G13 -- Bokus Zimmer
 E8012.0	(unlabelled)	Zusammen mit ein paar Comics liegen hier Schulbücher für die dritte Klasse.
@@ -347,7 +347,7 @@ E8052.0	(unlabelled)	Ein weit geöffnetes Maul, das "Grunz" macht.
 E8053.0	(unlabelled)	Der himmelblaue Schlauch am Wasserhahn glitzert in der Sonne.
 
 # --- E8055: H15 -- der Hangofen
-E8055.0	(unlabelled)	Irgendwie sieht er aus wie ein Wal, der an Land geklettert ist.
+E8055.0	(unlabelled)	Irgendwie sieht das aus wie ein Wal, der an Land geklettert ist.
 E8055.1	(unlabelled)	Hangofen-san ist knallrot und wütend.
 
 # --- E8057: A07 -- der Geraeteschuppen
@@ -379,15 +379,15 @@ E8065.0	(unlabelled)	Am Boden des Topfes noch einen kleinen Rest Kaffee gefunden
 E8066.0	(unlabelled)	Hangofen-san ist knallrot und wütend.
 
 # --- E0006: G02 -- Fruehstueck
-E0006.0	Onkel	Also dann, itadakimaasu!
-E0006.1	Shirabe, Moe, Boku, Tante	Itadakimaasu!
+E0006.0	Onkel	Also dann, Itadakimasu!
+E0006.1	Shirabe, Moe, Boku, Tante	Itadakimasu!
 
 # --- E0007: G02 -- Fruehstueck
 E0007.0	Onkel	Gochisosama deshita.
 E0007.1	Shirabe, Moe, Boku, Tante	Gochisosama deshita.
 
 # --- E0009: G02 -- Abendessen
-E0009.0	Onkel	Also dann, itadakimasu!
+E0009.0	Onkel	Also dann, Itadakimasu!
 E0009.1	Shirabe, Moe, Boku, Tante	Itadakimasu!
 
 # --- E4028: G01 -- Wohnzimmer (Antwort auf das Abendessen-Quiz)
@@ -398,7 +398,7 @@ E4028.3	(voice only)
 E4028.4	Tante	Schade, das war daneben.
 E4028.5	Tante	Tataaa, leider daneben! // Übrigens sind im Kühlschrank auch die Zutaten fürs Frühstück, also pass ein bisschen auf.
 E4028.6	Tante	Leider daneben. // Bald sind die Sommerferien vorbei, also streng dich an, Boku-kun!
-E4028.7	Tante	Das Abendessen heute war... // Hamburger Steak, geschmortes Gemüse und frittierte Flussgarnelen nach Tante-Art.
+E4028.7	Tante	Das Abendessen heute war... // Hamburger Steak, geschmortes Gemüse und frittierte Flussgarnelen nach Tantes Art.
 E4028.8	Tante	Das Abendessen heute war... // Tonkatsu, Eier-Tofu, in Sake gedämpfte Muscheln und frisch gepflückte Saubohnen.
 E4028.9	Tante	Das Abendessen heute war... // Frühlingsrollen, Happosai, Suppe und Tofu-Salat. Ich habe mal alles chinesisch gehalten.
 E4028.10	Tante	Das Abendessen heute war... // Sashimi, geschmorte Hijiki-Algen und Tempura. Ganz klassisch japanisch zusammengestellt.
@@ -426,7 +426,7 @@ E0010.0	Onkel	Gochisosama deshita.
 E0010.1	Shirabe, Moe, Boku, Tante	Gochisosama deshita.
 
 # --- E0023: G14 -- Bokus Zimmer
-E0023.0	Onkel	Boku-kun, schreiben wir ins Bildertagebuch und sagen gute Nacht.
+E0023.0	Onkel	Boku-kun, schreiben wir ins Bildertagebuch und sagen Gute Nacht.
 E0023.1	Boku	Ja. Gute Nacht, Onkel.
 
 # --- E8026: G09 -- der Vordereingang
@@ -473,7 +473,7 @@ E0851.1	Boku	Ich mag die, die sich verwandeln, aber nicht größer werden.
 E0851.2	Guts	Hmm, das passt genau zu dir, Boku-chan.
 
 # --- E0852: A18 -- das Geheimversteck
-E0852.0	Fat	Diese langen Wassereis-Dinger im Plastikschlauch, wie nennt man die? // Siehst du? Die haben gar keinen Namen, oder...
+E0852.0	Fat	Diese langen Wassereis-Dinger im Plastikschlauch, wie nennt man die? // Na? Die haben gar keinen Namen, oder...
 
 # --- E0853: A18 -- das Geheimversteck
 E0853.0	Brille	Im Bilderbuch Miffy... // warum ist ihr Mund ein X?
@@ -585,7 +585,7 @@ E1306.0	(voice only)
 E1306.1	(voice only)
 
 # --- E1451: A18 -- das Geheimversteck
-E1451.0	Guts	Meine allererste Erinnerung ist echt seltsam. // Ich glaube, das war im Fernsehen oder so... // irgendein tollpatschiger Typ in einem riesigen Helm, // der mit einer Fahne in einer pechschwarzen Wüste stand.
+E1451.0	Guts	Meine allererste Erinnerung ist echt seltsam. // Ich glaube, das war im Fernsehen oder so... // irgendein klobiger Typ in einem riesigen Helm, // der mit einer Fahne in einer pechschwarzen Wüste stand.
 E1451.1	Brille	War das nicht... // Kommandant Armstrong von Apollo?
 
 # --- E1452: A18 -- das Geheimversteck
@@ -809,7 +809,7 @@ E1952.0	Fat	Bei dem Eis mit dem Gewinn-Stempel im Deckel... // da habe ich mal d
 E1953.0	Brille	Die Chroniken von Narnia... welche Geschichte hast du zuerst gelesen?
 
 # --- E2005: A12 -- der Reifenhaufen
-E2005.0	Boku	Ich habe das Zuckerwasser hingestellt.
+E2005.0	Boku	Mir ist das Zuckerwasser heruntergefallen.
 E2005.1	Boku	Magst du süße Sachen?
 E2005.2	(voice only)
 
@@ -819,7 +819,7 @@ E2003.1	Boku	Ja, ich war da. Sie hat mir ein Foto geschenkt.
 E2003.2	Shirabe	Ein Foto wovon?
 E2003.3	Boku	Hä? Von mir.
 E2003.4	Shirabe	Also wirklich... ihr beide seid ja ganz schön dicke miteinander, oder?
-E2003.5	Onkel	Also dann, itadakimasu!
+E2003.5	Onkel	Also dann, Itadakimasu!
 E2003.6	Shirabe, Moe, Boku, Tante	Itadakimasu!
 
 # --- E2050: A18 -- das Geheimversteck
@@ -1040,8 +1040,8 @@ E2401.13	Moe	Ach ja? Das ist ja großartig.
 E2401.14	Shirabe	Und ich lass ihn brumm-brumm machen.
 E2401.15	Boku	Was denn?
 E2401.16	Shirabe	Meinen Benz!
-E2401.17	Onkel	Also dann, itadakimaasu!
-E2401.18	Shirabe, Moe, Boku, Tante	Itadakimaasu!
+E2401.17	Onkel	Also dann, Itadakimasu!
+E2401.18	Shirabe, Moe, Boku, Tante	Itadakimasu!
 
 # --- E2451: A18 -- das Geheimversteck
 E2451.0	Guts	Letztes Jahr habe ich aus dem Naturkunde-Raum in der Schule ein Mineralien-Exemplar stibitzt... // Na ja, es ist nur Eisenerz, aber ein echter Schatz, schwer in der Hand und glitzernd...
@@ -1103,7 +1103,7 @@ E4064.3	(voice only)
 E4064.4	Tante	Schade, das war daneben.
 E4064.5	Tante	Tataaa, leider daneben! // Übrigens sind im Kühlschrank auch die Zutaten fürs Frühstück, also pass ein bisschen auf.
 E4064.6	Tante	Leider daneben. // Bald sind die Sommerferien vorbei, also streng dich an, Boku-kun!
-E4064.7	Tante	Das Abendessen heute war... // Hamburger Steak, geschmortes Gemüse und frittierte Flussgarnelen nach Tante-Art.
+E4064.7	Tante	Das Abendessen heute war... // Hamburger Steak, geschmortes Gemüse und frittierte Flussgarnelen nach Tantes Art.
 E4064.8	Tante	Das Abendessen heute war... // Tonkatsu, Eier-Tofu, in Sake gedämpfte Muscheln und frisch gepflückte Saubohnen.
 E4064.9	Tante	Das Abendessen heute war... // Frühlingsrollen, Happosai, Suppe und Tofu-Salat. Ich habe mal alles chinesisch gehalten.
 E4064.10	Tante	Das Abendessen heute war... // Sashimi, geschmorte Hijiki-Algen und Tempura. Ganz klassisch japanisch zusammengestellt.

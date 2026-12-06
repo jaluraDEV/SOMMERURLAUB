@@ -3,12 +3,12 @@
 E1505.0	(voice only)	Nun, 30 Jahre nach jenem Tag // ist vielleicht die Zeit gekommen, über die wahre Bedeutung des Friedens nachzudenken, den wir genießen.
 
 # --- E1501: G02 -- breakfast
-E1501.0	Tante	Boku-kun, heute gehen alle hier aus dem Haus // zum Grabbesuch für unseren Onii-chan, // könntest du da allein auf das Haus aufpassen?
+E1501.0	Tante	Boku-kun, heute fahren wir hier alle // zum Grabbesuch für unseren Onii-chan, // könntest du da allein auf das Haus aufpassen?
 E1501.1	Boku	Ja, ich komme allein klar.
 E1501.2	Shirabe	Stell ja keinen Unfug an.
 E1501.3	Tante	Ach, Shirabe, du wieder.
-E1501.4	Onkel	Also dann, itadakimaasu!
-E1501.5	Shirabe, Moe, Boku, Tante	Itadakimaasu!
+E1501.4	Onkel	Also dann, Itadakimasu!
+E1501.5	Shirabe, Moe, Boku, Tante	Itadakimasu!
 
 # --- E1502: G02 -- after breakfast (the dinner quiz before they leave); G08 -- the hall
 E1502.0	[SEL]	Bratreis und Schwein süß-sauer | Curry-Reis | Korokke
@@ -30,7 +30,7 @@ E1503.5	[SEL]	Alles lief wie am Schnürchen | Ein See aus Wein, ein Wald aus Fle
 E1503.6	Onkel	Ach so, das ist doch die Hauptsache.
 E1503.7	Onkel	Hahaha, du kennst ja schwierige Wörter.
 E1503.8	Onkel	Dann danke für deine Mühe.
-E1503.9	Onkel	Also dann, itadakimasu!
+E1503.9	Onkel	Also dann, Itadakimasu!
 E1503.10	Shirabe, Moe, Boku, Tante	Itadakimasu!
 # NOTE E1503.5: Die ersten beiden sind vierzeichenige Redewendungen; die zweite, shuchi-nikurin ("ein See aus Wein und ein Wald aus Fleisch"), bedeutet ein ueppiges Gelage, daher Onkels Kommentar (Glossar § 9 #17).
 
@@ -49,4 +49,4 @@ E1531.1	Moe	Langsam mache ich mir Sorgen, ob ich beim Abschicken auch ordentlich
 E1541.0	Shirabe	Ein Grabbesuch auf dem Land ist im Sommer doch am besten.
 E1541.1	Boku	Warum?
 E1541.2	Shirabe	Unser Familiengrab liegt nämlich unglaublich tief in den Bergen.
-E1541.3	Shirabe	Wir waren einmal im Winter dort und wären im Schnee fast verloren gegangen.
+E1541.3	Shirabe	Wir waren einmal im Winter dort und hätten uns im Schnee fast verlaufen.

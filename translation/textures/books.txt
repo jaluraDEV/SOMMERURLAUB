@@ -4,7 +4,7 @@
 # --- Insect page 0: Moschusfalter
 mzkan@0.name	Moschusfalter
 mzkan@0.family	Ritterfalter-Familie
-mzkan@0.size	Spannweite 100 bis 120 mm
+mzkan@0.size	Spannweite 100-120 mm
 mzkan@0.food	Mag Nektar von Ölweide, Distel und Azalee
 mzkan@0.body	Er mag keine Kälte und hat wenig Futterpflanzen, daher ist er mancherorts selten. Er fliegt tief und langsam über Wege und Wiesen. Die Flügel des Männchens glänzen seidig, und gefangen duftet er leicht, daher sein Name Moschusfalter. Die Raupen fressen Osterluzei und neigen auch dazu, sich gegenseitig zu fressen.
 
@@ -25,7 +25,7 @@ mzkan@2.body	Ein Falter mit besonderem Können: Beim Abflug reibt er seine Flüg
 # --- Insect page 3: Grosser Schillerfalter
 mzkan@3.name	Großer Schillerfalter
 mzkan@3.family	Edelfalter-Familie
-mzkan@3.size	Spannweite 100 bis 120 mm
+mzkan@3.size	Spannweite 100-120 mm
 mzkan@3.food	Mag Baumkronen von Mischwäldern und Saft der Eiche
 mzkan@3.body	Ein wunderschöner Falter, der für Japan steht. Das Männchen trägt glänzend blauviolette Flügel auf dem Rücken. Er fliegt hoch über den Bäumen, sodass er im Flug kaum zu fangen ist. Da er Baumsaft liebt, hat man die besten Chancen, wenn er am Stamm sitzt und trinkt.
 

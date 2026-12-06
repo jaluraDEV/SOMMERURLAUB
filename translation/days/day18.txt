@@ -45,7 +45,7 @@ E1812.1	Onkel	Besonders unter den Kindern sollen sie beliebt sein. // Dabei sind
 E1803.0	Moe	...Seufz... ich habe keinen Appetit.
 E1803.1	Boku	Was ist los?
 E1803.2	Shirabe	Duuummkopf.
-E1803.3	Onkel	Also dann, itadakimasu!
+E1803.3	Onkel	Also dann, Itadakimasu!
 E1803.4	Shirabe, Moe, Boku, Tante	Itadakimasu!
 
 # --- E1830: G16 -- Moe's bed

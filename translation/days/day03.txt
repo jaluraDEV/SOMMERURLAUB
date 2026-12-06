@@ -16,17 +16,17 @@
 # --- E0301: G02 -- breakfast
 E0301.0	Onkel	Boku-kun, warst du schon am Teich? // Dort gibt es viele große Fische.
 E0301.1	Boku	Boah! Gaanz viele? Toll, toll!
-E0301.2	Onkel	Wenn du eine Angelrute benutzen willst, sie liegt im...
-E0301.3	Onkel	...Schuppen rechts vor der Küchentür, nimm sie dir ruhig mit.
+E0301.2	Onkel	Wenn du eine Angelrute benutzen willst, liegt sie im...
+E0301.3	Onkel	...Schuppen rechts vor der Küchentür. Nimm sie dir ruhig mit.
 E0301.4	Boku	Ja, verstanden. Danke, Onkel.
-E0301.5	Onkel	Also dann, Itadakimaasu!
-E0301.6	Shirabe, Moe, Boku, Tante	Itadakimaasu!
+E0301.5	Onkel	Also dann, Itadakimasu!
+E0301.6	Shirabe, Moe, Boku, Tante	Itadakimasu!
 
 # --- E0302: G02 -- after breakfast
 E0302.0	Onkel	Gochisosama deshita.
 E0302.1	Shirabe, Moe, Boku, Tante	Gochisosama deshita.
 E0302.2	Tante	He, Boku-kun, magst du Mais?
-E0302.3	Boku	Ja, das liebe ich! Schmeckt nämlich lecker!
+E0302.3	Boku	Ja, den liebe ich! Schmeckt nämlich lecker!
 E0302.4	Tante	Also dann...
 E0302.5	Onkel	Boku-kun, hiermit ernenne ich dich zum Feldhelfer-Kapitän!
 E0302.6	(voice only)
@@ -40,16 +40,16 @@ E0306.0	Tante	Was für ein herrliches Wetter! Hallo, Boku-kun.
 E0306.1	Boku	Ja. Hallo, Onkel, Tante.
 E0306.2	Onkel	Ach ja... wie hoch der Himmel heute steht...
 E0306.3	Onkel	Danke, dass du wie versprochen gekommen bist, Boku-kun.
-E0306.4	Tante	Hm-hm-hm. Also dann, Boku-kun! // Leg alle Maiskolben vom Feld der Reihe nach in diesen Korb. // Auf geht es an die Arbeit!
+E0306.4	Tante	Hm-hm-hm. Also dann, Boku-kun! // Leg alle Maiskolben vom Feld der Reihe nach in diesen Korb. // Auf geht's, an die Arbeit!
 E0306.5	(voice only)
 
 # --- E0371-E0383: the thirteen ears of corn (A09, examine). No text.
 # --- E0391: A09 -- the corn field
 E0391.0	Onkel	Los, Boku-kun, gib dein Bestes.
-E0391.1	Onkel	Den Rest räumen wir schon auf. // Geh ruhig spielen, Kind!
+E0391.1	Onkel	Den Rest räumen wir schon auf. // Jetzt darfst du ruhig spielen gehen!
 # --- E0392: A09 -- the corn field
 E0392.0	Tante	Puh... Aber was für ein schönes Wetter! Da freut man sich richtig!
-E0392.1	Tante	Morgen zum Mittagessen koche ich euch einen großen Topf voll, // darauf kannst du dich schon freuen.
+E0392.1	Tante	Morgen zum Mittagessen koche ich euch einen großen Topf voll davon. // Darauf kannst du dich schon freuen.
 
 # --- E0384: A09 -- the corn field
 E0384.0	Onkel	Damit wären wir wohl so gut wie fertig, Boku-kun. // Na dann, danke für deine Mühe.
@@ -58,7 +58,7 @@ E0384.1	Tante	Ich bin dabei richtig schön ins Schwitzen gekommen.
 # --- E0340: H04 -- garden corner where Shirabe watches ants
 E0340.0	Shirabe	Jungs sind so ungehobelt. Ich verabscheue sie zutiefst.
 E0340.1	Boku	...Was heißt "ungehobelt"?
-E0340.2	Shirabe	Genau das nicht zu wissen, nennt man ungehobelt.
+E0340.2	Shirabe	Genau das nicht zu wissen nennt man ungehobelt.
 E0340.3	Boku	Was machst du hier jeden Tag?
 E0340.4	Shirabe	Das kann dir doch egal sein!
 E0340.5	Boku	Schaust du auf den Boden?
@@ -85,7 +85,7 @@ E0312.1	Onkel	Danke für deine fleißige Hilfe heute auf dem Feld. // Onkels Fel
 
 # --- E0303: G02 -- dinner
 E0303.0	Onkel	Boku-kun! // Ganz hinten in Onkels Garten, drüben beim Tierstall, // führt ein Weg den Yukino-Fluss hinauf zum Glühwürmchenbach... // An diesem Bach schlüpfen jede Menge Glühwürmchen...
-E0303.1	Boku	Boah, Glühwürmchen! Die habe ich noch nie gesehen. Toll, toll... // Die sind bestimmt super schön, oder? Ich will sie sehen, ich will sie sehen!
+E0303.1	Boku	Boah, Glühwürmchen! Die habe ich noch nie gesehen. Toll, toll... // Die sind bestimmt wunderschön, oder? Ich will sie sehen, ich will sie sehen!
 E0303.2	Shirabe	Nanu? Du bist ja überraschend romantisch.
 E0303.3	Onkel	Aber der Weg ist nachts gefährlich, also darfst du nach Sonnenuntergang auf keinen Fall dorthin gehen. // Das ist nun mal die Regel bei Onkel zu Hause.
 E0303.4	Boku	Oooch! Wie schade.
@@ -108,7 +108,7 @@ E0313.3	Onkel	Hör zu, die Angelrute liegt im Schuppen neben der Küche.
 E0332.0	Boku	Wie heißt das da?
 E0332.1	Moe	Eine Klarinette... // Ich habe angefangen, bei einer Freundin Klarinette zu lernen. // Auf dem Schulfest im Herbst spielen wir zu zweit.
 E0332.2	Boku	Hmm. Du bist aber noch schlecht.
-E0332.3	Moe	Aber bis Ende der Sommerferien werde ich gut!
+E0332.3	Moe	Aber bis zum Ende der Sommerferien werde ich richtig gut sein!
 E0332.4	Moe	Bestimmt, vielleicht, ganz sicher...
 E0332.5	Boku	He, leih mir die Klarinette auch mal.
 E0332.6	Moe	Auf keinen Fall! Da setzt man doch den Mund an.
@@ -119,7 +119,7 @@ E0341.0	Shirabe	Ich habe doch gerade erst gegessen und habe schon wieder Hunger.
 E0341.1	Boku	Was ist das?
 E0341.2	Shirabe	...Hä? Kennst du das nicht?
 E0341.3	Boku	Hä?
-E0341.4	Shirabe	Eine Schulspeisung ohne Harusame-Salat? Wo du herkommst, ist man hundert Jahre hinter der Zeit zurück.
+E0341.4	Shirabe	Eine Schulspeisung ohne Harusame-Salat? Wo du herkommst, ist man ja hundert Jahre hinter der Zeit.
 E0341.5	Shirabe	Du weißt schon...
 E0341.6	Boku	Was denn?
 E0341.7	Shirabe	...Schon gut.

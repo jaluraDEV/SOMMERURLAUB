@@ -16,8 +16,8 @@ E0401.1	Boku	Hä?
 E0401.2	Shirabe	Ich zeige dir tolle Orte, so viele, einen ganzen Berg voll. // Darum musst du ganz außerordentlich dankbar sein.
 E0401.3	Shirabe	Shirabe ist schließlich schon länger hier als du. // Kyahaha!
 E0401.4	(voice only)
-E0401.5	Onkel	Also dann, Itadakimaasu!
-E0401.6	Shirabe, Moe, Boku, Tante	Itadakimaasu!
+E0401.5	Onkel	Also dann, Itadakimasu!
+E0401.6	Shirabe, Moe, Boku, Tante	Itadakimasu!
 
 # --- E0402: G02 -- after breakfast
 E0402.0	Onkel	Gochisosama deshita.
@@ -38,13 +38,13 @@ E0402.13	Tante	Hm-hm...
 # --- E0471: G17 -- the veranda
 E0471.0	Shirabe	Ken-bo!
 E0471.1	(voice only)
-E0471.2	Shirabe	Du bist ja doch gekommen... Ich bin eben eine schuldige Frau.
+E0471.2	Shirabe	Du bist ja doch gekommen... Ich bin eben eine echte Sünderin.
 E0471.3	Shirabe	Na dann, folge Shirabe mal ganz flink. // Ich gehe schon mal vor bis zur Brücke.
 E0471.4	Erzaehler	Für mich war es die erste Begegnung meines Lebens // mit einem furchtbar anstrengenden Wesen...
 E0471.5	(voice only)
 
 # --- E0442: A06 -- the bridge over the Yukino River
-E0442.0	Shirabe	Die hier war ganz klapprig, und unser Papa hat sie bumm-bumm repariert.
+E0442.0	Shirabe	Die hier war ganz klapprig, und unser Papa hat sie klopf-klopf repariert.
 E0442.1	Boku	Ohh, fast wie ein Zimmermann.
 E0442.2	Shirabe	Dieser kleine Fluss heißt Yukino-Fluss.
 E0442.3	Boku	Hmm, verstehe. Sag mal, heißt "Yuki" Schnee?
@@ -58,17 +58,17 @@ E0442.10	Shirabe	Wie?
 E0442.11	Boku	Warum bekommt er den Namen Schnee, wenn dort Glühwürmchen schlüpfen?
 E0442.12	Shirabe	...N-na ja, das...
 E0442.13	Boku	Ohh, du weißt es nicht.
-E0442.14	Shirabe	Das stimmt gar nicht! // Nur dir darf ich es auf gar keinen Fall verraten, egal was passiert... // Das hat Papa mir ganz fest, fest, fest verboten!
+E0442.14	Shirabe	Das stimmt gar nicht! // Gerade dir darf ich es auf gar keinen Fall verraten, egal, was passiert... // Das hat Papa mir ganz fest, fest, fest verboten!
 E0442.15	Shirabe	Es ist ein absolutes Geheimnis!
 # NOTE E0442.3-.11: Yukino bleibt stehen, damit die Erklaerung mit "yuki" = Schnee funktioniert (Glossar § 2).
 
 # --- E0443: A11 -- the fortune-telling Jizo
 E0443.0	Shirabe	Dieser Jizo-sama hier, weißt du...
 E0443.1	(voice only)
-E0443.2	Shirabe	Nanu? // Mit dir zusammen kommt das Schlimmste heraus. // Das ist ein Jizo-sama, der die Zukunft vorhersagt. // Willst du auch mal? Ich erlaube es dir ausnahmsweise.
+E0443.2	Shirabe	Nanu? // Wenn du dabei bist, ziehe ich so ein schlechtes Los. // Das ist ein Jizo-sama, der die Zukunft vorhersagt. // Willst du auch mal? Ich erlaube es dir ausnahmsweise.
 E0443.3	Boku	Ich... // ich kann doch keinen Jizo-sama hauen.
 E0443.4	Shirabe	Willst du dann lieber von mir verhauen werden?
-E0443.5	Boku	Aber nein...
+E0443.5	Boku	Nein, bloß nicht...
 E0443.6	Boku	Entschuldigung, Jizo-sama.
 E0443.7	(voice only)
 E0443.8	Shirabe	Kyahaha, wie erbärmlich. // Na gut, ich gehe schon vor.
@@ -84,15 +84,15 @@ E0444.6	(voice only)
 E0444.7	Boku	Oh, stimmt, das schmeckt gut. // Sag mal, wie heißt diese Blume?
 E0444.8	Shirabe	Ich glaube... // sie heißt Lila Zutzler.
 E0444.9	Boku	Hmm, verstehe.
-E0444.10	Shirabe	Genau, nihihi. Also, weiter zum nächsten.
+E0444.10	Shirabe	Genau, nihihi. Also, weiter zum Nächsten.
 # NOTE E0444.8: Shirabes erfundener Blumenname (Glossar § 3).
 
 # --- E0445: A03 -- sunflowers by the pond
 E0445.0	Boku	Huch? Da ist Tante.
-E0445.1	Tante	Hm-hm...... // Ich dachte, ich mache ein Foto davon, // wie gut ihr beiden euch versteht, und habe hier gewartet.
-E0445.2	Shirabe	Unsere Mama war früher Fotografin in der Stadt... Toll, oder?
+E0445.1	Tante	Hm-hm... // Ich dachte, ich mache ein Foto davon, // wie gut ihr beiden euch versteht, und habe hier gewartet.
+E0445.2	Shirabe	Unsere Mama war früher Fotografin in Tokio... Toll, oder?
 E0445.3	Boku	Fotografin?
-E0445.4	Tante	Ich war aber nur Assistentin. Bevor ich eine richtige wurde, habe ich geheiratet und bin hergekommen... // Na los, ihr beiden, stellt euch in eine Reihe.
+E0445.4	Tante	Ich war aber nur Assistentin. Bevor ich eine richtige wurde, habe ich geheiratet und bin hergekommen... // Na los, ihr beiden, stellt euch schön nebeneinander.
 E0445.5	Tante	So, was mag Papa am liebsten?
 E0445.6	Shirabe	Käse!
 E0445.7	(voice only)
@@ -119,8 +119,8 @@ E0410.0	Onkel	Du hattest ein Date mit Shirabe? Als Junge hat man es nicht leicht
 E0410.1	Onkel	Onkel würde auch gern mal mit jemandem ausgehen...
 
 # --- E0412: G01 -- living room
-E0412.0	Onkel	Boku-kun, wenn du hier in den Teichen und Flüssen angelst, // pass auf, dass du nicht ins Wasser fällst. // Hier kommen kaum Angler vorbei, darum gibt es unheimlich viele Fische. // Wenn das Wasser klar ist und man die Fische gut sieht, // beobachte ihre Bewegungen und setze den Anhieb im richtigen Moment. // Wo man nicht so gut sieht, ist es vielleicht besser, eine leichte Pose als Markierung zu nehmen. // Aber die Fische dürfen dich nicht bemerken, Boku-kun.
-E0412.1	Onkel	Hör zu: // Entweder beobachtest du direkt die Bewegungen der Fische für den Anhieb, // oder du nimmst eine leichte Pose als Markierung, wenn man schlecht sieht.
+E0412.0	Onkel	Boku-kun, wenn du hier in den Teichen und Flüssen angelst, // pass auf, dass du nicht ins Wasser fällst. // Hier kommen kaum Angler vorbei, darum gibt es unheimlich viele Fische. // Wenn das Wasser klar ist und man die Fische gut sieht, // beobachte ihre Bewegungen und setze den Anhieb im richtigen Moment. // Wo man sie nicht so gut sieht, ist es vielleicht besser, eine leichte Pose als Markierung zu nehmen. // Aber die Fische dürfen dich nicht bemerken, Boku-kun.
+E0412.1	Onkel	Hör zu: // Entweder beobachtest du direkt die Bewegungen der Fische für den richtigen Moment, // oder du nimmst eine leichte Pose als Markierung, wenn man sie schlecht sieht.
 
 # --- E0405: A14 -- the watermelon field; D16 -- the summit
 E0405.0	Erzaehler	Der Melonendieb war ein hiesiger Junge, der ganz danach aussah, als hätte er ordentlich Kraft in den Armen. // Und da begann meine alte Angewohnheit.

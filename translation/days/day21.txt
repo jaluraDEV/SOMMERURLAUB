@@ -11,8 +11,8 @@ E2101.3	Boku	Hä? Nein, habe ich nicht.
 E2101.4	Tante	Shirabe-chan, wie kommst du denn darauf?
 E2101.5	Shirabe	Weibliche Intuition!
 E2101.6	Tante	Ach du meine Güte!
-E2101.7	Onkel	Also dann, itadakimaasu!
-E2101.8	Shirabe, Moe, Boku, Tante	Itadakimaasu!
+E2101.7	Onkel	Also dann, Itadakimasu!
+E2101.8	Shirabe, Moe, Boku, Tante	Itadakimasu!
 
 # --- E2120: H11 -- outside the workshop
 E2120.0	Tante	Tante hat nämlich 20/5, weißt du.
