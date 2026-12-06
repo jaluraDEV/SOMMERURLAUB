@@ -28,7 +28,7 @@ E0202.3	[SEL]	Ja | Nein
 E0202.4	Tante	Hmm, verstehe. Also dann...
 E0202.5	Onkel	Boku-kun, hiermit ernenne ich dich zum Prunkwinden-Kapitän!
 E0202.6	(voice only)
-E0202.7	Tante	Geh von hier in den Garten und links um das Haus herum, // dort steht ein Prunkwinden-Spalier, gieß es bitte jeden Tag. // Bald blühen dort viele schöne Blumen.
+E0202.7	Tante	Geh von hier in den Garten und links um das Haus herum. // Dort steht ein Prunkwinden-Spalier. Gieß es bitte jeden Tag. // Bald blühen dort viele schöne Blumen.
 E0202.8	Erzaehler	Und so wurde ich zum Prunkwinden-Kapitän ernannt.
 
 # --- E0220: H06 -- garden off the veranda, the washing line
@@ -36,7 +36,7 @@ E0220.0	Tante	Wolkenloser Himmel! // Im Hochsommer ist Wäschewaschen doch einfa
 E0220.1	Boku	Hmm.
 E0220.2	Tante	Besonders an so einem schönen Tag wie heute... // wenn ich einen ganzen Berg Wäsche aufhänge, // ist es, als würde ich die Flaggen der Familie Sorano hissen und meine Hausfrauenkraft zur Schau stellen... // da überkommt mich als Frau so ein seltsames, stolzes Gefühl...
 E0220.3	Boku	Was soll das denn heißen...
-E0220.4	Tante	Hm-hm. Aber wenn du mal heiratest, Boku-kun... // und selbst Gelegenheit hast, viel Wäsche aufzuhängen, // verstehst du es vielleicht ein kleines bisschen.
+E0220.4	Tante	Hm-hm. Aber wenn du mal heiratest, Boku-kun... // und selbst die Gelegenheit hast, viel Wäsche aufzuhängen, // verstehst du es vielleicht ein kleines bisschen.
 E0220.5	Boku	Meinst du?
 E0220.6	Tante	Allerdings nur, wenn du ein ordentlicher // Ehemann wirst, der seiner Frau zur Hand geht.
 E0220.7	Tante	Hm-hm... Es wäre wohl ein trauriges Leben, das nie zu begreifen.
@@ -48,8 +48,8 @@ E0220.9	Tante	Ach ja, Boku-kun... wenn du als Prunkwinden-Kapitän durchhältst 
 
 # --- E0210: H26 -- the workshop
 E0210.0	Onkel	Hallo.
-E0210.1	Onkel	Boku-kun! Das ist Onkels Werkstatt. // Na? Ein ganz interessanter Ort, oder... // Die Werkstatt trägt den Namen dieser Gegend und heißt Tsukiyono-Brennofen. // Hier knete ich den Ton und drehe an der Töpferscheibe.
-E0210.2	Onkel	Der große Ofen ein Stück weiter Richtung Bach heißt Hangofen, // und dort halten wir einen Tag und eine Nacht lang das Feuer am Brennen, um die Keramik fertigzustellen.
+E0210.1	Onkel	Boku-kun! Das ist Onkels Werkstatt. // Na? Ein ganz interessanter Ort, oder... // Die Werkstatt trägt den Namen dieser Gegend und heißt Tsukiyono-Brennofen. // Hier knete ich den Ton und arbeite an der Töpferscheibe.
+E0210.2	Onkel	Der große Ofen ein Stück weiter Richtung Bach heißt Hangofen, // und dort halten wir das Feuer einen Tag und eine Nacht lang in Gang, um die Keramik fertigzubrennen.
 E0210.3	Boku	Hä? Zündest du ihn vielleicht an, während ich hier bin?
 E0210.4	Onkel	Hmm, im Sommer wird es beim Brennen heiß, deshalb möchte ich es eigentlich nicht machen, // aber bis Ende August sammelt sich wohl einiges zum Brennen an, // also werde ich ihn dann anheizen müssen.
 E0210.5	Boku	Darauf freue ich mich irgendwie.
@@ -67,7 +67,7 @@ E0206.0	Boku	Nanu... Hier komme ich ja gar nicht weiiiter.
 E0206.1	Boku	Wenn ich diesen Baum fälle, kann ich vielleicht eine Brücke bauen?
 
 # --- E0205: A13 -- the beehive
-E0205.0	Boku	Boah!
+E0205.0	Boku	Wah!
 E0205.1	Erzaehler	Das große Wespennest schwankte hin und her... // Es sah so aus, als würde es nach ein paar weiteren Stupsern mit der Angelrute zu Boden fallen...
 E0205.2	Boku	Geschafft!
 
@@ -76,7 +76,7 @@ E0205.2	Boku	Geschafft!
 
 # --- E0212: G01 -- living room
 E0212.0	Onkel	Um diese Uhrzeit hat Onkel immer schon Feierabend gemacht und ist nach Hause gekommen. // Aber die Werkstatt bleibt bis kurz vor dem Abendessen aufgeschlossen, // also geh nicht hinein, wenn Onkel nicht da ist, klar?
-E0212.1	Onkel	Du hast die Prunkwinden heute offenbar ordentlich gegossen. Danke für deine Mühe. // Vergiss es bitte auch ab morgen nicht.
+E0212.1	Onkel	Du hast die Prunkwinden heute offenbar ordentlich gegossen. Danke für deine Mühe. // Vergiss es bitte auch in den nächsten Tagen nicht.
 
 # --- E0240: H09 -- garden corner where Shirabe watches ants
 E0240.0	Shirabe	Warum bist du hergekommen?
@@ -102,11 +102,11 @@ E0213.3	Onkel	He, he, mach es nicht schlimmer, als es war... // Was wir geklaut 
 E0213.4	Tante	Ist das nicht...
 E0213.5	Tante	das, was man heute eine Melone nennt?
 E0213.6	Boku	Das ist ein Verbrechen.
-E0213.7	Onkel	Red doch bitte nicht gleich so furchtbar daher.
+E0213.7	Onkel	Sag doch bitte nichts, was sich gleich so schlimm anhört.
 # NOTE E0213.3: Ajiuri, eine kleine suesse Melone; die naechsten beiden Zeilen erklaeren es (Glossar § 5).
 
 # --- E0241: G06 -- TV room
-E0241.0	Shirabe	Oh je, ich habe Hunger... // dabei habe ich doch gerade erst gegessen...
+E0241.0	Shirabe	Ach, ich habe schon Hunger... // dabei habe ich doch gerade erst gegessen...
 E0241.1	Boku	Was isst du denn gern?
 E0241.2	Shirabe	Was soll das? Wo eine Dame doch gerade einen eleganten Moment nach dem Essen genießt!
 E0241.3	Shirabe	Ich habe gesagt, lass Shirabe in Ruhe!

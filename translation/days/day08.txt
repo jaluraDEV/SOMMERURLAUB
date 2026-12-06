@@ -25,9 +25,9 @@ E0831.0	Moe	Ich liebe die Aussicht vom Südfenster dieses Zimmers. // Der Sonnen
 E0832.0	Moe	Hm-hm, ich bin ein kleines bisschen besser geworden, oder?
 E0832.1	Boku	Meinst du?
 E0832.2	Moe	Ach, so etwas sagst du also... // Du könntest ruhig ein bisschen Rücksicht nehmen. // Du bist schließlich ein Kostgänger. Lebensklugheit nennt man so etwas...
-E0832.3	Boku	Aber es ist ein Instrument, das einen sanften Klang macht.
+E0832.3	Boku	Aber es ist ein Instrument mit einem sanften Klang.
 E0832.4	Moe	Ja, stimmt, oder? // Wenn man so von der Dunkelheit der Nacht umhüllt Klarinette spielt...
-E0832.5	Moe	Die Schallwellen werden leise vom Wald aufgesogen, // und die Baumwipfel und Blumen... // und die schlaftrunkenen Tanuki-Babys und der Erdwespen-kun auf Brautschau... // ich habe das Gefühl, sie werden alle miteinander glücklich.
+E0832.5	Moe	Die Klangwellen werden leise vom Wald aufgesogen, // und die Baumwipfel und Blumen... // und die schlaftrunkenen Tanuki-Babys und Erdwespen-kun auf Brautschau... // ich habe das Gefühl, sie werden alle miteinander glücklich.
 E0832.6	Boku	Das klingt irgendwie so, Onee-chan, // als wärst du die Mama von allen geworden.
 E0832.7	Moe	Warum wohl?
 E0832.8	Boku	Warum ist das wohl so?
@@ -38,7 +38,7 @@ E0832.9	Moe	Ach, stimmt ja, heute ist das Feuerwerksfest von Sagi-no-sato. // Vo
 E0840.0	Boku	Dreikäsehoch, spielst du immer allein?
 E0840.1	Shirabe	Dieser Name ist verboooten!
 E0840.2	Boku	Hast du... keine Freunde?
-E0840.3	Shirabe	So etwas kann doch gar nicht sein! // Shirabe kann nämlich mit hundert Freunden auf dem Fuji Reisbällchen essen...
+E0840.3	Shirabe	Das kann doch gar nicht sein! // Shirabe kann nämlich mit hundert Freunden auf dem Fuji Reisbällchen essen...
 E0840.4	Shirabe	Wo liegt noch gleich der Fuji?
 # NOTE E0840.3: Aus dem Kinderlied "Ichinensei ni nattara" (mit hundert Freunden auf dem Fuji Reisbaellchen essen).
 

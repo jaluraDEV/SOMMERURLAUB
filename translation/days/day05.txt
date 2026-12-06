@@ -30,14 +30,14 @@ E0520.0	Tante	Boku-kun! Wollen wir das Abendessen-Ratespiel spielen? // Wenn du 
 E0520.1	Tante	Tante freut sich jeden Tag darauf, für alle zu kochen...
 E0520.2	Tante	Boku-kun, langsam vermisst du sicher deine Mama. // Hast du vielleicht Heimweh?
 E0520.3	Boku	Was ist Heimweh?
-E0520.4	Tante	Na ja, jemand, der bisher immer bei dir war // und den du über alles gern hast, ist jetzt nicht um dich herum, oder? // So wie dein Papa und deine Mama. // Wirst du dann nicht irgendwie traurig oder einsam?
+E0520.4	Tante	Na ja, jemand, der bisher immer bei dir war // und den du über alles gern hast, ist jetzt nicht in deiner Nähe, oder? // So wie dein Papa und deine Mama. // Wirst du dann nicht irgendwie traurig oder einsam?
 E0520.5	Boku	Warum?
 E0520.6	Tante	Nanu? Du bist nicht einsam?
 E0520.7	Boku	...Nö.
 E0520.8	Tante	Also nein, du bist ja schon ganz erwachsen, Boku-kun.
 E0520.9	Boku	Ja, aber jetzt, wo ich weiß, was Heimweh bedeutet, // habe ich irgendwie Lust bekommen, mal Heimweh zu haben.
 E0520.10	Tante	...Verstehe. Na dann viel Erfolg dabei.
-E0520.11	Tante	Tante hat nämlich... // als sie jung war und in die Stadt kam, sofort Heimweh bekommen.
+E0520.11	Tante	Tante hat nämlich... // als sie jung war und nach Tokio kam, sofort Heimweh bekommen.
 
 # --- E0510: H26 -- the workshop
 E0510.0	Boku	Oh, vor dir steht ein Flugzeugmodell, Onkel!
@@ -45,7 +45,7 @@ E0510.1	Onkel	Ja! // Als Onkels Kind noch klein war, hat es Flugzeuge über alle
 E0510.2	Boku	Kannst du keine bauen, Onkel?
 E0510.3	Onkel	Ahaha, Onkel kann sie auch bauen und baut sie gern, // aber für so etwas ist meistens Tante zuständig.
 E0510.4	Boku	Onkel, hast du schon mal Glühwürmchen gesehen?
-E0510.5	Onkel	Mhm. Früher sah man sie außerdem überall.
+E0510.5	Onkel	Mhm. Außerdem sah man sie früher überall.
 # NOTE E0510.1: "Onkels Kind", ohne Pronomen: Das Japanische nennt weder Geschlecht noch Namen des Kindes.
 
 # --- E0540: H09 -- garden corner where Shirabe watches ants
@@ -57,7 +57,7 @@ E0540.3	Shirabe	Das ist doch besser, als von mir geschlagen zu werden, oder?
 # --- E0551: A18 -- inside the secret base
 E0551.0	Junge	Hä? Wer bist du denn?
 E0551.1	Boku	...Hast du Wassermelone gegessen?
-E0551.2	Junge	Ja, hier darf man so viel essen, wie man will.
+E0551.2	Junge	Ja, hier kann man so viel essen, wie man will.
 E0551.3	Boku	Schmeckt sie?
 E0551.4	Junge	Nicht so gut wie die bei meinem Opa in Okuzawa, aber hmm... geht so. // Willst du welche? Wenn ja, bringe ich dir welche mit.
 E0551.5	Boku	Dann nehme ich ein andermal welche.
@@ -66,7 +66,7 @@ E0551.7	Boku	...Man nennt mich Boku. // Ich bin nur über die Sommerferien da un
 E0551.8	Junge	Was?! Oje, das ist gar nicht gut... // Bei deinem Onkel, das ist doch das Haus da drüben, das Keramik macht, oder?
 E0551.9	Boku	Ja...
 E0551.10	Boku	Die Wassermelone ist auch von dort.
-E0551.11	Junge	So ist das...
+E0551.11	Junge	Ach so...
 E0551.12	Junge	Verrat mich ja nicht. // Kapiert? Das ist ein Versprechen unter Männern. Wer es bricht, kriegt hundert Klapse aufs Handgelenk. // Ganz, ganz bestimmt!
 E0551.13	Boku	Ja, ich weiß.
 E0551.14	Junge	Alles klar!

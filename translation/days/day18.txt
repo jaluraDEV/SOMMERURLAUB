@@ -2,7 +2,7 @@
 # --- E1821: G03 -- kitchen
 E1821.0	Tante	Hoffentlich kommt eine gute Nachricht...
 E1821.1	Boku	Wovon redest du?
-E1821.2	Tante	Hm-hm... von einer Mädchenliebe.
+E1821.2	Tante	Hm-hm... von der Liebe eines jungen Mädchens.
 E1821.3	Tante	Irgendwie werde ich selbst ganz wehmütig.
 E1821.4	Boku	Moe-neechan sieht irgendwie niedergeschlagen aus.
 E1821.5	Tante	Hm-hm, ach so, so ist es also gekommen... // Aber jedes Mädchen hat mal solche Zeiten.
@@ -26,7 +26,7 @@ E1802.6	Tante	Ein wichtiger, wichtiger Brief...
 # --- E1820: H06 -- garden off the veranda (the same talk as E1821)
 E1820.0	Tante	Hoffentlich kommt eine gute Nachricht...
 E1820.1	Boku	Wovon redest du?
-E1820.2	Tante	Hm-hm... von einer Mädchenliebe.
+E1820.2	Tante	Hm-hm... von der Liebe eines jungen Mädchens.
 E1820.3	Tante	Irgendwie werde ich selbst ganz wehmütig.
 E1820.4	Boku	Moe-neechan sieht irgendwie niedergeschlagen aus.
 E1820.5	Tante	Hm-hm, ach so, so ist es also gekommen... // Aber jedes Mädchen hat mal solche Zeiten.
@@ -39,10 +39,10 @@ E1820.11	Tante	Lass Onee-chan heute lieber in Ruhe, ja?
 
 # --- E1812: G01 -- living room
 E1812.0	Onkel	Was ich heute beim Friseur gehört habe: // Unten im Tal spricht es sich herum, dass unsere Wassermelonen ziemlich gut schmecken sollen.
-E1812.1	Onkel	Besonders unter den Kindern sollen sie beliebt sein. // Dabei sind die für den Eigenbedarf, also dürften sie doch nirgends verkauft werden...
+E1812.1	Onkel	Besonders bei den Kindern kommen sie wohl gut an. // Dabei sind die für den Eigenbedarf, also dürfte es die doch nirgends zu kaufen geben...
 
 # --- E1803: G02 -- dinner
-E1803.0	Moe	...Seufz... ich habe keinen Appetit.
+E1803.0	Moe	...(seufz)... ich habe keinen Appetit.
 E1803.1	Boku	Was ist los?
 E1803.2	Shirabe	Duuummkopf.
 E1803.3	Onkel	Also dann, Itadakimasu!
@@ -54,11 +54,11 @@ E1830.1	Moe	......
 E1830.2	Boku	Tut dir irgendwo etwas weh?
 E1830.3	Moe	Tut mir leid, ich bin gerade...
 E1830.4	Boku	Was ist los?
-E1830.5	Moe	...Ugh.
+E1830.5	Moe	...(schluchz)...
 E1830.6	Moe	Lass mich allein...
 
 # --- E1831: G16 -- Moe's bed
-E1831.0	Moe	Ich habe zu gar nichts mehr Lust... // Ob ich einfach nichts mehr esse und so sterbe...
+E1831.0	Moe	Ich habe zu gar nichts mehr Lust... // Ob ich wohl einfach nichts mehr esse und so sterbe...
 E1831.1	Moe	Wie dumm ich bin.
 
 # --- E1840: H09 -- garden corner where Shirabe watches ants

@@ -9,7 +9,7 @@ E1921.0	Tante	Na ja, für Onee-chans Diät kommt das vielleicht genau richtig...
 # --- E1901: G02 -- breakfast, Moe absent
 E1901.0	Shirabe	Onee-chan ist nicht da.
 E1901.1	Tante	Nein, ist sie nicht.
-E1901.2	Onkel	Na ja, vom Nichtessen stirbt man zwei, drei Tage lang noch nicht, aber... // wenn es zu lange dauert, müssen wir ordentlich... // unsere Rolle als Papa und Mama spielen.
+E1901.2	Onkel	Na ja, wenn man zwei, drei Tage nichts isst, stirbt man davon noch nicht, aber... // wenn es zu lange dauert, müssen wir wohl mal richtig... // Papa und Mama für sie sein.
 E1901.3	Tante	Stimmt.
 E1901.4	Onkel	Also dann, Itadakimasu!
 E1901.5	Shirabe, Moe, Boku, Tante	Itadakimasu!
@@ -28,7 +28,7 @@ E1920.5	Tante	Ich möchte~ eine größere Welt sehen~ // Ich bin~ eine weiße Ko
 # NOTE E1920.2-.4: hana-uta bedeutet Summen, geschrieben "Nasenlied"; hana heisst auch "Blume" (Stilbibel § 8 Typ 3). Da gesungen wird, bleibt die Tilde (~) (§ 10).
 
 # --- E1912: G01 -- living room
-E1912.0	Onkel	Die Gedankenwelt von Mädchen können Männer wohl nie verstehen.
+E1912.0	Onkel	Was in Mädchen vorgeht, verstehen Männer wohl nie.
 E1912.1	Boku	Wovon redest du?
 E1912.2	Onkel	Die Geschichte von einem geplagten Vater mit einer Tochter in der Pubertät...
 E1912.3	Boku	Bupertät?
@@ -51,21 +51,21 @@ E1903.3	Shirabe, Moe, Boku, Tante	Itadakimasu!
 # --- E1930: G16 -- Moe's bed
 E1930.0	Boku	Onee-chan, geht es dir gut?
 E1930.1	Moe	...Ja, es geht mir gut.
-E1930.2	Boku	Tante hat gesagt, dass alle Mädchen mal so werden...
+E1930.2	Boku	Tante hat gesagt, dass es allen Mädchen mal so geht...
 E1930.3	Moe	......
 E1930.4	Boku	Was tut dir denn weh?
-E1930.5	Moe	Irgendwie meine Träume, meine Hoffnungen... // all diese Dinge für die Zukunft sind mir jetzt einfach egal geworden.
+E1930.5	Moe	Irgendwie, meine Träume, meine Hoffnungen... // dieses ganze Zukunftszeug ist mir jetzt einfach egal geworden.
 E1930.6	Boku	......
 E1930.7	Moe	Ich habe doch gesagt, lass mich einfach in Ruhe...
 
 # --- E1931: G15 -- the sisters' room
-E1931.0	Moe	Onee-chan hat sich entschieden. Tut mir leid, dass ich dir auch so viel Kummer gemacht habe, Boku-kun...
+E1931.0	Moe	Onee-chan hat sich entschieden. Tut mir leid, dass ich dir auch so viele Sorgen gemacht habe, Boku-kun...
 E1931.1	Moe	Ich nutze diese Chance... und mache eine ganz gründliche Diät!
 
 # --- E1940: H04 -- garden corner where Shirabe watches ants
 E1940.0	Shirabe	Was verkaufen sie denn in dem Tante-Emma-Laden in deiner Stadt?
 E1940.1	Boku	Menko-Karten und Bälle und Knallerbsen.
-E1940.2	Shirabe	Ach so, lauter Sachen, die man nicht essen kann. // So etwas brauchte ich bis zu diesem Alter auch nie zu kennen...
+E1940.2	Shirabe	Ach so, lauter Sachen, die man nicht essen kann. // Kein Wunder, dass ich in meinem Alter auch gut ohne so etwas ausgekommen bin...
 E1940.3	Boku	Oh, Landkinder kennen Tante-Emma-Läden also echt nicht.
 E1940.4	Shirabe	Stimmt.
 E1940.5	Boku	Die verkaufen da auch jede Menge Süßigkeiten...
@@ -83,10 +83,10 @@ E1904.1	Shirabe, Moe, Boku, Tante	Gochisosama deshita.
 E1904.2	Boku	He, Onkel... // darf man alles glauben, was man mit eigenen Augen sieht und mit eigenen Ohren hört?
 E1904.3	Onkel	Hmmm, das ist eine schwierige Frage. Zum Beispiel...
 E1904.4	Onkel	Gibt es da ein gutes Beispiel?
-E1904.5	Tante	Hm-hm... das gibt es, das gibt es. // ...Zum Beispiel sieht Yusaku für mich manchmal wie ein ganz toller Vater aus, // und manchmal wie ein komplett unmöglicher, hoffnungsloser... // ganz gewöhnlicher Nichtsnutz-Onkel.
+E1904.5	Tante	Hm-hm... das gibt es, das gibt es. // ...Zum Beispiel kommt mir Yusaku manchmal wie ein ganz toller Vater vor, // und manchmal wie ein ganz und gar unmöglicher, hoffnungsloser... // ganz gewöhnlicher alter Nichtsnutz.
 E1904.6	Boku	Ich habe heute... ein Gespenst gesehen.
 E1904.7	Shirabe	...So etwas solltest du lieber nicht herumerzählen.
 E1904.8	Tante	Ach, ich glaube dir das.
 E1904.9	Onkel	Als ich klein war, dachte ich in einer verschneiten Nacht einmal, Außerirdische seien gekommen...
 E1904.10	Tante	Und was war es in Wahrheit?
-E1904.11	Onkel	Als ich erwachsen war und in einem Programmkino einen alten amerikanischen Film sah, // kam da eine Szene vor, die genau meiner Erinnerung glich...
+E1904.11	Onkel	Als ich erwachsen war und in einem Programmkino einen alten amerikanischen Film sah, // kam da eine Szene vor, genau wie in meiner Erinnerung...

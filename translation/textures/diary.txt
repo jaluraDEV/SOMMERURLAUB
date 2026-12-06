@@ -3,7 +3,7 @@
 # GameFace, max 5 ruled lines, no " and no ( ).
 
 nikki@NIKKI_001	Mama bekommt ein Baby, deshalb ist großes Durcheinander! Ich bin bei Onkel zu Gast. Ob es hier viele tolle Sachen gibt?
-nikki@NIKKI_002	Käfer sind schnell. Ich bin langsam. Ich habe nur 2 Beine. Die haben ganz viele. Ich verliere.
+nikki@NIKKI_002	Käfer sind schnell. Ich bin langsam. Ich habe nur zwei Beine. Die haben ganz viele. Ich verliere.
 nikki@NIKKI_003	Ich war zum ersten Mal angeln. Ein Fisch, der sogar nach falschen Ködern schnappt, ist noch gieriger als ich.
 nikki@NIKKI_004	Ich bin mit Dreikäsehoch durch Hügel und Felder gelaufen. Die Sonne schien hell. Der Wind tat richtig gut.
 nikki@NIKKI_005	Tante hat ein Foto gemacht. Ich habe das V-Zeichen gezeigt. Obwohl Tante hübsch ist, hat sie auch eine Kamera.
@@ -21,10 +21,10 @@ nikki@NIKKI_020	Heute habe ich aufs Haus aufgepasst. Ganz allein. Ganz für mich
 nikki@NIKKI_021	Das seltsame Ding war wirklich ein Wal-Ohrknochen. He, erzähl mir Geschichten vom weiten, weiten Meer.
 nikki@NIKKI_022	Im Wald war etwas Komisches, und es hat mich angeheult. Jedenfalls war es gruselig. Ich bin blitzschnell weggerannt.
 nikki@NIKKI_023	Die Schaukel saust hin und her. Wie lustig! Ich schwinge ganz hoch und bin Tarzan! Ein wilder Schrei!
-nikki@NIKKI_024	Mein erster Job ist Prunkwinden-Kapitän. Hoffentlich blühen ganz, ganz viele schöne Blumen.
+nikki@NIKKI_024	Meine erste Aufgabe ist Prunkwinden-Kapitän. Hoffentlich blühen ganz, ganz viele schöne Blumen.
 nikki@NIKKI_025	Ich habe heimlich ein Geheimversteck entdeckt! Da lag sogar eine halb aufgegessene Wassermelone. Weeeer war der Täter?
 nikki@NIKKI_026	Puh, harte Arbeit macht ganz schön müde. Ich habe Onkel auf dem Feld geholfen. Was für ein braver Junge ich bin!
-nikki@NIKKI_027	Knirsch, knirsch, Schabeeis. Wenn man viel Erdbeer- und Melonensirup draufgießt, wird die Zunge bunt wie bei einem Alien.
+nikki@NIKKI_027	Knirsch, knirsch, Schabeeis. Mit viel Erdbeer- und Melonensirup wird die Zunge bunt wie bei einem Außerirdischen.
 nikki@NIKKI_028	Der Melonendieb kann wirklich schnell weglaufen. Nächstes Mal lasse ich ihn bestimmt nicht entkommen. Glaube ich.
 nikki@NIKKI_029	Am Ende habe ich mich mit einem Dieb angefreundet... So ist das Leben eben.
 nikki@NIKKI_030	Nashornkäfer lieben süße Sachen. Huch, die sind genau wie wir. Vergessen das Zähneputzen und kriegen Schimpfe.
@@ -42,30 +42,30 @@ nikki@NIKKI_042	Die Prunkwinde ist leider verwelkt. Ob sie wohl hungrig war?
 nikki@NIKKI_044	Die erste Gottesanbeterin, die ich je sah, war Guts-kuns Geheimwaffe.
 nikki@NIKKI_045	Irgendetwas im Wald hat geblitzt! Darum hat mein Herz so geklopft, verstehst du?
 nikki@NIKKI_046	Ein knallrotes Zelt am Ufer des Teichs. Wer hat das aufgebaut? Ein Zelt in den Farben des Herbstes.
-nikki@NIKKI_047	Moe-neechan hat den Brief gelesen. Sie hat gar keinen Schwung mehr. Was ist los? Ein Mädchenherz ist kompliziert.
+nikki@NIKKI_047	Moe-neechan hat den Brief gelesen. Sie ist gar nicht mehr munter. Was ist los? Ein Mädchenherz ist kompliziert.
 nikki@NIKKI_048	Leb wohl, liebe Prunkwinde. Blüh nächstes Jahr irgendwo wieder, ja? Bestimmt. Versprochen.
 nikki@NIKKI_049	Bumm! Bumm-bumm! Eine neue junge Frau. Sie ist wunderschön, also gebe ich bei Papa an. Und vor Mama bleibt es geheim.
-nikki@NIKKI_050	In letzter Zeit hat Moe-neechan immer noch keinen Schwung. Ein Mädchenherz ist verwirrend.
+nikki@NIKKI_050	In letzter Zeit ist Moe-neechan einfach nicht mehr munter. Ein Mädchenherz ist verwirrend.
 nikki@NIKKI_051	Niemand glaubt mir, kein kleines bisschen. Jetzt werde ich eben ein bisschen frech. Nur ein bisschen.
 nikki@NIKKI_052	Onkel, Tante und Moe-neechan halten eine Besprechung. Es geht um diese Bupertät, weißt du.
 nikki@NIKKI_053	Ich bin im Wald wieder diesem seltsamen Wesen begegnet. Das seltsame Wesen liebt süße Sachen.
 nikki@NIKKI_054	Die Maschine vom Wolfsmädchen. Ich locke das Gespenst hinein und mache ein Foto. Was für eine tolle Idee!
 nikki@NIKKI_055	Mir wurde im heißen Bad schwindelig und ich hatte einen komischen Traum. Ich bin wohl auch in der Bupertät.
-nikki@NIKKI_056	So aufregend, so spannend. Aber wenn es ein Alien ist, wird seine Rache gruselig. So gruselig.
+nikki@NIKKI_056	So aufregend, so spannend. Aber wenn es ein Außerirdischer ist, wird seine Rache gruselig. So gruselig.
 nikki@NIKKI_057	Onkel, Tante, alles Gute zum Hochzeitstag. Ihr zwei bleibt für immer und ewig glücklich.
 nikki@NIKKI_058	Ich hasse Schlangen. Aber ich mag Aal, deshalb ist das schwierig.
 nikki@NIKKI_059	Der große Plan: ein Erfolg? Ein Reinfall? Auf dem Foto war ein Japanischer Wolf.
 nikki@NIKKI_060	Das geheime Buch aus der Höhle. Ein Kinderschatz aus dem Krieg. Es war tatsächlich ein englisches Wörterbuch.
 nikki@NIKKI_061	Moe-neechan hat wieder Mut gefasst. Auch wenn du auf der Oberschule bist, spiel mit mir, ja? Versprochen?
-nikki@NIKKI_063	Ganz oben auf dem Berg Teppen schmeckt die Luft richtig, richtig gut, und man sieht weit weg, bumm!
+nikki@NIKKI_063	Ganz oben auf dem Berg Teppen schmeckt die Luft richtig, richtig gut, und man kann ganz weit sehen, bumm!
 nikki@NIKKI_064	Strömender Regen. Unterstellen. Als es aufhörte, eine glitzernde Regenbogenbrücke. Ich sah klar bis zum fernen Wald.
 nikki@NIKKI_065	Heute habe ich mich mit dem Wolfsmädchen verlobt. Ich mache mir Sorgen, ob ich sie richtig versorgen kann.
 nikki@NIKKI_066	In einem riesig großen Baum fließt ganz viel Wasser. Ich höre es, plitscher-platscher, plitscher-platscher.
 nikki@NIKKI_067	Leb wohl, Frau, die ich liebte. Du mochtest den Japanischen Wolf lieber als mich, nicht wahr?
 nikki@NIKKI_068	Immer im Kreis, mir wird schwindelig. Immer im Kreis. Die Blumen, der Himmel, alles soll sich drehen!
 nikki@NIKKI_069	Hust, hust. Als ich eine Sommererkältung hatte, legte Tante ihre Stirn an meine, und mein Herz klopfte... Ich wäre gern ein Kind hier.
-nikki@NIKKI_070	Mein kleiner Bruder ist geboren. Ich freue mich. Aber die Ferien sind fast vorbei. Ich bin froh. Ich bin traurig.
-nikki@NIKKI_071	Sie verschwand auf der Suche nach Sonnenblumen. Sie waren ein Geschenk für mich. Shirabe, danke, danke.
+nikki@NIKKI_070	Mein kleiner Bruder ist geboren. Ich freue mich. Aber die Ferien sind fast vorbei. Ich bin glücklich. Ich bin traurig.
+nikki@NIKKI_071	Sie verschwand auf der Suche nach Sonnenblumen. Die waren ein Geschenk für mich. Shirabe, danke, danke.
 nikki@NIKKI_072	Heute war ein wunderbarer Tag voller Nichts.
 nikki@NIKKI_073	Heute war ein wunderbarer Tag voller Nichts.
 nikki@NIKKI_074	Heute war ein wunderbarer Tag voller Nichts.

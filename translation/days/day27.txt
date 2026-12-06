@@ -2,19 +2,19 @@
 # --- E2760: D07 -- Saori's camp (Saori says goodbye)
 E2760.0	Saori	Mach es gut, du Rotzgöre.
 E2760.1	Boku	Hä?
-E2760.2	Saori	Morgen steige ich vom Berg hinab und fahre zurück an die Uni.
+E2760.2	Saori	Morgen gehe ich vom Berg runter und fahre zurück an die Uni.
 E2760.3	Boku	...Ach so.
 E2760.4	Saori	Ohh... bist du traurig?
 E2760.5	Boku	Warum sollte ich?
 E2760.6	Saori	...Na ja...
-E2760.7	Boku	Ich bin überhaupt nicht, kein bisschen, nicht ein Krümelchen, nicht die Spur, gaaar nicht traurig! // Du fehlst mir weniger als das Zäpfchen einer kleinen Ameise!
-E2760.8	Saori	Ach, sicher, sicher...
+E2760.7	Boku	Ich bin überhaupt nicht, kein bisschen, nicht ein Krümelchen, nicht die Spur, gaaar nicht traurig! // Du fehlst mir weniger als das Halszäpfchen einer kleinen Ameise!
+E2760.8	Saori	Ach ja, schon klar...
 E2760.9	Saori	Aber... danke für alles. // Dieser Sommer hat ganz schön Spaß gemacht...
 E2760.10	Boku	Nächstes Jahr...
 E2760.11	Saori	Hm?
 E2760.12	Boku	Kommst du nächstes Jahr auch wieder...?
-E2760.13	Saori	Ja, natürlich. // Wölfe gibt es hier irgendwo nämlich ohne Zweifel...
-E2760.14	Boku	Kommst du, weil du die Wölfe treffen willst?
+E2760.13	Saori	Ja, natürlich. // Hier irgendwo soll es nämlich ganz sicher Wölfe geben...
+E2760.14	Boku	Kommst du, weil du die Wölfe sehen willst?
 E2760.15	Saori	Na klar.
 E2760.16	Boku	......
 E2760.17	Saori	Ach, dieses Jahr habe ich viel mehr Gepäck mitgebracht als sonst, das Einpacken wird lästig...
@@ -27,13 +27,13 @@ E2720.1	Tante	Hä? Na, bevor ihr alle zur Radio-Gymnastik aufwacht, Boku-kun...
 E2720.2	Tante	Vor der Radio-Gymnastik habe ich die Wäsche und das Frühstück // schon alles, alles fertig.
 
 # --- E2710: H26 -- the workshop
-E2710.0	Onkel	Heute Abend mache ich den Ofen auf, also komm schauen. // Ein ganzer Berg voller Schätze!
+E2710.0	Onkel	Heute Abend mache ich den Ofen auf, also komm und schau es dir an. // Ein ganzer Berg voller Schätze!
 E2710.1	Onkel	Ob das auf dem Foto wohl wirklich ein Japanischer Wolf ist...
 E2710.2	Boku	Warum?
 E2710.3	Onkel	War nur so ein Gefühl... // Vielleicht lebt auf diesem Berg etwas noch Geheimnisvolleres und Erhabeneres, etwas Unbekanntes.
 E2710.4	Boku	Hä? Onkel, weißt du irgendetwas?
 E2710.5	Onkel	Tja, wer weiß...
-E2710.6	Onkel	Boku-kun, heute Abend mache ich den Ofen auf, also komm schauen. Das wird spannend!
+E2710.6	Onkel	Boku-kun, heute Abend mache ich den Ofen auf, also komm und schau es dir an. Das wird spannend!
 
 # --- E2712: G01 -- living room (the tanka again)
 E2712.0	Onkel	Im Grillenlied / erzittert / meines Ofens / noch zarte Flamme; / möge mein Kind von ihr umarmt sein. // Verstehe... wenn ich so bin, dann bin ich wohl auch noch ein kleines Gefäß...
@@ -43,11 +43,11 @@ E2712.1	Onkel	Was läuft denn im Fernsehen?
 
 # --- E2714: H13 -- behind the workshop (the kiln opened)
 E2714.0	Onkel	Hmm, das ist gar nicht übel gelungen.
-E2714.1	Onkel	An was für ein Motiv wage ich mich wohl als nächstes?
+E2714.1	Onkel	An was für ein Motiv wage ich mich wohl als Nächstes?
 
 # --- E2730: G16 -- Moe's bed
 E2730.0	Boku	Onee-chan, kann es sein, dass du richtig gern schläfst...
-E2730.1	Moe	Ja. Wenn ich Zeit hätte, würde ich am liebsten jeden Tag etwa fünfzehn Stunden schlafen...
+E2730.1	Moe	Ja. Wenn ich Zeit hätte, würde ich am liebsten jeden Tag so fünfzehn Stunden schlafen...
 E2730.2	Moe	Oh, was ist das denn?
 E2730.3	Boku	Das... Ubli-bubli-bon.
 E2730.4	Moe	Was ist das? // Nanu, da sind ein englisches Wörterbuch und... ein zerfledderter Brief drin.
@@ -60,7 +60,7 @@ E2730.10	Boku	Ja, lies vor, lies vor!
 E2730.11	(voice only)
 E2730.12	Moe	...Der Brief war leider auch auf Englisch.
 E2730.13	Boku	(stöhn)...
-E2730.14	Moe	Was mache ich nur? Selbst wenn ich ihn übersetzen wollte, mein Wörterbuch liegt in der Schule... // Ob hier irgendwo ein englisches Wörterbuch herumliegt?
+E2730.14	Moe	Was mache ich nur? Selbst wenn ich ihn übersetzen wollte: Mein Wörterbuch liegt ja in der Schule... // Ob hier irgendwo ein englisches Wörterbuch herumliegt?
 E2730.15	Boku	...Onee-chan, machst du das mit Absicht?
 E2730.16	Moe	Hä? Was? Waaas? Was meinst du?
 E2730.17	Moe	Bis zum Abendessen habe ich den Brief übersetzt.
@@ -75,8 +75,8 @@ E2732.3	Moe	Heute ist wieder ein Abend, an dem man dem Flüstern der Herbstinsek
 E2732.4	Boku	......
 E2732.5	Moe	Die Wolken sind so schön, vom Mondlicht beschienen.
 E2732.6	Moe	Wenn wir hier zur selben Zeit denselben Himmel und dieselben Wolken sehen könnten wie in der Stadt, // dann könnten wir, selbst nachdem du heimgefahren bist, Boku-kun, am Telefon... // denselben Himmel ansehen und mit demselben Gefühl über dieselben Dinge reden.
-E2732.7	Moe	Ach... ich bin wohl doch eine trübe Tasse, was? // Was mache ich um diese Uhrzeit draußen?
-E2732.8	Moe	Irgendwie... seit ich diesen alten Brief gelesen habe, // sind meine Sorgen vielleicht winzig klein? // ...denke ich mir, und mein Kopf ist ganz durcheinander und dreht sich im Kreis...
+E2732.7	Moe	Ach... ich bin wohl doch eine trübe Tasse, hm? // Was mache ich um diese Uhrzeit draußen?
+E2732.8	Moe	Irgendwie... nachdem ich diesen alten Brief gelesen habe, // sind meine Sorgen vielleicht doch winzig klein? // ...so was denke ich mir, und mein Kopf ist ganz durcheinander und dreht sich im Kreis...
 E2732.9	Boku	Aber wem gehört er denn?
 E2732.10	Moe	Ich weiß nicht, wem, aber, hmm, wie soll ich sagen... // das muss jemand mit einem sehr warmen Herzen zurückgelassen haben...
 E2732.11	Moe	Ab morgen...
@@ -84,11 +84,11 @@ E2732.12	Boku	Was?
 E2732.13	Moe	Ab morgen gebe ich mir Mühe... das habe ich mir ein bisschen vorgenommen.
 
 # --- E2740: H17 -- the woodshed
-E2740.0	Shirabe	Sie haben gestern das Feuer im Hangofen gelöscht, aber wenn man nahe herangeht, ist er noch warm.
+E2740.0	Shirabe	Gestern wurde das Feuer im Hangofen gelöscht, aber wenn man nah herangeht, ist er immer noch warm.
 E2740.1	Shirabe	Wo wir gerade davon reden: Früher, als ich im Ofen Verstecken gespielt habe, // hat Papa furchtbar mit mir geschimpft...
 
 # --- E2741: G06 -- TV room
 E2741.0	Shirabe	Das bleibt nur unter uns... // Früher hat Shirabe einmal die Keramik ganz hinten in Papas Werkstatt // mitsamt dem Regal umgeworfen...
-E2741.1	Boku	Hä? Was bist du denn für ein schlimmes Kind!
+E2741.1	Boku	Hä? Du bist ja echt schlimm!
 E2741.2	Shirabe	Was ich eben gesagt habe... bleibt ein absolutes Geheimnis vor allen, abgemacht?
 E2741.3	Shirabe	Aber das Brennen ist vorbei, also gibt es jetzt wieder mehr von Papas misslungenen Stücken, // die ich nach Herzenslust kaputtschlagen kann, klirr, klirr!

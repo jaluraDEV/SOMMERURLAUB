@@ -8,7 +8,7 @@ E1405.4	Boku	Ach komm, sag du doch zuerst.
 E1405.5	Shirabe	Du zuerst!
 E1405.6	Boku	......Kann es sein, dass wir beide nicht schwimmen können?
 E1405.7	Shirabe	......
-E1405.8	Shirabe	So, wir sind gleich am Kap der Winde. // Mit vollem Elan und ganzer Kraft, auf geht's!
+E1405.8	Shirabe	So, wir sind gleich am Kap der Winde. // Mit vollem Elan und voller Kraft, auf geht's!
 # NOTE E1405.1-.2: Eine Aeusserung ueber zwei Meldungen: eine stille Pause, dann Bokus Gegenfrage (Stilbibel § 9).
 
 # --- E1406: C18 -- the Cape of Winds
@@ -34,22 +34,22 @@ E1402.1	Shirabe, Moe, Boku, Tante	Gochisosama deshita.
 E1402.2	Onkel	Mmm, heute ist wieder schönes Wetter.
 E1402.3	Tante	Sagt mal, ihr geht also doch zusammen zum Kap der Winde?
 E1402.4	Shirabe	Ja, wir gehen!
-E1402.5	Onkel	Jedenfalls ist es dorthin weit, also trödelt unterwegs nicht so viel herum, verstanden? // Wenn ihr bis zum Abend nicht ankommt und kurz vorm Heulen seid, braucht ihr bei Papa nicht zu jammern.
+E1402.5	Onkel	Jedenfalls ist es dorthin weit, also trödelt unterwegs nicht so viel herum, verstanden? // Wenn ihr bis zum Abend nicht ankommt und kurz vorm Heulen seid, braucht ihr bei Papa gar nicht zu jammern.
 E1402.6	Shirabe	Ja, verstanden.
-E1402.7	Shirabe	Also dann, folge Shirabe ordentlich. // Erst mal geht Shirabe schon bis zur neuen Brücke vor.
+E1402.7	Shirabe	Also dann, komm Shirabe ordentlich hinterher. // Shirabe geht erst mal bis zur neuen Brücke vor.
 
 # --- E1420: H06 -- garden off the veranda; H08 -- the yard (the aunt's war story)
 E1420.0	Tante	Morgen ist schon der Grabbesuch... // Bokus Sommerferien sind schon zur Hälfte um, nicht wahr?
 E1420.1	Boku	He, welcher Krieg ist denn am morgigen Tag zu Ende gegangen?
-E1420.2	Tante	Ja, morgen ist der Gedenktag zum Kriegsende... // an dem Tag ging der Pazifikkrieg zu Ende, als Tante ungefähr so alt war wie du jetzt, Boku-kun. // Tante ist in einer Hafenstadt auf Hokkaido namens Otaru aufgewachsen, // und eines Morgens, als ich auf den Hügel nahe unserem Haus stieg, // lagen da auf einmal ganz viele große amerikanische Kriegsschiffe im Hafen. // Tante hat so einen Schreck bekommen, dass ich schnell ins Haus zurückgelaufen bin und mich versteckt habe.
+E1420.2	Tante	Ja, morgen ist der Gedenktag zum Kriegsende... // An dem Tag ging der Pazifikkrieg zu Ende, als Tante ungefähr so alt war wie du jetzt, Boku-kun. // Tante ist in einer Hafenstadt auf Hokkaido namens Otaru aufgewachsen. // Und eines Morgens, als ich auf den Hügel nahe unserem Haus stieg, // lagen da auf einmal ganz viele große amerikanische Kriegsschiffe im Hafen. // Ich habe so einen Schreck bekommen, dass ich schnell ins Haus zurückgelaufen bin und mich versteckt habe.
 E1420.3	Boku	Hattest du Angst, Amerikaner zu treffen?
-E1420.4	Tante	Ja, denn man hatte uns beigebracht, wenn uns die amerikanischen Soldaten fangen, // streuen sie Salz über uns und knabbern uns vom Kopf her auf. // Aber weißt du, einer der amerikanischen Soldaten, die an Land kamen, // hob in der Gasse vor unserem Haus ein kleines streunendes Kätzchen auf, // und als ich heimlich durch einen Fensterspalt zusah, wie er "Miau... miau..." zu ihm sagte, // da dachte Tante: "Nanu, das ist ja ein Mensch genau wie wir."
+E1420.4	Tante	Ja, denn man hatte uns beigebracht, wenn uns die amerikanischen Soldaten fangen, // streuen sie Salz über uns und knabbern uns vom Kopf her auf. // Aber weißt du, einer der amerikanischen Soldaten, die an Land kamen, // hob in der Gasse vor unserem Haus ein kleines streunendes Kätzchen auf, // und als ich heimlich durch einen Fensterspalt zusah, wie er "Miau... miau..." zu ihm sagte, // da dachte ich: "Nanu, das ist ja ein Mensch genau wie wir."
 E1420.5	Tante	Seit jenem Tag sind nun schon dreißig Jahre vergangen...
 # NOTE E1420.0: Die Titelphrase im Dialog: "Bokus Sommerferien" (Stilbibel § 1).
 
 # --- E1412: G01 -- living room
 E1412.0	Onkel	Heute Abend ist es aber schwül...
-E1412.1	Onkel	Vielleicht sollte ich langsam mal zumindest den Ventilator herausholen.
+E1412.1	Onkel	Vielleicht sollte ich langsam wenigstens mal den Ventilator herausholen.
 
 # --- E1403: C04 -- far end of the log bridge
 E1403.0	Shirabe	Ah, da kommt er ja, da kommt er.
@@ -83,9 +83,9 @@ E1440.3	Shirabe	Das Kap der Winde ist nämlich ein wirklich schöner Ort.
 E1441.0	Shirabe	Die Sommerferien sind schon zur Hälfte vorbei. // Dabei gibt es noch so viele Dinge, die ich in den Ferien machen will. Wie überaus schrecklich.
 E1441.1	Boku	Was willst du denn machen?
 E1441.2	Shirabe	Dinge, die man nur im Sommer machen kann...
-E1441.3	Shirabe	Zum Beispiel die Fusselflocken von meinen dicken Wintersocken abzupfen...
+E1441.3	Shirabe	Zum Beispiel die Wollknötchen von meinen dicken Wintersocken abzupfen...
 E1441.4	Shirabe	Shirabe hat ganz brav gewartet, also wo bist du denn bloß hingegangen?
-E1441.5	Boku	Es war eben auf einmal schon Abend geworden.
+E1441.5	Boku	Es war eben auf einmal schon Abend.
 E1441.6	Boku	He, hast du irgendein neues Wolkenmodell gefunden?
 E1441.7	Shirabe	Nö.
 E1441.8	Shirabe	Weil Shirabe... geschlafen und dabei gesabbert hat.

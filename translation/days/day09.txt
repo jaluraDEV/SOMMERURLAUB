@@ -28,7 +28,7 @@ E0930.6	Moe	Prüfungsschülerin... was für eine öde Jugend.
 # --- E0931: G15 -- the sisters' room
 E0931.0	Moe	Ach, Schluss mit dem Lernen, Schluss... // So lästig...
 E0931.1	Moe	Ob wohl ein Krieg anfängt und die Aufnahmeprüfungen nächstes Jahr einfach so wegfallen?
-E0931.2	Moe	Aber wenn wirklich ein Krieg anfängt, wäre das auch ziemlich schlecht.
+E0931.2	Moe	Aber wenn wirklich ein Krieg anfängt, wäre das auch ein ziemliches Problem.
 
 # --- E0940: H10 -- garden corner where Shirabe watches ants
 E0940.0	Boku	Du hast wenige Freunde...

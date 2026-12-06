@@ -10,7 +10,7 @@
 # E0104, then E0107 (the desk), E0113, E0122, E0141.
 
 # --- E0171: H02 -- front of the house, gate
-E0171.0	Vater	Während der Sommerferien wird mein Sohn in Ihrer Obhut sein.
+E0171.0	Vater	Vielen Dank, dass mein Sohn die Sommerferien über bei Ihnen bleiben darf.
 E0171.1	Vater	Er ist zum ersten Mal so weit draußen auf dem Land, wo noch so viel Natur erhalten ist, // daher wirkt er wohl etwas überrascht, aber bitte kümmern Sie sich gut um ihn.
 E0171.2	Vater	Also dann, stell dich vor.
 E0171.3	Boku	Hallo, ich bin Boku.
@@ -26,21 +26,21 @@ E0174.1	Onkel	Freut mich, dich kennenzulernen, Boku-kun. Das war eine lange Reis
 # --- E0172: close-up (I32), no text.
 
 # --- E0175: I31 -- introductions close-up
-E0175.0	Onkel	Dieses Haus heißt Sorano, und ich bin dein Onkel Yusaku. // Sieh diesen Ort ab heute als dein eigenes Zuhause an und spiel hier nach Herzenslust.
+E0175.0	Onkel	Unsere Familie heißt Sorano, und ich bin dein Onkel Yusaku. // Sieh unser Haus ab heute als dein eigenes Zuhause an und spiel hier nach Herzenslust.
 # --- E0176: H02 -- front of the house, gate
 E0176.0	Onkel	Also dann, Onee-chan zuerst.
 
 # --- E0177: I31 -- introductions close-up
 E0177.0	Moe	Ich heiße Moe. // Ich bin die älteste Tochter in diesem Haus. Freut mich, dich kennenzulernen.
 E0177.1	Shirabe	Ich bin Shirabe. Es wird "Gedicht" geschrieben und "Shirabe" ausgesprochen.
-E0177.2	Shirabe	Unser Papa ist cool, oder? // Er ist Ke-ra-mi-ker. Er macht Teller und Reisschalen.
+E0177.2	Shirabe	Unser Papa ist klasse, oder? // Er ist Ke-ra-mi-ker. Er macht Teller und Reisschalen.
 # NOTE E0177.2: Im Japanischen steht togeika (Keramiker) in Katakana: Shirabe plappert ein
 #   Erwachsenenwort nach (Stilbibel § 8 Typ 1), deshalb silbenweise abgesetzt.
 
 
 # --- E0179: I31 -- introductions close-up
 E0179.0	Shirabe	Ich bin Shirabe. Es wird "Gedicht" geschrieben und "Shirabe" ausgesprochen.
-E0179.1	Shirabe	Unser Papa ist cool, oder? // Er ist Ke-ra-mi-ker. Er macht Teller und Reisschalen.
+E0179.1	Shirabe	Unser Papa ist klasse, oder? // Er ist Ke-ra-mi-ker. Er macht Teller und Reisschalen.
 
 # --- E0180: H01 -- front of the house, gate
 E0180.0	Erzaehler	Dort stand, wenn man so will, mein eher unscheinbarer Vater...
@@ -53,7 +53,7 @@ E0181.0	Tante	Erinnerst du dich noch an Tante? // Ich habe dir früher sogar mal
 E0182.0	Tante	Ich bin die jüngere Schwester deines Papas, Tante Kaoru. Wir verstehen uns schon gut, oder?
 
 # --- E0183: G13 -- Boku's room
-E0183.0	Tante	Dieses Zimmer kannst du ganz nach Lust und Laune benutzen.
+E0183.0	Tante	Dieses Zimmer kannst du ganz nach Lust und Laune nutzen.
 
 # --- E0184: G14 -- Boku's room
 E0184.0	Tante	Ich habe deinen Futon heute so lange in die Sonne gelegt, bis er aufgegeben hat, // darum ist er ganz weich und flauschig, perfekt zum Schlafen. // Du wirst tief und fest schlafen, eingehüllt in den Duft der Sonne.
@@ -62,14 +62,14 @@ E0184.2	(voice only)
 E0184.3	Boku	Tante ist echt super. // Das ist ja wie... eine Futon-Explosion!
 
 # --- E0185: G13 -- Boku's room
-E0185.0	Tante	Also dann, bis zum Abendessen... // ist noch ungefähr eine Stunde Zeit, würde ich sagen. // Geh ein bisschen im Haus oder im Garten spazieren. // Aber heute ist es schon spät, also darfst du nicht in die Berge gehen. // Das ist nun mal die Regel bei Tante zu Hause.
+E0185.0	Tante	Also dann, bis zum Abendessen... // bleibt wohl noch ungefähr eine Stunde Zeit. // Schau dich ein bisschen im Haus oder im Garten um. // Aber heute ist es schon spät, also darfst du nicht in die Berge gehen. // Das ist nun mal die Regel bei Tante zu Hause.
 
 # --- E0186: no text.
 
 # --- E0112: G01 -- living room
 E0112.0	Onkel	Boku-kun, wohnst du zum ersten Mal in einem Haus mit Veranda?
 E0112.1	[SEL]	Ja | Nein
-E0112.2	Onkel	Egal wo man in diesem Haus ist, es weht immer eine kühle, angenehme Brise herein... // Für alle Fälle haben wir zwar einen Ventilator, aber benutzt haben wir ihn kaum je.
+E0112.2	Onkel	Egal, wo man in diesem Haus ist, es weht immer eine kühle, angenehme Brise herein... // Für alle Fälle haben wir zwar einen Ventilator, aber benutzt haben wir ihn fast nie.
 E0112.3	Boku	Ach so.
 E0112.4	Onkel	Mhm. Früher waren die Häuser alle so. // Wenn der Boden ringsherum überall mit Beton zugegossen ist, // geht so etwas wohl nicht mehr...
 E0112.5	Onkel	Die hohen Decken sind schön, nicht wahr?
@@ -82,9 +82,9 @@ E0114.3	Onkel	Mhm. Onkel schenkt es dir.
 E0114.4	Boku	Juhu! Klasse!
 E0114.5	Onkel	Es ist aber ein gebrauchtes Set von Onkels Kind. // Ist das in Ordnung?
 E0114.6	Boku	Ja, klar! Zeig her, zeig her!
-E0114.7	Onkel	Dann bringe ich es dir nach dem Abendessen. // ...Warte voller Vorfreude darauf!
+E0114.7	Onkel	Dann bringe ich es dir nach dem Abendessen. // ...Warte schon mal gespannt darauf!
 E0114.8	Boku	Ja. Danke, Onkel.
-E0114.9	Erzaehler	Ich war so froh, dass mein Herz klopfte wie nach einem Wettlauf...
+E0114.9	Erzaehler	Ich war vor Freude so aufgeregt, dass mein Herz klopfte wie nach einem Wettlauf...
 
 # --- E0121: G03 -- kitchen
 E0121.0	Tante	Tante macht gleich frühmorgens nach dem Aufstehen die Wäsche, // also leg schmutzige Sachen bitte schon am Abend heraus.
@@ -126,9 +126,9 @@ E0103.2	Boku	...kimasu.
 E0104.0	Onkel	Mm! Das war lecker. // Gochisosama deshita.
 E0104.1	Shirabe, Moe, Tante	Gochisosama deshita.
 E0104.2	Boku	...deshita.
-E0104.3	Onkel	Boku-kun, oben auf dem Schreibtisch liegt etwas Schönes.
-E0104.4	Boku	Etwas Schönes oben auf dem Schreibtisch?
-E0104.5	Onkel	Genau. Geh und schau nach.
+E0104.3	Onkel	Boku-kun, auf dem Schreibtisch oben liegt etwas Schönes.
+E0104.4	Boku	Etwas Schönes auf dem Schreibtisch oben?
+E0104.5	Onkel	Genau, geh ruhig nachsehen.
 
 # --- E0107: G14 -- Boku's room; I19 -- the desk
 E0107.0	Boku	Nanu...?
@@ -141,12 +141,12 @@ E0113.1	Onkel	Gefällt dir das Insektenfang-Set? // Ich glaube, das war alles, w
 E0113.2	Boku	Tante, du baust Modelle, obwohl du ein Mädchen bist?
 E0113.3	Tante	Nanu, ist das denn komisch? // Tante bastelt alles Mögliche gern.
 E0113.4	Boku	Sag mal, wo ist das fertige Modell?
-E0113.5	Onkel	Das steht am Fenster von Onkels Werkstatt. // Komm es dir morgen ruhig anschauen, Boku-kun.
+E0113.5	Onkel	Das steht am Fenster von Onkels Werkstatt. // Komm doch morgen mal vorbei und schau es dir an, Boku-kun.
 E0113.6	Onkel	Kaoru, bringst du mir ein Bier...?
 E0113.7	Tante	Jeder macht seine Sachen selbst.
 
 # --- E0122: G01 -- living room
-E0122.0	Tante	Wenn du Durst hast, stehen Gerstentee und Milch im Kühlschrank, bedien dich ruhig. // Beides ist hausgemacht, deshalb ist es in den gleichen Flaschen. // Und in der Milch sind manchmal weiße Klümpchen, // aber die entstehen beim Abkochen im Topf, also mach dir darüber keine Sorgen.
+E0122.0	Tante	Wenn du Durst hast, stehen Gerstentee und Milch im Kühlschrank. Bedien dich ruhig. // Beides ist hausgemacht, deshalb ist es in den gleichen Flaschen. // Und in der Milch sind manchmal weiße Klümpchen, // aber die entstehen beim Abkochen im Topf, also mach dir darüber keine Sorgen.
 
 # --- E0141: G06 -- TV room
 E0141.0	Boku	...Was schaust du gern im Fernsehen?

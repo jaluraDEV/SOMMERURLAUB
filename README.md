@@ -85,7 +85,7 @@ xdelta3 -d -s "Boku no Natsuyasumi (Japan).bin" "Boku_no_Natsuyasumi_DE_SOMMERUR
 | Version | Original-Dump (vorher) | Gepatchtes Image (nachher) |
 |---|---|---|
 | Original (`SCPS-10088`) | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa` | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa` |
-| **SOMMERURLAUB v1.2.0** | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa` | `38ec178f22ba4a4b46f3e3f66f5425eea6b4b47f` |
+| **SOMMERURLAUB v1.2.0** | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa` | `cc8641a3468208615a362b6cac3fa7fbc69a591d` |
 | **SOMMERURLAUB v1.1.0** | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa` | `53c2cada6ccf819e984129af87b32622535a67c4` |
 | **SOMMERURLAUB v1.0.0** | `5959bf7d9835d0a60aeb0143e2d0fc564bfea9fa` | `eaddd03ef086c2af85c627c8af81b3edbe5a65f3` |
 

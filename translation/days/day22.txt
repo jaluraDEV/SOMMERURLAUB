@@ -5,7 +5,7 @@ E2221.1	Tante	Ach, so ist das? Danke für die wertvolle Information, Boku-kun.
 
 # --- E2260: D07 -- Saori's camp
 E2260.0	Saori	Wie lange ich dieses Jahr wohl hier bleibe?
-E2260.1	Saori	Uaaah... Ich habe mich verlegen und kann den Hals nicht mehr bewegen...
+E2260.1	Saori	Auaaa... Ich habe mich verlegen und kann den Hals nicht mehr bewegen...
 
 # --- E2202: G02 -- after breakfast (the wedding anniversary)
 E2202.0	Onkel	Gochisosama deshita.
@@ -23,8 +23,8 @@ E2220.1	Tante	Ich hatte es ganz vergessen.
 
 # --- E2212: G01 -- living room
 E2212.0	Boku	Onkel, vor wie vielen Jahren habt ihr beiden heute geheiratet?
-E2212.1	Onkel	Vor siebzehn Jahren. // Gedacht war es für den Tag davor, // aber das war ein Sonntag, und da hatte das Bezirksamt Suginami geschlossen.
-E2212.2	Onkel	So ist das also... siebzehn Jahre sind schon vergangen...
+E2212.1	Onkel	Vor siebzehn Jahren. // Eigentlich war es für den Tag davor geplant, // aber das war ein Sonntag, und da hatte das Bezirksamt Suginami geschlossen.
+E2212.2	Onkel	Ach ja... siebzehn Jahre ist das schon her...
 
 # --- E2210: H26 -- the workshop
 E2210.0	Onkel	Boku-kun, was für ein Mädchen wirst du wohl eines Tages heiraten?
@@ -41,7 +41,7 @@ E2210.6	Onkel	Sie hatte wohl eine Katze aufgesetzt, wie man so sagt, und einen H
 E2203.0	Boku	Irgendwie delikat, oder?
 E2203.1	Tante	Deluxe!
 E2203.2	Boku	...Das.
-E2203.3	Onkel	Ahem, heute...
+E2203.3	Onkel	Ähem, heute...
 E2203.4	Tante	Die Seite dort ist ohne Wasabi.
 E2203.5	Shirabe	Sushi!
 E2203.6	Boku	Sushi!
@@ -52,11 +52,11 @@ E2203.10	Boku	Bäh...
 E2203.11	Tante	Na, na.
 E2203.12	Boku	Ich fresse dich aaauf...
 E2203.13	Moe	Ich mag keinen Hamachi.
-E2203.14	Boku	Oh! Ich liebe ihn!
+E2203.14	Boku	Oh! Den esse ich richtig gern!
 E2203.15	Shirabe	Ich sagte nein!
 E2203.16	Boku	Onee-chan, gibt es noch etwas, das du nicht magst?
 E2203.17	Shirabe	Du kriegst Kappa!
-E2203.18	Boku	...Ich glaube, ich werde auf die schiefe Bahn geraten.
+E2203.18	Boku	...Ich glaube, ich gerate noch auf die schiefe Bahn.
 E2203.19	Moe	Du, wann geben wir ihnen das Geschenk?
 E2203.20	Onkel	Nun denn, zuerst ein paar Worte von Papa...
 E2203.21	Shirabe, Moe, Boku, Tante	Itadakimasu!
@@ -76,7 +76,7 @@ E2205.5	Moe	Cho wie Schmetterling. Eine Fliege!
 E2231.0	Moe	Sag mal, ob ich wohl auch einen Schatz fürs Leben finden kann?
 E2231.1	Boku	......?
 E2231.2	(unlabelled)	Sag mal, Onee-chan, was ist in deinem bisherigen Leben das Wichtigste?
-E2231.3	Moe	Was wäre das wohl? // Also, meine Eltern und Geschwister, meine besten Freunde und alle anderen Menschen, die mir nahestehen... // die sind mir natürlich alle sehr wichtig, aber abgesehen von ihnen... // fallen mir höchstens die schönen Erinnerungen aus meiner Kindheit ein... // etwas anderes Wertvolles fällt mir nicht ein...
+E2231.3	Moe	Was wäre das wohl? // Also, meine Eltern und Geschwister, meine besten Freunde und alle anderen Menschen, die mir nahestehen... // die sind mir natürlich alle sehr wichtig, aber abgesehen von ihnen... // sind es höchstens die schönen Erinnerungen aus meiner Kindheit... // etwas anderes Wertvolles fällt mir nicht ein...
 E2231.4	Boku	Hmm, Erinnerungen sind also dein wertvoller Schatz.
 E2231.5	Moe	Ja, und dann vielleicht noch diese Spieluhr.
 E2231.6	Moe	Diese Spieluhr hat so einen niedlichen Klang, weißt du.
@@ -92,11 +92,11 @@ E2204.0	Onkel	Gochisosama deshita.
 E2204.1	Shirabe, Moe, Boku, Tante	Gochisosama deshita.
 E2204.2	Tante	Onee-chan, Shirabe, vielen Dank für heute. // Papa und Mama werden eure Geschenke als Schatz fürs Leben aufbewahren.
 E2204.3	Moe	Schätze, hm... // Ich hätte auch gern etwas, das ich einen Schatz fürs Leben nennen kann...
-E2204.4	Onkel	Du bist erst fünfzehn, Moe. // Da wirst du von nun an doch noch so viele finden können, wie du willst, oder?
+E2204.4	Onkel	Du bist erst fünfzehn, Moe. // Da wirst du doch bestimmt noch so viele finden können, wie du willst, oder?
 E2204.5	Moe	Hmm, so sollte das Leben wohl sein...
-E2204.6	Moe	Da fällt mir ein: An unserer Schule, dieser übermotivierte Konrektor... // es heißt, er hätte im Krieg einen kostbaren Schatz hier in den Bergen hinterm Haus versteckt.
+E2204.6	Moe	Da fällt mir ein: An unserer Schule, dieser übereifrige Konrektor... // es heißt, er hätte im Krieg einen kostbaren Schatz hier in den Bergen hinterm Haus versteckt.
 E2204.7	Shirabe	Hä? Was, was, waaas...
-E2204.8	Onkel	Aber ein Schatz aus der Kriegszeit... wenn Kinder wie Shirabe und Moe ihn heute sähen, // käme er euch wahrscheinlich überraschend schäbig vor, denke ich.
+E2204.8	Onkel	Aber ein Schatz aus der Kriegszeit... wenn Kinder wie ihr, Shirabe und Moe, ihn heute säht, // käme er euch wahrscheinlich überraschend schäbig vor, denke ich.
 E2204.9	Moe	Was könnte das sein?
 E2204.10	Shirabe	Ein Lendenschurz!
 E2204.11	(voice only)

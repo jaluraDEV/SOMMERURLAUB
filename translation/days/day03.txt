@@ -15,7 +15,7 @@
 
 # --- E0301: G02 -- breakfast
 E0301.0	Onkel	Boku-kun, warst du schon am Teich? // Dort gibt es viele große Fische.
-E0301.1	Boku	Boah! Gaanz viele? Toll, toll!
+E0301.1	Boku	Echt?! Gaanz viele? Toll, toll!
 E0301.2	Onkel	Wenn du eine Angelrute benutzen willst, liegt sie im...
 E0301.3	Onkel	...Schuppen rechts vor der Küchentür. Nimm sie dir ruhig mit.
 E0301.4	Boku	Ja, verstanden. Danke, Onkel.
@@ -26,7 +26,7 @@ E0301.6	Shirabe, Moe, Boku, Tante	Itadakimasu!
 E0302.0	Onkel	Gochisosama deshita.
 E0302.1	Shirabe, Moe, Boku, Tante	Gochisosama deshita.
 E0302.2	Tante	He, Boku-kun, magst du Mais?
-E0302.3	Boku	Ja, den liebe ich! Schmeckt nämlich lecker!
+E0302.3	Boku	Ja, den esse ich für mein Leben gern! Schmeckt nämlich lecker!
 E0302.4	Tante	Also dann...
 E0302.5	Onkel	Boku-kun, hiermit ernenne ich dich zum Feldhelfer-Kapitän!
 E0302.6	(voice only)
@@ -62,7 +62,7 @@ E0340.2	Shirabe	Genau das nicht zu wissen nennt man ungehobelt.
 E0340.3	Boku	Was machst du hier jeden Tag?
 E0340.4	Shirabe	Das kann dir doch egal sein!
 E0340.5	Boku	Schaust du auf den Boden?
-E0340.6	Shirabe	Hä? Waruuuum sollte Shirabe denn auf die Erde starren?
+E0340.6	Shirabe	Hä? Waruuuum sollte Shirabe denn auf den Boden starren?
 E0340.7	Boku	Hier sind doch nur Ameisen.
 E0340.8	Shirabe	...Sag mal, hast du schon mal eine Ameisenkönigin gesehen?
 E0340.9	Boku	Hä?
@@ -73,23 +73,23 @@ E0340.11	Shirabe	Ich habe doch gesagt, lass mich in Ruhe!
 # NOTE E0340.10: nashinko ist ihre Wortschoepfung (Stilbibel § 7: bleibt als Klangwort).
 
 # --- E0305: G06 -- TV room (the high-school baseball broadcast)
-E0305.0	(voice only)	Die nationale Oberschul-Baseballmeisterschaft im Sommer. // Das erste Spiel heute: Asosan Minami aus Kumamoto // gegen die Chigi-Landwirtschaftsschule aus Miyagi. // Anfang des zweiten Innings, Asosan Minami am Schlag. // Chigi führt mit 2 zu 1, und ihr Ass Hoshigaki wirft! // Oh, ein großer Curveball... knapp vorbei. // Drei Balls in Folge für Satsuma, den Left Fielder auf Position sechs. Eine brenzlige Lage für Chigi!
-E0305.1	(voice only)	Die nationale Oberschul-Baseballmeisterschaft im Sommer. // Das zweite Spiel heute: die Hiroshima-Seefahrtsschule aus Hiroshima // gegen die Niigata-Inekari-Landwirtschaftsschule aus Niigata. // Ende des dritten Innings, Niigata Inekari am Schlag. // Auf dem Mound steht der Erstklässler Otafuku von Hiroshima Seefahrt. // Seine Ellenbogenverletzung hatte Sorgen bereitet, aber beim Werfen merkt man davon nichts, // und Hiroshima Seefahrt führt klar mit 3 zu 0 gegen Niigata Inekari.
-E0305.2	(voice only)	Die nationale Oberschul-Baseballmeisterschaft im Sommer. // Das dritte Spiel heute: Nemuro Ryuhyo aus Nord-Hokkaido // gegen die Pharmazie-Oberschule Toyama aus Toyama. // Wir sind am Ende des siebten Innings, Toyama Pharmazie am Schlag. // Nemuro Ryuhyos Ass Hanasaki musste im ersten Inning nach Toyamas Schlagserie viele Punkte abgeben, // doch ab dem zweiten Inning scheint er Toyamas Schlagmänner im Griff zu haben. // Dennoch steht es 8 zu 2, und Toyamas deutliche Führung hält.
-E0305.3	(voice only)	Die nationale Oberschul-Baseballmeisterschaft im Sommer. // Das vierte Spiel heute: Nagoya Daimyo Technik aus Aichi // gegen Okinawa Kaisen aus Okinawa. // Weil sich das dritte Spiel hinzog, begann die Partie etwa eine Stunde später. // Okinawa Kaisens Werfer Gushiken. Der erste Wurf... geschlagen! // Doch Tokugawa von Daimyo Technik scheint den Ball hoch in die Luft gesetzt zu haben. // Oh! Er fliegt weiter als gedacht... er fliegt und fliegt... er ist drüben! Ein Homerun gleich beim allerersten Wurf!
-E0305.4	(voice only)	Die nationale Oberschul-Baseballmeisterschaft im Sommer: die heutigen Ergebnisse. // Erstes Spiel: Asosan Minami aus Kumamoto // gegen die Chigi-Landwirtschaftsschule aus Miyagi. // Im zweiten Inning nutzte Asosan Minami eine Schwäche von Chigis Ass Hoshigaki aus, // erzielte eine Flut von Punkten und gewann souverän mit 7 zu 2. // Zweites Spiel: Hiroshima Seefahrt // gegen Niigata Inekari Landwirtschaft. // Bei Hiroshima Seefahrts Erstklässler Otafuku brach die befürchtete Ellenbogenverletzung wieder auf, // was die Siegesgöttin am Ende wohl auf die Seite von Niigata Inekari zog. // Beide Teams punkteten abwechselnd, und nach einem engen Spiel gewann Niigata Inekari mit 4 zu 3. // Drittes Spiel: Nemuro Ryuhyo aus Nord-Hokkaido // gegen Toyama Pharmazie. // Im ersten Inning geriet Nemuro Ryuhyo durch Toyamas Offensive mit acht Punkten in Rückstand, // holte jedoch im dritten und achten Inning auf, und in der Verlängerung, Anfang des elften Innings, schlug ihr Ass Hanasaki... // ...selbst ein Triple, und Nemuro drehte das Spiel noch zum 9-zu-8-Sieg. // Viertes Spiel: Nagoya Daimyo Technik aus Aichi // gegen Okinawa Kaisen aus Okinawa. // Tokugawa von Daimyo Technik entschied die Partie mit einem Homerun gleich beim ersten Wurf des ersten Innings: // Nagoya Daimyo Technik gewann mit 1 zu 0. // Das war Yoshimoto von NHN Osaka, live aus dem Koshien-Stadion.
+E0305.0	(voice only)	Die nationale Oberschul-Baseballmeisterschaft im Sommer. // Das erste Spiel heute: Asosan Minami aus Kumamoto // gegen die Chigi-Landwirtschaftsschule aus Miyagi. // Anfang des zweiten Innings, Asosan Minami am Schlag. // Chigi führt mit 2 zu 1, und ihr Ass Hoshigaki wirft! // Oh, ein weiter Curveball... knapp vorbei. // Drei Balls in Folge für Satsuma, den sechsten Schlagmann im Left Field. Eine brenzlige Lage für Chigi!
+E0305.1	(voice only)	Die nationale Oberschul-Baseballmeisterschaft im Sommer. // Das zweite Spiel heute: die Hiroshima-Seefahrtsschule aus Hiroshima // gegen die Niigata-Inekari-Landwirtschaftsschule aus Niigata. // Ende des dritten Innings, Niigata Inekari am Schlag. // Auf dem Mound steht Hiroshima Seefahrts Werfer Otafuku aus dem ersten Oberschuljahr. // Seine Ellenbogenverletzung hatte Sorgen bereitet, aber beim Werfen merkt man davon nichts, // und Hiroshima Seefahrt führt klar mit 3 zu 0 gegen Niigata Inekari.
+E0305.2	(voice only)	Die nationale Oberschul-Baseballmeisterschaft im Sommer. // Das dritte Spiel heute: Nemuro Ryuhyo aus Nord-Hokkaido // gegen die Pharmazie-Oberschule Toyama aus Toyama. // Wir sind am Ende des siebten Innings, Toyama Pharmazie am Schlag. // Nemuro Ryuhyos Ass Hanasaki musste im ersten Inning nach Toyamas Schlagserie viele Punkte abgeben, // doch ab dem zweiten Inning scheint er Toyamas Schlagmänner im Griff zu haben. // Dennoch steht es 8 zu 2, und Toyama liegt weiterhin klar in Führung.
+E0305.3	(voice only)	Die nationale Oberschul-Baseballmeisterschaft im Sommer. // Das vierte Spiel heute: Nagoya Daimyo Technik aus Aichi // gegen Okinawa Kaisen aus Okinawa. // Weil sich das dritte Spiel hinzog, begann die Partie etwa eine Stunde später. // Okinawa Kaisens Werfer Gushiken. Der erste Wurf... getroffen! // Doch Tokugawa von Daimyo Technik scheint den Ball hoch in die Luft geschlagen zu haben. // Oh! Er fliegt weiter als gedacht... er fliegt und fliegt... er ist drüben! Ein Homerun gleich beim allerersten Wurf!
+E0305.4	(voice only)	Die nationale Oberschul-Baseballmeisterschaft im Sommer: die heutigen Ergebnisse. // Erstes Spiel: Asosan Minami aus Kumamoto // gegen die Chigi-Landwirtschaftsschule aus Miyagi. // Im zweiten Inning nutzte Asosan Minami eine Schwäche von Chigis Ass Hoshigaki aus, // erzielte eine Flut von Punkten und gewann souverän mit 7 zu 2. // Zweites Spiel: Hiroshima Seefahrt // gegen Niigata Inekari Landwirtschaft. // Bei Hiroshima Seefahrts Neuling Otafuku brach die befürchtete Ellenbogenverletzung wieder auf, // was die Siegesgöttin am Ende wohl auf die Seite von Niigata Inekari lockte. // Beide Mannschaften punkteten abwechselnd, und nach einem engen Spiel gewann Niigata Inekari mit 4 zu 3. // Drittes Spiel: Nemuro Ryuhyo aus Nord-Hokkaido // gegen Toyama Pharmazie. // Im ersten Inning geriet Nemuro Ryuhyo durch Toyamas Offensive mit acht Punkten in Rückstand, // holte jedoch im dritten und achten Inning auf, und in der Verlängerung, Anfang des elften Innings, schlug ihr Ass Hanasaki... // ...selbst ein Triple, und Nemuro drehte das Spiel noch zum 9-zu-8-Sieg. // Viertes Spiel: Nagoya Daimyo Technik aus Aichi // gegen Okinawa Kaisen aus Okinawa. // Tokugawa von Daimyo Technik entschied die Partie mit einem Homerun gleich beim ersten Wurf des ersten Innings: // Nagoya Daimyo Technik gewann mit 1 zu 0. // Das war Yoshimoto von NHN Osaka, live aus dem Koshien-Stadion.
 
 # --- E0312: G01 -- living room
 E0312.0	Onkel	Onkels Feld ist nur für das, was wir selbst essen... // daher bauen wir auch nur so viel an, wie dafür nötig ist. // Bei allem gilt: Je entspannter, desto besser.
-E0312.1	Onkel	Danke für deine fleißige Hilfe heute auf dem Feld. // Onkels Feld ist klein, // vielleicht hat es für deine Hilfe gerade die richtige Größe, Boku-kun.
+E0312.1	Onkel	Danke für deine fleißige Hilfe heute auf dem Feld. // Onkels Feld ist ja klein, // darum hat es für deine Hilfe vielleicht gerade die richtige Größe, Boku-kun.
 
 # --- E0303: G02 -- dinner
 E0303.0	Onkel	Boku-kun! // Ganz hinten in Onkels Garten, drüben beim Tierstall, // führt ein Weg den Yukino-Fluss hinauf zum Glühwürmchenbach... // An diesem Bach schlüpfen jede Menge Glühwürmchen...
-E0303.1	Boku	Boah, Glühwürmchen! Die habe ich noch nie gesehen. Toll, toll... // Die sind bestimmt wunderschön, oder? Ich will sie sehen, ich will sie sehen!
+E0303.1	Boku	Oh, Glühwürmchen! Die habe ich noch nie gesehen. Toll, toll... // Die sind bestimmt wunderschön, oder? Ich will sie sehen, ich will sie sehen!
 E0303.2	Shirabe	Nanu? Du bist ja überraschend romantisch.
 E0303.3	Onkel	Aber der Weg ist nachts gefährlich, also darfst du nach Sonnenuntergang auf keinen Fall dorthin gehen. // Das ist nun mal die Regel bei Onkel zu Hause.
 E0303.4	Boku	Oooch! Wie schade.
-E0303.5	Tante	Du hättest die Glühwürmchen doch geheim halten können...
+E0303.5	Tante	Du hättest das mit den Glühwürmchen doch für dich behalten können...
 E0303.6	Onkel	Hahaha... Stimmt auch wieder.
 E0303.7	Onkel	Also dann, Itadakimasu!
 E0303.8	Shirabe, Moe, Boku, Tante	Itadakimasu!
@@ -112,7 +112,7 @@ E0332.3	Moe	Aber bis zum Ende der Sommerferien werde ich richtig gut sein!
 E0332.4	Moe	Bestimmt, vielleicht, ganz sicher...
 E0332.5	Boku	He, leih mir die Klarinette auch mal.
 E0332.6	Moe	Auf keinen Fall! Da setzt man doch den Mund an.
-E0332.7	Moe	In der Nachtbrise auf einem Instrument zu spielen fühlt sich so schön an...
+E0332.7	Moe	In der Nachtbrise auf einem Instrument zu spielen ist einfach herrlich...
 
 # --- E0341: G06 -- TV room
 E0341.0	Shirabe	Ich habe doch gerade erst gegessen und habe schon wieder Hunger. // Ach, ich hätte so gern den Harusame-Salat von der Schulspeisung...

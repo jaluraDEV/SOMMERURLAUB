@@ -1,16 +1,16 @@
 # day17 (translation/days/README.md)
 
 # --- E1701: G02 -- breakfast (the Bath Lady is back)
-E1701.0	Shirabe	Die Badedame soll heute Morgen bei uns gewesen sein. // Dieses Jahr ist sie aber spät gekommen, nicht?
+E1701.0	Shirabe	Die Badedame soll heute Morgen bei uns gewesen sein. // Dieses Jahr ist sie aber spät gekommen, nicht wahr?
 E1701.1	Tante	Stimmt, sonst bringt sie doch immer Mitbringsel vom Sendai-Tanabata mit.
 E1701.2	Moe	Wo sie wohl ihr Zelt aufgeschlagen hat? // Letztes Jahr war es beim Großen Ginkgo.
-E1701.3	Tante	Dieses Jahr scheint sie bis zum Drachengott-Teich hineinzugehen.
+E1701.3	Tante	Dieses Jahr geht sie wohl noch weiter hinein, bis zum Drachengott-Teich.
 E1701.4	Boku	Eine Frage.
 E1701.5	Tante	Ja?
 E1701.6	Boku	Wer ist das?
-E1701.7	Onkel	Wolfs... mädchen. // Sie ist eine hübsche Studentin, die sich jeden Sommer hier in den Bergen vergräbt, // und deshalb kommt sie zu uns, um sich das Bad auszuleihen.
+E1701.7	Onkel	Wolfs... mädchen. // Sie ist eine hübsche Studentin, die sich jeden Sommer hier in den Bergen vergräbt, // und deshalb kommt sie zu uns, um unser Bad zu benutzen.
 E1701.8	Tante	Sie schleppt Unmengen Bücher mit und lebt im Zelt. // Wenn man beim Jizo-sama links geht und durch den Wald läuft, gibt es da doch einen großen Teich, oder?
-E1701.9	Onkel	Dieses Jahr scheint sie ihr Zelt dort aufgeschlagen zu haben, // also geh doch auch mal hinsehen, Boku-kun.
+E1701.9	Onkel	Dieses Jahr scheint sie ihr Zelt dort aufgeschlagen zu haben, // also schau doch auch mal bei ihr vorbei, Boku-kun.
 E1701.10	Onkel	Also dann, Itadakimasu!
 E1701.11	Shirabe, Moe, Boku, Tante	Itadakimasu!
 # NOTE E1701.7: Im Japanischen Silbe fuer Silbe buchstabiert; im Deutschen langsam abgesetzt (Stilbibel § 7).
@@ -21,7 +21,7 @@ E1720.1	Tante	Hmmm, sie lässt sich gar nicht mit einem Wort beschreiben.
 E1720.2	Boku	Warum?
 E1720.3	Tante	Weißt du... // sie ist eine bildhübsche junge Frau, die wie ein wohlerzogener junger Mann wirkt.
 E1720.4	Boku	...eine Tunte?
-E1720.5	Tante	Wenn ich noch etwas jünger wäre, würde ich auch gern alles Mögliche ausprobieren...
+E1720.5	Tante	Wenn ich noch etwas jünger wäre, würde ich auch gern noch mal alles Mögliche ausprobieren...
 # NOTE E1720.4: okama, gemaess Stilbibel § 12 uebersetzt.
 
 # --- E1712: G01 -- living room
@@ -33,7 +33,7 @@ E1710.0	Onkel	Dieses Jahr soll das Wolfsmädchen in der Nähe vom Drachengott-Te
 E1710.1	Boku	He, im Wald steht so eine seltsame Maschine.
 E1710.2	Onkel	...Eine seltsame Maschine? // Was für eine Maschine ist das denn?
 E1710.3	Boku	Sie macht "Blitz!" und leuchtet auf.
-E1710.4	Onkel	Das ist in der Tat eine seltsame Maschine.
+E1710.4	Onkel	Das ist wirklich eine seltsame Maschine.
 
 # --- E1705: G06 -- TV room
 E1705.0	Boku	Was könnte das wohl sein?
@@ -44,12 +44,12 @@ E1705.4	Shirabe	Das ist kein Flickwerk, das ist Patchin-Werk.
 # NOTE E1705.2: Patchin-Werk, Shirabes Wort fuer "Patchwork" (Glossar § 3).
 
 # --- E1730: G15 -- the sisters' room
-E1730.0	Moe	Ach, also wirklich, warum kommt denn überhaupt nichts?
+E1730.0	Moe	Ach Mensch, warum kommt denn überhaupt nichts?
 E1730.1	Boku	Was denn?
 E1730.2	Moe	......
-E1730.3	Moe	Wenn bis morgen keine Antwort kommt, nehme ich meinen Mut zusammen und rufe an...
+E1730.3	Moe	Wenn bis morgen keine Antwort kommt, nehme ich vielleicht meinen Mut zusammen und rufe an...
 
 # --- E1740: H09 -- garden corner where Shirabe watches ants
 E1740.0	Shirabe	Sag mal, gibt es bei euch auch einen Tante-Emma-Laden?
 E1740.1	Boku	Klar gibt es einen, aber wieso?
-E1740.2	Shirabe	Hier... ist es so tief auf dem Land, dass es keinen Tante-Emma-Laden gibt. // Dabei bin ich doch so trendbewusst.
+E1740.2	Shirabe	Hier... ist es so tief auf dem Land, dass es keinen Tante-Emma-Laden gibt. // Dabei habe ich doch so ein Gespür für die neueste Mode.

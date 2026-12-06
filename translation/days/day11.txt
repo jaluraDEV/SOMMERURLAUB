@@ -1,6 +1,6 @@
 # day11 (translation/days/README.md)
 # --- E1121: G03 -- kitchen
-E1121.0	Tante	Iiek! Was Moe gekauft hat, ist gar kein Mirin, sondern Salatöl! // Oh, nein! // Mein geschmorter Fisch ist ein Fisch Müllerin Art geworden!
+E1121.0	Tante	Ach du Schreck! Was Moe gekauft hat, ist gar kein Mirin, sondern Salatöl! // Oh neeein! // Aus meinem geschmorten Fisch ist Fisch Müllerin Art geworden!
 
 # --- E1130: G15 -- the sisters' room
 E1130.0	Moe	Ehehe... // Weißt du, gerade ist Onee-chan richtig glücklich...
@@ -9,13 +9,13 @@ E1130.2	Moe	Einfach so.
 E1130.3	Moe	Weil ich glücklich bin, darum.
 
 # --- E1172: I33 -- close-up
-E1172.0	Moe	Ach, morgen kommt ja schon wieder...
+E1172.0	Moe	Ach, bald ist ja schon wieder morgen...
 
 # --- E1101: G02 -- breakfast
 E1101.0	Onkel	Boku-kun, morgen kommt ein Mönch zu Onkel nach Hause, // und während er da ist, gehst du nicht spielen, sondern bleibst schön brav hier.
 E1101.1	Boku	Hä? Warum kommt denn ein Mönch?
 E1101.2	Onkel	Morgen, weißt du... // bei Onkel zu Hause gab es früher einen Jungen, // und morgen ist sein Todestag.
-E1101.3	Tante	Bei euch zu Hause, Boku-kun, // kommt doch manchmal auch ein Mönch an Opas Todestag, oder?
+E1101.3	Tante	Bei euch zu Hause, Boku-kun, // kommt an Opas Todestag doch auch manchmal ein Mönch, oder?
 E1101.4	Boku	...Ja.
 E1101.5	Onkel	Also dann, Itadakimasu!
 E1101.6	Shirabe, Moe, Boku, Tante	Itadakimasu!
@@ -25,7 +25,7 @@ E1102.0	Onkel	Gochisosama deshita.
 E1102.1	Shirabe, Moe, Boku, Tante	Gochisosama deshita.
 E1102.2	Moe	Ich gehe heute nach Sagi-no-sato, um einen Brief abzuschicken. Brauchst du sonst noch etwas?
 E1102.3	Tante	Ach, du gehst? // Dann kauf doch bei Yamashita noch Mirin.
-E1102.4	Moe	Verstanden!
+E1102.4	Moe	Wird gemacht!
 
 # --- E1120: H06 -- garden off the veranda, the washing line
 E1120.0	Tante	Ein wichtiger, wichtiger Brief~
@@ -35,7 +35,7 @@ E1120.3	Tante	Ein wichtiger, wichtiger Brief~
 
 # --- E1112: G01 -- living room
 E1112.0	Onkel	Bis zum Anfeuern des Ofens Ende des Monats möchte ich noch etwas mehr Feuerholz hacken. // Ich muss schnell eine neue Axt kaufen und die alte loswerden, die ich in den Schuppen geräumt habe...
-E1112.1	Onkel	Wo ich gerade davon rede, die Axt, die ich in den Schuppen gelegt hatte, ist verschwunden. // Es ist ja wohl kaum ein Kragenbär vorbeigekommen und hat sie mitgenommen...
+E1112.1	Onkel	Da fällt mir ein: Die Axt, die ich in den Schuppen gelegt hatte, ist verschwunden. // Es wird ja wohl kaum ein Kragenbär vorbeigekommen sein und sie mitgenommen haben...
 E1112.2	Onkel	Hm... das Windspiel klingt schön... eine angenehme Brise...
 
 # --- E1131: G15 -- the sisters' room
@@ -44,7 +44,7 @@ E1131.1	Boku	Warum wohl?
 E1131.2	Moe	Hmmm...
 E1131.3	Moe	Ehe... // Vielleicht, weil man schielt, wenn man sie die ganze Zeit anstarrt.
 E1131.4	Boku	...Hä?
-E1131.5	Moe	Ach, morgen kommt ja wieder...
+E1131.5	Moe	Ach, bald ist ja wieder morgen...
 
 # --- E1140: H09 -- garden corner where Shirabe watches ants
 E1140.0	Boku	Bekommt man von den Weichnudeln bei der Schulspeisung keine Bauchschmerzen? Die sind so fettig.
@@ -53,15 +53,15 @@ E1140.2	Boku	Aber ich mag Weichnudeln. // Ab der dritten Stunde riecht man sie s
 E1140.3	Shirabe	An unserer Schule... // wird das Brot nur an Weichnudel-Tagen kleiner und heißt "Diätbrot".
 
 # --- E1141: G06 -- TV room
-E1141.0	Shirabe	Wenn man ein Feuerwerk in den Wassereimer steckt, klingt das genau wie Ultraman.
+E1141.0	Shirabe	Wenn man einen Feuerwerkskörper in den Wassereimer steckt, klingt das genau wie Ultraman.
 E1141.1	Shirabe	Riechen deine Hände nicht nach Feuerwerk?
 
 # --- E1104: G02 -- after dinner
 E1104.0	Onkel	Gochisosama deshita.
 E1104.1	Shirabe, Moe, Boku, Tante	Gochisosama deshita.
-E1104.2	Moe	Übrigens, ich habe heute ein Mitbringsel aus Sagi-no-sato mitgebracht.
+E1104.2	Moe	Übrigens, ich habe heute ein Mitbringsel aus Sagi-no-sato dabei.
 E1104.3	Shirabe	Was denn, was deenn?
-E1104.4	Moe	Also, danach versammeln sich alle auf der Veranda!
+E1104.4	Moe	Also, gleich versammeln sich alle auf der Veranda!
 E1104.5	Shirabe	Was denn, was denn?
 E1104.6	Tante	Hm-hm-hm... Boku-kun, sollen wir dir einen Yukata anziehen?
 E1104.7	Boku	Wie?

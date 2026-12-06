@@ -1,6 +1,6 @@
 # day23 (translation/days/README.md)
 # --- E2360: D07 -- Saori's camp
-E2360.0	Saori	Boku-kun, wie viele Farbnamen kannst du sagen?
+E2360.0	Saori	Boku-kun, wie viele Farbnamen kennst du?
 E2360.1	Boku	Mmm, ganz viele.
 E2360.2	Saori	Welche Farbe hat dann der Himmel heute?
 E2360.3	Boku	Blau!
@@ -11,7 +11,7 @@ E2360.7	Boku	dann stechen dich die Mücken.
 
 # --- E2320: H10 -- the garden corner
 E2320.0	Tante	Boku-kun... von Bokus Sommerferien ist auch nur noch eine Woche übrig. // Mach schnell all das, was du noch machen willst, solange du kannst!
-E2320.1	Tante	Tante hätte auch gern Sommerferien, und wenn es auch nur etwa eine Woche wäre.
+E2320.1	Tante	Tante hätte auch gern Sommerferien, und wenn es nur etwa eine Woche wäre.
 # NOTE E2320.0: Die Titelphrase des Spiels im Dialog (Stilbibel § 1).
 
 # --- E2312: G01 -- living room
@@ -21,8 +21,8 @@ E2312.2	Onkel	Bald...
 E2312.3	Onkel	Der Hangofen... im Sommer ist das ganz schön heiß, weißt du.
 
 # --- E2330: G16 -- Moe's bed (the book from the shelter)
-E2330.0	Moe	Ach, ich habe wirklich auf gar nichts Lust... // Ich wünschte, ich könnte alles erledigen, während ich genau so hier liegen bleibe...
-E2330.1	Moe	Ach... ich wünschte, irgendwer, egal wer, würde mich aufmuntern.
+E2330.0	Moe	Ach, ich habe wirklich auf gar nichts Lust... // Ich wünschte, ich könnte einfach hier liegen bleiben und dabei alles erledigen...
+E2330.1	Moe	Ach... ich wünschte, irgendjemand würde mich aufmuntern, ganz egal wer.
 E2330.2	Moe	Oh, was ist das denn?
 E2330.3	Boku	Das... Ubli-bubli-bon.
 E2330.4	Moe	Was ist das? // Nanu, da sind ein englisches Wörterbuch und... ein zerfledderter Brief drin.
@@ -35,7 +35,7 @@ E2330.10	Boku	Ja, lies vor, lies vor!
 E2330.11	(voice only)
 E2330.12	Moe	...Der Brief war leider auch auf Englisch.
 E2330.13	Boku	(stöhn)...
-E2330.14	Moe	Was mache ich nur? Selbst wenn ich ihn übersetzen wollte, mein Wörterbuch liegt in der Schule... // Ob hier irgendwo ein englisches Wörterbuch herumliegt?
+E2330.14	Moe	Was mache ich nur? Selbst wenn ich ihn übersetzen wollte: Mein Wörterbuch liegt ja in der Schule... // Ob hier irgendwo ein englisches Wörterbuch herumliegt?
 E2330.15	Boku	...Onee-chan, machst du das mit Absicht?
 E2330.16	Moe	Hä? Was? Waaas? Was meinst du?
 E2330.17	Moe	Bis zum Abendessen habe ich den Brief übersetzt.
@@ -44,17 +44,17 @@ E2330.19	Moe	Sei stiiill! // Wenn ich mir vorstelle, dass da jemandes Geheimnis 
 # NOTE E2330.11: Umblaettern der Briefseiten, keine Stimme.
 
 # --- E2331: G15 -- the sisters' room
-E2331.0	Moe	Wo wir gerade davon reden, dieser Schatz vom Konrektor... // was mag das bloß wirklich sein?
+E2331.0	Moe	Da fällt mir ein, dieser Schatz vom Konrektor... // was mag das bloß wirklich sein?
 E2331.1	Moe	Komisch... irgendwie macht es mich doch ein bisschen neugierig.
 E2331.2	Boku	Du, ich habe tief in der Höhle etwas Seltsames gefunden.
 E2331.3	Moe	Hä, waaas? // Hmm, ich bin gerade im Faulenzer-Modus, also bring es morgen Mittag her.
 E2331.4	Moe	Onee-chan ist schon ganz schläfrig...
-E2331.5	Moe	Irgendwie... seit ich diesen alten Brief gelesen habe, // sind meine Sorgen vielleicht winzig klein? // ...denke ich mir, und mein Kopf ist ganz durcheinander und dreht sich im Kreis...
+E2331.5	Moe	Irgendwie... nachdem ich diesen alten Brief gelesen habe, // sind meine Sorgen vielleicht doch winzig klein? // ...so was denke ich mir, und mein Kopf ist ganz durcheinander und dreht sich im Kreis...
 E2331.6	Boku	Aber wem gehört er denn?
 E2331.7	Moe	Ich weiß nicht, wem, aber, hmm, wie soll ich sagen... // das muss jemand mit einem sehr warmen Herzen zurückgelassen haben...
 E2331.8	Moe	Ab morgen...
 E2331.9	Boku	Was?
-E2331.10	Moe	Ab morgen gebe ich mir Mühe... das habe ich mir ein bisschen vorgenommen.
+E2331.10	Moe	Ab morgen gebe ich mir Mühe... das dachte ich mir zumindest ein bisschen.
 
 # --- E2340: H10 -- garden corner where Shirabe watches ants
 E2340.0	Shirabe	Heute Morgen beim Gesichtwaschen ist mir etwas aufgefallen... // ist Angeln nicht unheimlich?
@@ -64,7 +64,7 @@ E2340.3	Shirabe	Heute Morgen beim Zähneputzen ist mir etwas aufgefallen... // D
 E2340.4	Shirabe	Denn wenn man vom Drachen hochgezogen würde // und einfach hoch hinauf in den Himmel flöge, wäre das doch ein sehr, sehr wundervolles Erlebnis!
 
 # --- E2341: G06 -- TV room
-E2341.0	Shirabe	Morgen zum Abendessen gibt es Frühlingsrollen, heißt es... // Chinesisches Essen ist für Shirabe zu fettig. Damit kann ich nichts anfangen.
+E2341.0	Shirabe	Morgen zum Abendessen gibt es Frühlingsrollen, heißt es... // Chinesisches Essen ist Shirabe irgendwie zu fettig. Das liegt mir einfach nicht.
 E2341.1	Boku	Und welches von Tantes Gerichten magst du dann?
 E2341.2	Shirabe	Ähm, Bratreis und Schwein süß-sauer...
 E2341.3	Boku	Das ist doch chinesisch.

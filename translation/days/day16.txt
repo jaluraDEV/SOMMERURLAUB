@@ -3,11 +3,11 @@
 E1602.0	Onkel	Gochisosama deshita.
 E1602.1	Shirabe, Moe, Boku, Tante	Gochisosama deshita.
 E1602.2	Onkel	Vorhin, vor der Gymnastik, habe ich eine Schaukel an den Baum gehängt.
-E1602.3	Tante	Ach? Wie schön. Die wurde jetzt schon drei Jahre lang nicht mehr benutzt, aber...
+E1602.3	Tante	Oh, wie schön! Die wurde jetzt schon drei Jahre lang nicht mehr benutzt, aber...
 E1602.4	Shirabe	Eine Schaukel! Eine Schaukel!
 
 # --- E1623: H08 -- the yard with the swing tree
-E1623.0	Tante	Eine Schaukel, hier oben in den Bergen... // das fühlt sich irgendwie an wie Heidi, das Mädchen aus den Alpen.
+E1623.0	Tante	Eine Schaukel, hier oben in den Bergen... // da fühlt man sich irgendwie wie Heidi, das Mädchen aus den Alpen.
 E1623.1	Tante	Hm-hm, vorhin hat Tante auch schon eine Runde geschaukelt.
 
 # --- E1612: G01 -- living room
@@ -21,7 +21,7 @@ E1612.6	Onkel	Nora stand eines Tages plötzlich vor unserem Tor. // Und am Ende 
 # NOTE E1612.5: nora, "Streunerin"; der Onkel erklaert den Namen, daher bleibt das Wort sichtbar (Glossar § 1).
 
 # --- E1610: H26 -- the workshop
-E1610.0	Onkel	Boku-kun, Onkels Spezialschaukel... // hast du schon mal auf ihr geschaukelt?
+E1610.0	Onkel	Boku-kun, Onkels Spezialschaukel... // hast du schon mal darauf geschaukelt?
 E1610.1	[SEL]	Ja | Nein
 E1610.2	Onkel	Ach so, dann pass aber gut auf beim Schaukeln.
 E1610.3	Onkel	Oh...... noch nicht? // Macht Spaß! Los, geh schnell schaukeln.
@@ -42,7 +42,7 @@ E1632.3	Moe	Denn ich habe das Gefühl, mein Spiel verleiht der Luft um mich heru
 E1632.4	Boku	Was soll das denn heißen?
 E1632.5	Moe	Was wohl... // So eine Art Edel-Landleben vielleicht?
 E1632.6	Boku	Glaube ich nicht.
-E1632.7	Moe	Au, wie grausam.
+E1632.7	Moe	Oh, wie grausam.
 E1632.8	Moe	Sag mal... // ob wohl schon mal jemand... versucht hat, die Sterne zu zählen?
 E1632.9	Moe	Wenn man genau hinsieht, ist selbst in der Dunkelheit zwischen den Sternen... // feiner Lichtstaub aus winzigen Körnchen... // Hast du nicht auch das Gefühl, dort steckt alles voller Sternenstaub?
 E1632.10	Moe	Als ich in der Grundschule auf Klassenfahrt in Tokio war...
@@ -58,6 +58,6 @@ E1641.0	Shirabe	Reden wir gar nicht mehr über die Schulspeisung?
 E1641.1	Shirabe	Werden die Marmeladenpäckchen bei euch im Schulranzen nicht zerquetscht?
 
 # --- E1642: H08 -- the yard with the swing tree
-E1642.0	Shirabe	Los, schaukle mal. Ich schaue dir kurz zu.
+E1642.0	Shirabe	Los, schaukle mal. Ich sehe dir kurz zu.
 E1642.1	Shirabe	Du schaukelst ja gar nicht schlecht.
 E1642.2	Shirabe	Aber Shirabe ist auf jeden Fall besser.

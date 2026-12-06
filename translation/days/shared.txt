@@ -95,21 +95,21 @@ E4020.0	Boku	Kalt...
 # --- E4022: A13 -- das Wespennest; G17 -- die Veranda
 E4022.0	Boku	Oje, oje......
 E4022.1	Boku	Aaaah!
-E4022.2	Tante	Endlich bist du aufgewacht. // Bei Wespennestern musst du gut aufpassen. // Es wäre schlimm, wenn du an einer wichtigen Stelle gestochen wirst.
+E4022.2	Tante	Endlich bist du aufgewacht. // Bei Wespennestern musst du gut aufpassen. // Es wäre schlimm, wenn du an einer wichtigen Stelle gestochen würdest.
 E4022.3	Tante	Ich dachte schon, du wärst gestorben, // aber so wie du aussiehst, bist du noch lange nicht am Ende!
 E4022.4	Tante	Schade... Während du ohnmächtig warst, Boku-kun, // wollten wir alle zusammen etwas richtig Leckeres essen.
 
 # --- E4023: C04 -- Ende der Baumstammbruecke; G17 -- die Veranda
 E4023.0	Boku	Oje, oje......
 E4023.1	Boku	Aaaah!
-E4023.2	Tante	Endlich bist du aufgewacht. // Bei Wespennestern musst du gut aufpassen. // Es wäre schlimm, wenn du an einer wichtigen Stelle gestochen wirst.
+E4023.2	Tante	Endlich bist du aufgewacht. // Bei Wespennestern musst du gut aufpassen. // Es wäre schlimm, wenn du an einer wichtigen Stelle gestochen würdest.
 E4023.3	Tante	Ich dachte schon, du wärst gestorben, // aber so wie du aussiehst, bist du noch lange nicht am Ende!
 E4023.4	Tante	Schade... Während du ohnmächtig warst, Boku-kun, // wollten wir alle zusammen etwas richtig Leckeres essen.
 
 # --- E4024: D10; G17 -- die Veranda
 E4024.0	Boku	Oje, oje......
 E4024.1	Boku	Aaaah!
-E4024.2	Tante	Endlich bist du aufgewacht. // Bei Wespennestern musst du gut aufpassen. // Es wäre schlimm, wenn du an einer wichtigen Stelle gestochen wirst.
+E4024.2	Tante	Endlich bist du aufgewacht. // Bei Wespennestern musst du gut aufpassen. // Es wäre schlimm, wenn du an einer wichtigen Stelle gestochen würdest.
 E4024.3	Tante	Ich dachte schon, du wärst gestorben, // aber so wie du aussiehst, bist du noch lange nicht am Ende!
 E4024.4	Tante	Schade... Während du ohnmächtig warst, Boku-kun, // wollten wir alle zusammen etwas richtig Leckeres essen.
 # NOTE E4022-E4024: gleiche Sprachaufnahme an drei Orten (Wespennest, Baumstammbruecke, Sturz bei D10).
@@ -196,8 +196,8 @@ E6000.1	Saori	......
 E6000.2	Boku	Freust du dich gar nicht?
 E6000.3	Saori	Irgendwie... na ja.
 E6000.4	Boku	Warum ist das wohl so?
-E6000.5	Saori	Es geht einfach nicht.
-E6000.6	Boku	Aber jetzt bist du auf einen Schlag berühmt, große Schwester!
+E6000.5	Saori	Ich kann mich einfach nicht freuen.
+E6000.6	Boku	Aber jetzt bist du auf einen Schlag berühmt!
 E6000.7	Saori	Haha... Dummchen. Kennst du den Nipponibis? // Da finde ich endlich einen Lebensraum der Wölfe und darf es keinem verraten.
 E6000.8	Boku	...Hä?
 E6000.9	Saori	Aber warum kommt er ausgerechnet zu Zuckerwasser? // Es gibt zwar Berichte, dass sie Salz mögen...
@@ -225,7 +225,7 @@ E6004.9	Saori	Du hast die Schlange gesehen und bist weggerannt, stimmts?
 E6004.10	Boku	......
 E6004.11	[SEL]	Bin weggerannt | War halb so wild
 E6004.12	Saori	Ahaha...
-E6004.13	Boku	Hast du ein Problem damit? Das verletzt mich irgendwie...
+E6004.13	Boku	Hast du was zu meckern? Das verletzt mich irgendwie...
 E6004.14	Saori	...Hehe, tut mir leid. // Aber weißt du, jemand, der ein bisschen Angst hat...
 E6004.15	Saori	Schmatz!
 E6004.16	Saori	...hat seinen Reiz.
@@ -235,7 +235,7 @@ E6004.19	Saori	Gerade die Leute, die vor der Natur gar keine Ehrfurcht haben, //
 E6004.20	Boku	Geht es jetzt um fremde Länder?
 E6004.21	Boku	Hicks!
 E6004.22	Saori	Nein.
-E6004.23	Saori	Um genau hier.
+E6004.23	Saori	Um diese Gegend hier.
 E6004.24	Boku	...Brüste?
 E6004.25	Boku	Hicks!
 E6004.26	Saori	...Nicht ganz. // Verstehe... Ich habe einem Grundschüler einen Kuss gegeben, also muss ich ihn wohl heiraten.
@@ -257,11 +257,11 @@ E6004.40	Boku	Ach, Wolfsmädchen...
 # --- E6005: D07 -- Saoris Lager
 E6005.0	Saori	Hier, Boku-kun, deine Fotos sind fertig.
 E6005.1	Saori	Hier, Boku-kun, deine Fotos sind fertig.
-E6005.2	Erzaehler	In diesem Augenblick dachte ich nach: // Gab es nicht irgendeinen Weg, // jenes seltsame Gespenst zu Saoris Apparat zu locken?
+E6005.2	Erzaehler	In diesem Augenblick überlegte ich: // Gab es nicht irgendeinen Weg, // jenes seltsame Gespenst zu Saoris Apparat zu locken?
 E6005.3	Erzaehler	Ja... ich wusste, // was jenes seltsame Gespenst am liebsten fraß...
 
 # --- E8000: G02 -- Esszimmer
-E8000.0	(unlabelled)	Ein Hochsommer-Ofen, kühl beim Anfassen.
+E8000.0	(unlabelled)	Ein Ofen im Hochsommer, kühl beim Anfassen.
 
 # --- E8001: G02 -- Esszimmer
 E8001.0	(unlabelled)	Hier hängen ein Kalender, Schulmitteilungen, der Speiseplan der Schulspeisung und so weiter.
@@ -297,7 +297,7 @@ E8011.0	(unlabelled)	Auf dem Hausaltar liegen ein wenig Reis und Süßigkeiten a
 E8012.0	(unlabelled)	Zusammen mit ein paar Comics liegen hier Schulbücher für die dritte Klasse.
 
 # --- E8013: G14 -- Bokus Zimmer
-E8013.0	(unlabelled)	Ein zerknüllter Klassenarbeitszettel. Darauf steht "Sorano Shirabe".
+E8013.0	(unlabelled)	Einen zerknüllten Testbogen gefunden. Darauf steht "Sorano Shirabe".
 
 # --- E8015: H17 -- der Holzschuppen
 E8015.0	(unlabelled)	Neben dem Schuppen sind Bündel aus gespaltenem Feuerholz aufgestapelt.
@@ -370,7 +370,7 @@ E8061.0	(unlabelled)	Auf dem Bootsboden ein vertrockneter Seestern und eine Bana
 E8062.0	(unlabelled)	Ein alter Brunnen, innen stockdunkel... Unheimlich und ein bisschen muffig.
 
 # --- E8064: D07 -- Saoris Lager
-E8064.0	(unlabelled)	Ein großer Stapel Bücher, in den der Geruch von Lagerfeuerrauch eingezogen ist.
+E8064.0	(unlabelled)	Ein großer Stapel Bücher, in denen der Geruch nach Lagerfeuerrauch hängt.
 
 # --- E8065: D07 -- Saoris Lager
 E8065.0	(unlabelled)	Am Boden des Topfes noch einen kleinen Rest Kaffee gefunden.
@@ -397,12 +397,12 @@ E4028.2	Tante	Volltreffer! Herzlichen Glückwunsch!
 E4028.3	(voice only)
 E4028.4	Tante	Schade, das war daneben.
 E4028.5	Tante	Tataaa, leider daneben! // Übrigens sind im Kühlschrank auch die Zutaten fürs Frühstück, also pass ein bisschen auf.
-E4028.6	Tante	Leider daneben. // Bald sind die Sommerferien vorbei, also streng dich an, Boku-kun!
+E4028.6	Tante	Leider daneben. // Bald sind die Sommerferien vorbei, also streng dich beim Raten an, Boku-kun!
 E4028.7	Tante	Das Abendessen heute war... // Hamburger Steak, geschmortes Gemüse und frittierte Flussgarnelen nach Tantes Art.
 E4028.8	Tante	Das Abendessen heute war... // Tonkatsu, Eier-Tofu, in Sake gedämpfte Muscheln und frisch gepflückte Saubohnen.
 E4028.9	Tante	Das Abendessen heute war... // Frühlingsrollen, Happosai, Suppe und Tofu-Salat. Ich habe mal alles chinesisch gehalten.
 E4028.10	Tante	Das Abendessen heute war... // Sashimi, geschmorte Hijiki-Algen und Tempura. Ganz klassisch japanisch zusammengestellt.
-E4028.11	Tante	Das Abendessen heute war... // Seebarsch Müllerin Art, Bang-Bang-Chicken, Kinchaku, kalter Tofu -- aaalles Tantes Favoriten.
+E4028.11	Tante	Das Abendessen heute war... // Seebarsch Müllerin Art, Bang-Bang-Chicken, Kinchaku, kalter Tofu, aaalles Tantes Lieblingsgerichte.
 E4028.12	Tante	Das Abendessen heute war... // Omurice, Käse en Papillote, gebratener dicker Tofu mit Grüngemüse und so weiter. Einfach mal kombiniert.
 E4028.13	Tante	Das Abendessen heute war... // Bratreis, chinesische Suppe, Schwein süß-sauer, Shumai und so weiter, ganz nach Shirabes Geschmack.
 E4028.14	Tante	Das Abendessen heute war... // Kohlrouladen, gegrillte Aubergine und noch ein offenes Omelett dazu, genau nach Moes Geschmack.
@@ -417,7 +417,7 @@ E0020.1	(voice only)
 
 # --- E0002: H16 -- der Pfad zum Yukino-Fluss, nachts
 E0002.0	Onkel	He, Boku-kun... Boku-kun, also...
-E0002.1	Onkel	Um diese Uhrzeit ist hier kein Zutritt mehr. // Wenn es dunkel wird und du deine Füße nicht siehst, plumpst du glatt in den Yukino-Fluss. // Das ist nun mal die Regel bei Onkel zu Hause. // ...Verstanden?
+E0002.1	Onkel	Um diese Uhrzeit ist ab hier der Zutritt verboten. // Wenn es dunkel wird und du nicht mehr siehst, wohin du trittst, plumpst du glatt in den Yukino-Fluss. // Das ist nun mal die Regel bei Onkel zu Hause. // ...Verstanden?
 E0002.2	[SEL]	Ja | Nein | Kannst du es noch mal sagen?
 E0002.3	Onkel	Braaav! Ein verständiger Junge. Gut gemacht!
 
@@ -483,14 +483,14 @@ E4001.0	Erzaehler	Das war das erste Mal, dass ich das Zimmer der Schwestern betr
 
 # --- E0906: A01 -- der Teich unter der Autobahn
 E0906.0	Boku	Huch, was ist das denn?
-E0906.1	Boku	Boah! Was zum Kuckuck ist das?
+E0906.1	Boku	Wah! Was zum Kuckuck ist das?
 
 # --- E0923: B07 -- ein Kaeferbaum (das zweite Foto der Tante)
 E0923.0	Boku	Huch? Das ist ja Tante.
 E0923.1	Tante	Hm-hm, hallo, Boku-kun!
 E0923.2	Boku	Tante, hast du Fotos gemacht?
 E0923.3	Tante	Ja, ich habe dich beim Drachensteigen fotografiert.
-E0923.4	Boku	Ach, weiter nichts.
+E0923.4	Boku	Ach, nur das.
 E0923.5	Tante	Na dann, ein Erinnerungsfoto.
 E0923.6	Tante	Was mag Onkel am liebsten?
 E0923.7	Boku	Hä?
@@ -504,12 +504,12 @@ E0950.1	Guts	Aber in unserem Dorf gibt es doch gar keinen Spielzeugladen.
 # --- E0904: G02 -- nach dem Abendessen (der Herr des Teichs)
 E0904.0	Onkel	Gochisosama deshita.
 E0904.1	Shirabe, Moe, Boku, Tante	Gochisosama deshita.
-E0904.2	Boku	Ach ja, ein riesig, riesig, riesiggroßer Fisch // ist mit einem lauten Platsch aus dem Teich gesprungen.
+E0904.2	Boku	Ach ja, ein riesig, riesig, riesengroßer Fisch // ist mit einem lauten Platsch aus dem Teich gesprungen.
 E0904.3	Onkel	Das war bestimmt der Herr des Teichs, der dir Hallo sagen wollte, Boku-kun.
 E0904.4	Boku	Sag mal, Onkel... // kann sogar ich so einen großen Fisch fangen?
 E0904.5	Onkel	Hmm, dafür müsstest du eine richtig große Tenkara-Fliege binden.
 E0904.6	Boku	Was soll ich da machen?
-E0904.7	Onkel	Mal sehen... // dann geh doch in die Berge und such etwas, das als Material für eine Fliege taugt. // Dann macht dir Onkel eine handgemachte Riesen-Fliege.
+E0904.7	Onkel	Mal sehen... // Geh doch in die Berge und such etwas, das als Material für eine Fliege taugt. // Dann macht dir Onkel eine handgemachte Riesen-Fliege.
 E0904.8	Boku	Was für ein Material ist denn gut?
 E0904.9	Onkel	Hmm... zum Beispiel unser Hund... // so etwas wie Ken-bos Fell, oder eine etwas festere Vogelfeder...
 E0904.10	Boku	Ach, das ist ja einfach.
@@ -527,7 +527,7 @@ E1050.2	Brille	Das hat jemand geträumt. Ganz bestimmt!
 
 # --- E1005: H05 -- das Prunkwindengeruest; I01 -- Nahaufnahme
 E1005.0	Boku	Oh, Tante! Sie blühen! Sie blühen!
-E1005.1	Tante	Nanu, das hast du geschafft, Boku-kun!
+E1005.1	Tante	Ach, das hast du ja geschafft, Boku-kun!
 E1005.2	Tante	Was für hübsche hellviolette Blüten! // Boku-kun, brav, brav!
 E1005.3	Tante	Dann mache ich später noch ein Foto davon.
 
@@ -537,7 +537,7 @@ E1010.1	Onkel	Zeig mal her.
 E1010.2	Onkel	Huch? Das ist doch... was war das noch gleich? // Na ja, egal. Es ist zwar etwas zu weich, aber ich gebe mir Mühe. // In etwa zwei Tagen dürfte sie fertig sein, // also komm sie dann bitte wieder abholen.
 
 # --- E1007: G15 -- Zimmer der Schwestern; I20 -- Nahaufnahme
-E1007.0	Erzaehler	Es war ein überaus hübsches Pressblumen-Bild, noch halb unfertig, aus zierlichen gelben Blumen.
+E1007.0	Erzaehler	Es war ein überaus hübsches Pressblumenbild, erst halb fertig, aus zierlichen gelben Blumen.
 
 # --- E1051: A18 -- das Geheimversteck
 E1051.0	Guts	Ich habe gehört, in der Stadt gibt es so etwas wie Schwimmkurse? // Schwimmen lernt man doch einfach von selbst im nächsten Fluss...
@@ -559,20 +559,20 @@ E1150.1	Fat	Geh-heh-heh, wenn ich noch schlauer werde als jetzt, // kann ich doc
 
 # --- E1205: C11 -- die Grosse Eiche; I22 -- Nahaufnahme
 E1205.0	Erzaehler	Wie alt sie wohl sein mochte... // Diese gewaltige Sawtooth-Eiche ragte zwischen mir und dem blauen Himmel empor, // und ihre Krone wiegte sich still und wohlig im Sonnenlicht...
-E1205.1	Erzaehler	In jenem Augenblick... // wurde ich, winzig klein wie ich war, von dem Wunsch erfasst, das große Herz dieser großen Eiche zu verstehen...
+E1205.1	Erzaehler	In jenem Augenblick... // überkam mich, winzig klein wie ich war, der Wunsch, das große Herz dieser großen Eiche zu verstehen...
 E1205.2	Erzaehler	und ich stellte mich ein kleines Stück auf die Zehenspitzen...
 
 # --- E1214: H26 -- die Werkstatt
 E1214.0	Onkel	Boku-kun, die riesige Fliege ist fertig.
-E1214.1	Boku	Wow, vielen Dank, Onkel!
+E1214.1	Boku	Ui, vielen Dank, Onkel!
 
 # --- E1251: A18 -- das Geheimversteck
 E1251.0	Guts	Boku-chan, welche Position spielst du beim Baseball?
 E1251.1	Boku	...Ersatzbank.
 
 # --- E1252: A18 -- das Geheimversteck
-E1252.0	Fat	Waren Modellflugzeuge bei euch auch so angesagt?
-E1252.1	Boku	Ja! Aber ich bin... // ungeschickt beim Biegen der Bambusstreifen und Schneiden der Alurohre...
+E1252.0	Fat	Waren Modellflugzeuge bei euch auch so in Mode?
+E1252.1	Boku	Ja! Aber ich bin... // echt schlecht darin, Bambusstreifen zu biegen und Alurohre zu schneiden...
 
 # --- E1253: A18 -- das Geheimversteck
 E1253.0	Brille	Wenn ich groß bin, werde ich ein wichtiger Mann und baue in diesem Dorf eine große Bibliothek.
@@ -591,7 +591,7 @@ E1451.1	Brille	War das nicht... // Kommandant Armstrong von Apollo?
 # --- E1452: A18 -- das Geheimversteck
 E1452.0	Fat	Wie viele Alben mit Rider-Karten hast du?
 E1452.1	Boku	Sieben!
-E1452.2	Fat	Boah, wie denn das?
+E1452.2	Fat	Waas?! Wie denn das?
 E1452.3	Boku	Bei uns zu Hause... hat mein Papa sie gesammelt.
 
 # --- E1453: A18 -- das Geheimversteck
@@ -623,10 +623,10 @@ E1504.1	Shirabe, Moe, Boku, Tante	Gochisosama deshita.
 E1504.2	Boku	Ach ja, ich habe am Meer etwas Seltsames gefunden.
 E1504.3	Tante	Etwas Seltsames? Nanu, was hast du denn da aufgelesen?
 E1504.4	Shirabe	Erzähl, erzähl!
-E1504.5	Boku	Es ist ein Stein, geformt wie eine Gewitterwolke, wie ich noch nie einen gesehen habe, // und er ist mir plötzlich vor die Füße gerollt.
+E1504.5	Boku	So einen Stein habe ich noch nie gesehen. Er ist geformt wie eine Gewitterwolke, // und er ist mir plötzlich vor die Füße gerollt.
 E1504.6	Onkel	Ahh, vielleicht ist es das... vielleicht ist es das.
 E1504.7	Shirabe	Erzähl, erzähl!
-E1504.8	Onkel	Ja! Als Onkel noch kleiner war als du jetzt, // hat ihm sein Opa eine Geschichte erzählt... // Ganz selten findet man an den Felsen am Ufer // einen seltsam geformten Stein, wie ein großer kahlköpfiger Krake.
+E1504.8	Onkel	Ja! Als Onkel noch kleiner war als du jetzt, // hat ihm sein Opa eine Geschichte erzählt... // Ganz selten findet man an den Felsen am Ufer // einen seltsam geformten Stein, der aussieht wie ein großer, kahlköpfiger Krake.
 E1504.9	Boku	Ja, ja, genau so einer!
 E1504.10	Onkel	Und das, weißt du...
 E1504.11	Onkel	ist tatsächlich der Ohrknochen eines Wals!
@@ -651,7 +651,7 @@ E1606.3	Tante	Tante macht hier noch einen kleinen Spaziergang, bevor sie heimgeh
 E1650.0	Guts	Morgen setzen wir unsere geheime Geheimwaffe ein!
 E1650.1	Fat	Nicht dein Ernst! Gacchan, das ist irgendwie gemein.
 E1650.2	Guts	Heh... im Wettkampf ist alles erlaubt!
-E1650.3	Brille	Leute... es geht nicht ums Gewinnen oder Verlieren. Ihr braucht mehr Größe im Herzen...
+E1650.3	Brille	Ihr beiden... es geht nicht ums Gewinnen oder Verlieren. Ihr braucht mehr Größe im Herzen...
 E1650.4	Guts, Fat	Niemaaals!
 
 # --- E1651: A18 -- das Geheimversteck
@@ -701,11 +701,11 @@ E1754.1	Fat	Schummeln zahlt sich eben doch nicht aus...
 E1754.2	Brille	Aber Gacchan, Boku-kun ist wirklich stark geworden!
 E1754.3	Guts	Ja, stimmt...
 E1754.4	Guts	Komm mal kurz mit. Ich zeige dir was Gutes.
-E1754.5	Guts	Boku-chan, hier ist was Gutes. Drück mal hier die ○-Taste!
+E1754.5	Guts	Boku-chan, ich zeige dir was Gutes. Drück mal hier die ○-Taste!
 E1754.6	Boku	Hä? Was passiert dann?
 E1754.7	Guts	Heh... willkommen auf dem Geheimpfad, den außer uns niemand kennt!
 E1754.8	Boku	Geheim?
-E1754.9	Fat	Genau! Hier durch bist du im Nu am Drachengott-Teich oder am Berg Teppen.
+E1754.9	Fat	Genau! Hier lang bist du im Nu am Drachengott-Teich oder am Berg Teppen.
 E1754.10	Guts	Na los, drück schon die Taste.
 E1754.11	Boku	Huch, wo sind wir hier bloß...
 
@@ -721,7 +721,7 @@ E1861.3	Boku	Ich bin Boku.
 E1861.4	Frau	Wie bitte? Du bist du? Dann bist du ab heute eben Boku-kun.
 E1861.5	Boku	Sag ich doch, das stimmt ja auch.
 E1861.6	Frau	Komischer Knirps.
-E1861.7	Boku	Das können Sie gerade sagen.
+E1861.7	Boku	Das müssen Sie gerade sagen.
 E1861.8	Frau	Dieses Gerät hier hat nämlich einen Sensor...
 E1861.9	Boku	Ich habe doch noch gar nichts gefragt!
 E1861.10	Frau	Wolltest du aber gleich, oder?
@@ -739,8 +739,8 @@ E1861.21	Frau	Hä?
 E1861.22	Boku	Und die Badedame haben sie auch gesagt...
 E1861.23	Frau	Gahaha... Wer zur Hölle bist du?
 E1861.24	Boku	Ein Mensch.
-E1861.25	Frau	Ahh, so altkluge Knirps-Witze bringen mich irgendwie aus dem Konzept.
-E1861.26	Frau	Ich bin Saori. Ich studiere an einer Uni in Sendai. Mein Fach ist Naturwissenschaft...
+E1861.25	Frau	Ahh, solche Witze im Knirps-Format bringen mich irgendwie aus dem Konzept.
+E1861.26	Frau	Ich bin Saori. Ich studiere an einer Uni in Sendai. Mein Fach sind die Naturwissenschaften...
 E1861.27	Boku	Ich bin Boku! Ich gehe in der Stadt in die Grundschule, in die Klasse von Nakajima-sensei!
 E1861.28	Saori	Was soll das denn sein?
 E1861.29	Saori	Und hier ist ein Mikrofon, das nimmt sofort auf, sobald es ein Geräusch hört.
@@ -774,7 +774,7 @@ E1960.10	Boku	Ja.
 E1960.11	Saori	Dann komm wieder.
 
 # --- E1961: D07 -- Saoris Lager; I25 -- im Zelt
-E1961.0	Erzaehler	Im Zelt gab es eine Unmenge an Büchern und Fotos, // sowie Bilder von zierlichen Blumen, Gräsern und Bäumen...
+E1961.0	Erzaehler	Im Zelt gab es erstaunlich viele Bücher und Fotos // sowie Bilder von zierlichen Blumen, Gräsern und Bäumen...
 
 # --- E1962: D07 -- Saoris Lager
 E1962.0	Boku	Was für Geschichten stehen in den Büchern im Zelt?
@@ -845,7 +845,7 @@ E6001.8	Saori	Wie kommst du darauf?
 E6001.9	Boku	Libellen... es fliegen ganz viele Libellen herum.
 E6001.10	Saori	Nanu, seit wann sind es denn so viele...
 E6001.11	Saori	Als ich klein war, habe ich in der Stadt am Fuß dieses Berges gewohnt. // Damals flogen auch so viele Libellen herum, genau wie heute...
-E6001.12	Saori	Als ich noch kleiner war als du jetzt, Boku-kun... // bin ich mit meiner Familie hier zum Wandern hergekommen... // An jenem Tag habe ich mich unbemerkt verlaufen... // Es wurde Abend, und mir wurde mulmig... // Ich saß auf einem großen Stein am Flussufer und weinte... // Und da ertonte jene Stimme...
+E6001.12	Saori	Als ich noch kleiner war als du jetzt, Boku-kun... // bin ich mit meiner Familie hier zum Wandern hergekommen... // An dem Tag habe ich mich auf einmal verlaufen... // Es wurde Abend, und mir wurde mulmig... // Ich saß auf einem großen Stein am Flussufer und weinte... // Und da ertönte diese Stimme...
 E6001.13	Boku	Was für eine Stimme?
 E6001.14	(voice only)
 E6001.15	Saori	Ich bekam Angst und rannte im Abendrot Hals über Kopf den Bergpfad hinunter... // und ehe ich mich versah, fanden mich Männer vom Jugendverein, die mich am Berg gesucht hatten.
@@ -858,7 +858,7 @@ E6001.19	Saori	Ein Japanischer Wolf... // die Stimme eines Japanischen Wolfs, de
 E2206.0	Boku	Aaah, eine Schlange!
 E2206.1	Boku	Nein, nein, ich will nicht!
 E2206.2	Onkel	Was ist los? Boku-kun, alles in Ordnung?
-E2206.3	Onkel	Jetzt bist du sicher.
+E2206.3	Onkel	Jetzt bist du in Sicherheit.
 E2206.4	Boku	......
 E2206.5	Onkel	Hattest du Angst?
 E2206.6	Boku	Stimmt gar nicht.
@@ -877,8 +877,8 @@ E6100.1	Saori	......
 E6100.2	Boku	Freust du dich gar nicht?
 E6100.3	Saori	Irgendwie... na ja.
 E6100.4	Boku	Warum ist das wohl so?
-E6100.5	Saori	Es geht einfach nicht.
-E6100.6	Boku	Aber jetzt bist du auf einen Schlag berühmt, große Schwester!
+E6100.5	Saori	Ich kann mich einfach nicht freuen.
+E6100.6	Boku	Aber jetzt bist du auf einen Schlag berühmt!
 E6100.7	Saori	Haha... Dummchen. Kennst du den Nipponibis? // Da finde ich endlich einen Lebensraum der Wölfe und darf es keinem verraten.
 E6100.8	Boku	...Hä?
 E6100.9	Saori	Aber warum kommt er ausgerechnet zu Zuckerwasser? // Es gibt zwar Berichte, dass sie Salz mögen...
@@ -897,7 +897,7 @@ E6101.8	Saori	Wie kommst du darauf?
 E6101.9	Boku	Libellen... es fliegen ganz viele Libellen herum.
 E6101.10	Saori	Nanu, seit wann sind es denn so viele...
 E6101.11	Saori	Als ich klein war, habe ich in der Stadt am Fuß dieses Berges gewohnt. // Damals flogen auch so viele Libellen herum, genau wie heute...
-E6101.12	Saori	Als ich noch kleiner war als du jetzt, Boku-kun... // bin ich mit meiner Familie hier zum Wandern hergekommen... // An jenem Tag habe ich mich unbemerkt verlaufen... // Es wurde Abend, und mir wurde mulmig... // Ich saß auf einem großen Stein am Flussufer und weinte... // Und da ertonte jene Stimme...
+E6101.12	Saori	Als ich noch kleiner war als du jetzt, Boku-kun... // bin ich mit meiner Familie hier zum Wandern hergekommen... // An dem Tag habe ich mich auf einmal verlaufen... // Es wurde Abend, und mir wurde mulmig... // Ich saß auf einem großen Stein am Flussufer und weinte... // Und da ertönte diese Stimme...
 E6101.13	Boku	Was für eine Stimme?
 E6101.14	(voice only)
 E6101.15	Saori	Ich bekam Angst und rannte im Abendrot Hals über Kopf den Bergpfad hinunter... // und ehe ich mich versah, fanden mich Männer vom Jugendverein, die mich am Berg gesucht hatten.
@@ -927,7 +927,7 @@ E6104.9	Saori	Du hast die Schlange gesehen und bist weggerannt, stimmts?
 E6104.10	Boku	......
 E6104.11	[SEL]	Bin weggerannt | War halb so wild
 E6104.12	Saori	Ahaha...
-E6104.13	Boku	Hast du ein Problem damit? Das verletzt mich irgendwie...
+E6104.13	Boku	Hast du was zu meckern? Das verletzt mich irgendwie...
 E6104.14	Saori	...Hehe, tut mir leid. // Aber weißt du, jemand, der ein bisschen Angst hat...
 E6104.15	Saori	Schmatz!
 E6104.16	Saori	...hat seinen Reiz.
@@ -937,7 +937,7 @@ E6104.19	Saori	Gerade die Leute, die vor der Natur gar keine Ehrfurcht haben, //
 E6104.20	Boku	Geht es jetzt um fremde Länder?
 E6104.21	Boku	Hicks!
 E6104.22	Saori	Nein.
-E6104.23	Saori	Um genau hier.
+E6104.23	Saori	Um diese Gegend hier.
 E6104.24	Boku	...Brüste?
 E6104.25	Boku	Hicks!
 E6104.26	Saori	...Nicht ganz. // Verstehe... Ich habe einem Grundschüler einen Kuss gegeben, also muss ich ihn wohl heiraten.
@@ -959,7 +959,7 @@ E6104.40	Boku	Ach, Wolfsmädchen...
 # --- E6105: D07 -- Saoris Lager
 E6105.0	Saori	Hier, Boku-kun, deine Fotos sind fertig.
 E6105.1	Saori	Hier, Boku-kun, deine Fotos sind fertig.
-E6105.2	Erzaehler	In diesem Augenblick dachte ich nach: // Gab es nicht irgendeinen Weg, // jenes seltsame Gespenst zu Saoris Apparat zu locken?
+E6105.2	Erzaehler	In diesem Augenblick überlegte ich: // Gab es nicht irgendeinen Weg, // jenes seltsame Gespenst zu Saoris Apparat zu locken?
 E6105.3	Erzaehler	Ja... ich wusste, // was jenes seltsame Gespenst am liebsten fraß...
 
 # --- E2251: A18 -- das Geheimversteck
@@ -972,7 +972,7 @@ E2252.2	Fat	Wah! Ach du meine Güte!
 E2252.3	Boku	Wir wohnen doch im selben Haus, ist doch klar.
 
 # --- E2253: A18 -- das Geheimversteck
-E2253.0	Brille	Warum beschweren sich Trickfilm-Helden nie über ihre Frisuren? // Nein, also ich finde, sie sollten mehr für ihre Rechte einstehen.
+E2253.0	Brille	Warum beschweren sich Trickfilm-Helden nie über ihre Frisuren? // Also wirklich, ich finde, sie sollten mehr für ihre Rechte einstehen.
 
 # --- E2306: G17 -- die Veranda; I34 -- Nahaufnahme (das Wolfsfoto)
 E2306.0	Onkel	Wir sind gerade mit dem Frühstück fertig.
@@ -985,7 +985,7 @@ E2306.6	Boku	Guten Morgen, komische Frau.
 E2306.7	Saori	Deh-heh-heh. Was glaubst du, ist das?
 E2306.8	Boku	Ein Japanischer Wolf! Du hast es geschafft!
 E2306.9	Saori	Es gab sie also doch. Hier auf diesem Berg, die ganze Zeit...
-E2306.10	Boku	...Irgendwie, warum auch immer... huuuch?
+E2306.10	Boku	...Irgendwie, warum bloß... huuuch?
 
 # --- E2302: G02 -- nach dem Fruehstueck (Saori an der Tuer)
 E2302.0	Onkel	Gochisosama deshita.
@@ -1001,7 +1001,7 @@ E2303.3	Moe	...
 E2303.4	(unlabelled)	Jedenfalls lese ich ihn jetzt vor.
 E2303.5	Shirabe	Was ist das?
 E2303.6	Moe	Shirabe, sei leise! // Ich lese jetzt...
-E2303.7	Moe	Frühling, das Strömen des großen Flusses, der Duft der blühenden Blumen... // Nun befinden sich Amerika, das Land der Träume aus den Abenteuerromanen von Mark Twain, und // das Land meiner Geburt... diese meine geliebte Heimat Japan im Krieg. // Tom Sawyer. Huckleberry Finn. // Den Wind und das Sonnenlicht, die über die Felder und Hügel wehen, auf denen sie spielten... // ich wünschte, ich könnte sie eines Tages auf meiner eigenen Haut spüren... // Bis heute habe ich ihre Sprache im Geheimen und mit ganzem Herzen gelernt, doch... // auch damit scheint es nun bald zu Ende zu gehen. // Auch mein englisches Wörterbuch musste ich hier verstecken. // Sollte dieser Krieg enden und ich noch am Leben sein, // dann möchte ich diese unschuldige Entschlossenheit, rein wie Quellwasser... // und dieses Hochgefühl, wie der Südwind, der den Frühling verkündet... // an mein künftiges Selbst weitergeben.    Frühling, Showa 17...
+E2303.7	Moe	Frühling, das Strömen des großen Flusses, der Duft der blühenden Blumen... // Nun befinden sich Amerika, das Land der Träume aus den Abenteuerromanen von Mark Twain, und // das Land meiner Geburt... diese meine geliebte Heimat Japan im Krieg. // Tom Sawyer. Huckleberry Finn. // Den Wind, der über die Felder und Hügel weht, auf denen sie spielten, und das Sonnenlicht... // ich wünschte, ich könnte sie eines Tages auf meiner eigenen Haut spüren... // Bis heute habe ich ihre Sprache im Geheimen und mit ganzem Herzen gelernt, doch... // auch damit scheint es nun bald zu Ende zu gehen. // Auch mein englisches Wörterbuch musste ich hier verstecken. // Sollte dieser Krieg enden und ich noch am Leben sein, // dann möchte ich diese unschuldige Entschlossenheit, rein wie Quellwasser... // und dieses Hochgefühl, wie der Südwind, der den Frühling verkündet... // an mein künftiges Selbst weitergeben.    Frühling, Showa 17...
 E2303.8	Onkel	Steht da ein Name?
 E2303.9	Moe	Nein, keiner.
 E2303.10	Onkel	Verstehe...
@@ -1010,7 +1010,7 @@ E2303.11	Tante	Dieser Mensch... hoffentlich lebt er noch.
 # NOTE E2303.7: Foermlicher Schuelerbrief der Kriegszeit; "Fruehling, Showa 17" ohne Jahreszahl-Glosse.
 
 # --- E2305: D06 -- der Luftschutzbunker (das Buch)
-E2305.0	(voice only)	Da fällt mir ein: An unserer Schule, dieser Konrektor, der sich immer so übernimmt... // es heißt, er habe während des Krieges in den Hügeln hinter dem Dorf einen eigenen Schatz versteckt.
+E2305.0	(voice only)	Da fällt mir ein: An unserer Schule, dieser übereifrige Konrektor... // es heißt, er habe während des Krieges in den Hügeln hinter dem Dorf einen Schatz versteckt.
 E2305.1	Erzaehler	Vielleicht war dies für jemanden etwas Kostbares... // Mit diesem Gedanken beschloss ich, das Buch mit nach Hause zu nehmen.
 
 # --- E2304: G02 -- nach dem Abendessen (das Foto)
@@ -1027,15 +1027,15 @@ E2401.0	Moe	Ähm...
 E2401.1	Onkel	Was ist denn?
 E2401.2	Moe	Papa, Mama... es tut mir leid... wollte ich sagen.
 E2401.3	Tante	Was ist los?
-E2401.4	Moe	Ich glaube, ich gehe wohl doch ordentlich auf die Oberschule...
+E2401.4	Moe	Ich glaube, ich mache wohl doch weiter und gehe auf die Oberschule...
 E2401.5	Onkel	Verstehe. Das ist gut.
-E2401.6	Tante	Hm, gut gemacht! Gib dein Bestes, Moe! Mama feuert dich an.
+E2401.6	Tante	Ja, wunderbar! Gib dein Bestes, Moe! Mama feuert dich an.
 E2401.7	Moe	Aber...
 E2401.8	Onkel	Was ist denn, Moe?
 E2401.9	Moe	...Nichts.
 E2401.10	Onkel	Du meinst, dass du für die Oberschule // von zu Hause ausziehen und allein wohnen musst?
-E2401.11	Moe	Ja... es ist schon ein bisschen einsam, nicht wahr?
-E2401.12	Shirabe	Shirabe wird ein Idol-Star!
+E2401.11	Moe	Ja... irgendwie fühlt man sich dann schon ein bisschen einsam, oder?
+E2401.12	Shirabe	Shirabe wird eine berühmte Sängerin!
 E2401.13	Moe	Ach ja? Das ist ja großartig.
 E2401.14	Shirabe	Und ich lass ihn brumm-brumm machen.
 E2401.15	Boku	Was denn?
@@ -1054,9 +1054,9 @@ E2452.0	Fat	Menko-Karten? Was ist das? // Hier bei uns nennen wir sie Patchi. //
 E2453.0	Brille	Bei den Satomi Hakkenden kann ich alle Juwelen aufzählen, // aber bei der Reihenfolge bin ich mir nie sicher...
 
 # --- E2505: D16 -- der Gipfel des Berges Teppen
-E2505.0	Boku	Wooow...
-E2505.1	Erzaehler	Ganz oben auf dem Berg Teppen hatte ich aus irgendeinem Grund diese Aussicht mühsam erkämpft... // sorgfältig, sorgfältig, behutsam, behutsam... // nahm ich mir vor, sie von einem Ende zum anderen genau in mich aufzunehmen...
-E2505.2	Erzaehler	Jenseits, wo mein Blick über die Wipfel des näheren Waldes strich... // lagen zuerst das Haus meines Onkels und der Kakibaum in seinem Garten, // zart flimmernd im Sommerlicht... // und weiter hinten, wo der Gebirgskamm etwas sanfter wurde, // sah ich die roten Ziegeldächer der Häuser von Sagi-no-sato...
+E2505.0	Boku	Ooooh...
+E2505.1	Erzaehler	Ganz oben auf dem Berg Teppen wollte ich aus irgendeinem Grund diese mit Mühe errungene Aussicht... // sorgsam, ganz behutsam... // von einem Ende zum anderen genau in mich aufnehmen...
+E2505.2	Erzaehler	Jenseits der Wipfel des nahen Waldes, über die mein Blick strich... // lagen zuerst das Haus meines Onkels und der Kakibaum in seinem Garten, // zart flimmernd im Sommerlicht... // und weiter hinten, wo der Gebirgskamm etwas sanfter wurde, // sah ich die roten Ziegeldächer der Häuser von Sagi-no-sato...
 E2505.3	Erzaehler	Und westlich des Hügels, wie von den Armen des umliegenden Waldes umfangen, // verlief schnurgerade eine einzige Autobahn... // und in der Ferne, wohin jene Straße wies, glitzerte voller Leben das Augustmeer...
 # NOTE E2505.1: Wortspiel mit "teppen" = Gipfel (glossary.md § 2).
 
@@ -1064,19 +1064,19 @@ E2505.3	Erzaehler	Und westlich des Hügels, wie von den Armen des umliegenden Wa
 E2506.0	Erzaehler	Er war von Bergsteigern errichtet worden, Stein für Stein sorgfältig aufeinandergesetzt.
 
 # --- E2504: G02 -- Abendessen ("Ich bin froh, dass ich hergekommen bin")
-E2504.0	Boku	He, heute bin ich // bis ganz nach oben auf den Berg mit den zwei Antennen gestiegen.
+E2504.0	Boku	Du, heute bin ich // bis ganz nach oben auf den Berg mit den zwei Antennen gestiegen.
 E2504.1	Onkel	Hä? Du warst ganz oben auf dem Berg Teppen... Die Aussicht von dort ist die beste, oder?
 E2504.2	Boku	Ja.
-E2504.3	Tante	Wir sind auch gleich nach unserem Umzug hierher dort hinaufgestiegen. // Als ich den Blick von jenem Gipfel sah... // ach... da dachte ich aus tiefstem Herzen, wie froh ich bin, dass wir hergezogen sind.
+E2504.3	Tante	Wir sind auch gleich nach unserem Umzug dort hinaufgestiegen. // Als ich die Aussicht vom Gipfel sah... // ach... da war ich aus tiefstem Herzen glücklich, dass wir hergezogen sind.
 E2504.4	Boku	Ich...
 E2504.5	Tante	Hm? Was ist denn?
 E2504.6	Erzaehler	Ich wollte noch nicht nach Hause zurück... // Aus irgendeinem Grund brachte ich diese paar Worte einfach nicht heraus.
 E2504.7	Boku	...Ich bin auch froh, dass ich hergekommen bin.
 E2504.8	Tante	Hm-hm-hm...... danke. // Es freut mich, dass es dir hier gefällt, Boku-kun.
-E2504.9	Shirabe	Ehe wir uns versahen, bist du ganz eines von unseren Kindern geworden.
+E2504.9	Shirabe	Ehe wir uns versahen, bist du ganz ein Kind unserer Familie geworden.
 E2504.10	Boku	Bin ich dann auch Shirabes Onii-chan?
 E2504.11	Shirabe	Niemals!
-E2504.12	Tante	Na los, sagen wir schnell gochisosama.
+E2504.12	Tante	Na los, sagen wir schnell Gochisosama.
 E2504.13	Onkel	Gochisosama deshita.
 E2504.14	Shirabe, Moe, Boku, Tante	Gochisosama deshita.
 # NOTE E2504.10: "Onii-chan" als Eigenname des verstorbenen Sohnes (style-guide.md § 2).
@@ -1102,12 +1102,12 @@ E4064.2	Tante	Volltreffer! Herzlichen Glückwunsch!
 E4064.3	(voice only)
 E4064.4	Tante	Schade, das war daneben.
 E4064.5	Tante	Tataaa, leider daneben! // Übrigens sind im Kühlschrank auch die Zutaten fürs Frühstück, also pass ein bisschen auf.
-E4064.6	Tante	Leider daneben. // Bald sind die Sommerferien vorbei, also streng dich an, Boku-kun!
+E4064.6	Tante	Leider daneben. // Bald sind die Sommerferien vorbei, also streng dich beim Raten an, Boku-kun!
 E4064.7	Tante	Das Abendessen heute war... // Hamburger Steak, geschmortes Gemüse und frittierte Flussgarnelen nach Tantes Art.
 E4064.8	Tante	Das Abendessen heute war... // Tonkatsu, Eier-Tofu, in Sake gedämpfte Muscheln und frisch gepflückte Saubohnen.
 E4064.9	Tante	Das Abendessen heute war... // Frühlingsrollen, Happosai, Suppe und Tofu-Salat. Ich habe mal alles chinesisch gehalten.
 E4064.10	Tante	Das Abendessen heute war... // Sashimi, geschmorte Hijiki-Algen und Tempura. Ganz klassisch japanisch zusammengestellt.
-E4064.11	Tante	Das Abendessen heute war... // Seebarsch Müllerin Art, Bang-Bang-Chicken, Kinchaku, kalter Tofu -- aaalles Tantes Favoriten.
+E4064.11	Tante	Das Abendessen heute war... // Seebarsch Müllerin Art, Bang-Bang-Chicken, Kinchaku, kalter Tofu, aaalles Tantes Lieblingsgerichte.
 E4064.12	Tante	Das Abendessen heute war... // Omurice, Käse en Papillote, gebratener dicker Tofu mit Grüngemüse und so weiter. Einfach mal kombiniert.
 E4064.13	Tante	Das Abendessen heute war... // Bratreis, chinesische Suppe, Schwein süß-sauer, Shumai und so weiter, ganz nach Shirabes Geschmack.
 E4064.14	Tante	Das Abendessen heute war... // Kohlrouladen, gegrillte Aubergine und noch ein offenes Omelett dazu, genau nach Moes Geschmack.
@@ -1116,7 +1116,7 @@ E4064.16	Tante	Das Abendessen heute war... // Spaghetti, gekühlte Aubergine, ge
 E4064.17	Tante	Das Abendessen heute war... // Ich habe extra das feinste Nigiri, das Turm-Set von Osho Sushi in Sagi-no-sato, liefern lassen.
 
 # --- E3171: H02 -- vor dem Haus (Vater kommt an)
-E3171.0	Vater	Na, na, Sie haben sich alle so gut um ihn gekümmert... // He, du, jetzt bedank dich aber ordentlich...
+E3171.0	Vater	Ach, Sie haben sich alle so gut um ihn gekümmert... // He, du, jetzt bedank dich aber ordentlich...
 E3171.1	Erzaehler	Mein Vater, den ich zum ersten Mal seit einem Monat wieder sah, strahlte aus irgendeinem Grund vor Tatendrang, // als wäre er ein ganz anderer Mensch geworden.
 
 # --- E3172: H01 -- vor dem Haus
@@ -1130,7 +1130,7 @@ E3174.0	Vater	Tja, wie soll ich sagen, unser zweites Kind ist geboren, wissen Si
 E3174.1	Tante	Onii-chan! Wobei genau willst du dich denn ins Zeug legen?
 E3174.2	Vater	Hmm, wobei wohl... gahahahaha!
 E3174.3	(voice only)
-E3174.4	Tante	Irgendwie bin ich so froh, dich so glücklich zu sehen, Onii-chan!
+E3174.4	Tante	Irgendwie freue ich mich, dich so glücklich zu sehen, Onii-chan!
 E3174.5	Vater	Meinst du... aber du siehst auch glücklich aus, Kaoru.
 E3174.6	Tante	Ja!
 # NOTE E3174.1, .4: Die Tante nennt ihren aelteren Bruder, Bokus Vater, "Onii-chan" (style-guide.md § 2).
@@ -1139,14 +1139,14 @@ E3174.6	Tante	Ja!
 E3175.0	(voice only)
 
 # --- E3176: H02 -- vor dem Haus
-E3176.0	Tante	Irgendwie bin ich so froh, dich so glücklich zu sehen, Onii-chan!
+E3176.0	Tante	Irgendwie freue ich mich, dich so glücklich zu sehen, Onii-chan!
 E3176.1	Vater	Meinst du... aber du siehst auch glücklich aus, Kaoru.
 E3176.2	Tante	Ja!
 
 # --- E3177: I31 -- Nahaufnahme
 E3177.0	Moe	Wah! Mama! Gemein!
 E3177.1	Onkel	Was ist denn los?
-E3177.2	Moe	Im Moment zumindest, vorerst... // ist der, den ich am liebsten mag, Papa...
+E3177.2	Moe	Im Moment zumindest, vorerst... // ist Papa der, den ich am liebsten mag...
 E3177.3	Onkel	Vorerst also... hmm... // hier erreicht der Kummer eines Vaters mit Töchtern seinen Höhepunkt, mit allem Drum und Dran...
 E3177.4	Tante	Nanu? // Wenn du Papa als deinen Schatz willst, vergiss nicht, dass direkt hier eine mächtige Rivalin steht!
 E3177.5	Moe	Ach so? Na, ich gebe auch nicht nach!
@@ -1160,7 +1160,7 @@ E3179.1	Vater	Also dann, es wird langsam Zeit...
 E3179.2	Boku	Sag mal, Tante...
 E3179.3	Tante	Hm? Was ist denn?
 E3179.4	Boku	Eine letzte Bitte...
-E3179.5	Tante	Hä? Was könnte das sein?
+E3179.5	Tante	Oh? Was mag das wohl sein?
 E3179.6	Boku	Nimm mich in den Arm.
 E3179.7	Boku	......
 

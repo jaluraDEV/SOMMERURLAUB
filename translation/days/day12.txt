@@ -1,7 +1,7 @@
 # day12 (translation/days/README.md)
 # --- E1202: G02 -- dining room; G09 -- the front entrance (the monk arrives)
 E1202.0	Tante	Der Mönch ist da.
-E1202.1	Onkel	Vielen Dank, dass Sie jedes Jahr extra bis tief in die Berge herauskommen.
+E1202.1	Onkel	Vielen Dank, dass Sie jedes Jahr extra bis tief in die Berge herkommen.
 E1202.2	Mönch	Nein, nein, schließlich verdiene ich damit mein täglich Brot.
 
 # --- E1220: H08 -- the yard
@@ -22,7 +22,7 @@ E1210.2	Onkel	Man sieht es ihm vielleicht nicht an, aber der Mönch ist schon fa
 # --- E1212: G01 -- living room
 E1212.0	Onkel	Ken-bo sieht so glücklich aus wie immer... // Dieses Jahr ist die Bergaffen-Bande ja gar nicht gekommen.
 E1212.1	Boku	Hier kommen Affen her?
-E1212.2	Onkel	Natürlich, wir sind hier tief in den Bergen. // Die Affen ziehen in einem Rhythmus von zwei, drei Jahren durch die Täler hier. // Aber den größeren Schaden auf den Feldern richten immer die Wildschweine an.
+E1212.2	Onkel	Natürlich, wir sind hier tief in den Bergen. // Die Affen ziehen etwa alle zwei, drei Jahre durch die Täler hier. // Aber den größeren Schaden auf den Feldern richten immer die Wildschweine an.
 E1212.3	Onkel	Mir ist vorhin aufgefallen... bekommt Ken-bo etwa eine Glatze?
 E1212.4	Onkel	Wir haben Ken-bo schon, seit wir in Tokio gewohnt haben. // Deshalb wird er langsam ein alter Herr. // Zu alten Leuten muss man freundlich sein.
 
@@ -38,11 +38,11 @@ E1203.7	Mönch	Ja, ja.
 E1203.8	Mönch	Nanu, ein neues Gesicht... // Boku-chan, how-oldo are-you? // Gahahahaha... Wie alt bist du denn?
 E1203.9	Boku	...Neun.
 E1203.10	Mönch	So, so, ein ziemlich klug aussehender junger Herr. // Da muss ich daran denken, wie ich in deinem Alter war.
-E1203.11	Mönch	Wo habt ihr ihn denn entführt?
+E1203.11	Mönch	Woher habt ihr ihn denn entführt?
 # NOTE E1203.8: Das Englisch des Moenchs steht im Original in Katakana und er uebersetzt sich selbst (Stilbibel § 16).
 
 # --- E1230: G15 -- the sisters' room
-E1230.0	Moe	Der Mönch vorhin war lustig, oder? // Jedes Jahr legt er noch ein bisschen zu.
+E1230.0	Moe	Der Mönch vorhin war lustig, oder? // Jedes Jahr dreht er noch ein bisschen mehr auf.
 E1230.1	Moe	Wenn ich doch auch so ein fröhliches Wesen hätte...
 
 # --- E1232: G17 -- the veranda
@@ -56,7 +56,7 @@ E1240.2	Shirabe	Reis bei der Schulspeisung? So etwas gab es bei uns noch nie.
 
 # --- E1241: G06 -- TV room
 E1241.0	Shirabe	Wenn man Pulver in die Milch rührt, muss man vorher ein klein wenig trinken, // sonst läuft sie beim Umrühren über, nicht wahr?
-E1241.1	Boku	Ja, und seit es diese Pyramidenpackungen gibt, ist es noch schlimmer. // Wenn man das Pulver reintut, muss man oben mit der Schere aufschneiden.
+E1241.1	Boku	Ja, und seit es diese Pyramidenpackungen gibt, ist es noch schlimmer. // Wenn man das Pulver reintut, muss man sie oben mit der Schere aufschneiden.
 E1241.2	Shirabe	Die Milch an unserer Schule kommt noch in Flaschen...
 
 # --- E1204: G06 -- TV room

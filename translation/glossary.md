@@ -342,7 +342,7 @@ Verbindliche deutsche Loesungen fuer saemtliche Wortspiele nach Stilbibel § 8 (
 
 | # | IDs | Typ | Verbindliche deutsche Lösung (v1.1.0 mit echten Umlauten/`ß`) |
 |---|---|---|---|
-| 1 | `E0177.2` | Typ 1 | `Unser Papa ist cool, oder? // Er ist Ke-ra-mi-ker. Er macht Teller und Reisschalen.` |
+| 1 | `E0177.2` | Typ 1 | `Unser Papa ist klasse, oder? // Er ist Ke-ra-mi-ker. Er macht Teller und Reisschalen.` |
 | 2 | `E0340.1`–`.2` | Typ 1 | `.1`: `...Was heisst "ungehobelt"?` / `.2`: `Genau das nicht zu wissen, nennt man ungehobelt.` |
 | 3 | `E0640.2`–`.3` | Typ 1 | `.2`: `Ich will aus der Welt der Ameisen die Regentschaft erlernen.` / `.3`: `...Re-gen-schaft?` |
 | 4 | `E0712.3` | Typ 1 | `.2`: `...gekauft und hierher umgesiedelt.` / `.3`: `Was ist "um-ge-sie-delt"?` |
